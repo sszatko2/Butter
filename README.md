@@ -20,22 +20,17 @@
 The American Community Survey (ACS) dataset serves as the primary source of housing and household income information for our project. The processed dataset contains 19,328 records and seven attributes which have been stored in a structured, tabular CSV format. Each record represents a county or county-equivalent observation for a given reporting year. Counties are identified using five-digit Federal Information Processing Standards (FIPS) codes. The combination of county FIPS code and reporting year uniquely identifies each record within the dataset. 
 
 The dataset attributes are outlined below:
-Attribute
-Description
-county_fips
-Five-digit county identifier
-county_name
-County and state name
-year
-Final year of the five-year reporting period
-median_household_income
-Median annual household income (USD)
-median_home_value
-Median value of owner-occupied housing units (USD)
-median_gross_rent
-Median monthly gross rent (USD)
-home_value_income_ratio
-Derived housing affordability indicator (unitless ratio)
+| **Attribute** | **Description** |
+|---|---|
+| `county_fips` | Five-digit county identifier |
+| `county_name` | County and state name |
+| `year` | Final year of the five-year reporting period |
+| `median_household_income` | Median annual household income (USD) |
+| `median_home_value` | Median value of owner-occupied housing units (USD) |
+| `median_gross_rent` | Median monthly gross rent (USD) |
+| `home_value_income_ratio` | Derived housing affordability indicator (unitless ratio) |
+
+
 
 The home-value-to-income ratio was derived by our team to serve as the project’s primary measure of housing affordability. This ratio was calculated using the median home value and median household income attributes from the original dataset as follows: 
 
