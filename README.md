@@ -54,14 +54,43 @@ The Census ACS data used in this project has been cleaned and transformed for ac
 ### 3.2 Bureau of Labor Statistics - BLS
 **Bureau of Labor Statistics (BLS):** Local Area Unemployment Statistics, 2019–2024. [Source](https://www.bls.gov/lau/)
 
-### Bureau of Labor Statistics Attribution
+The Bureau of Labor Statistics (BLS) Local Area Unemployment Statistics (LAUS) dataset provides information on labor market conditions across U.S. counties. The original dataset was obtained as a tab-delimited text file named la.data.64.County.txt, which organizes labor market measurements using series identifiers. The data was subsequently transformed from a long-format structure into a wide-format, tabular CSV dataset containing 18,857 records and six attributes.  Each row represents a unique county-year observation. County FIPS codes were extracted from the original series identifiers to facilitate integration with the ACS and BEA datasets.
+
+The dataset attributes are outlined below:
+
+| **Attribute** | **Description** |
+|---|---|
+| `county_fips` | Five-digit county identifier |
+| `year` | Reporting year |
+| `labor_force` | Number of individuals in the civilian labor force |
+| `employment` | Number of employed individuals |
+| `unemployment` | Number of unemployed individuals |
+| `unemployment_rate` | Unemployment as a percentage of the civilian labor force (%) |
+
+The unemployment rate attribute was obtained directly from the BLS dataset and serves as our project's primary indicator of local labor market conditions. It allows us to examine the relationship between unemployment and housing affordability. The unemployment rate represents the percentage of the civilian labor force that is unemployed and is calculated as follows: 
+
+
+$$
+\text{Unemployment rate} =
+\frac{\text{Unemployment}}{\text{Labor force}}
+\times 100
+$$
+
+Higher unemployment may be associated with reduced household purchasing power and changes in housing demand. However, our analysis investigates these relationships rather than assuming that unemployment directly causes changes in housing affordability.
+
+Although the processed dataset contains four labor market measurements, only the unemployment rate was retained in the integrated dataset. The remaining measurements were used to support data quality verification.
+
+The dataset contains annual average labor market statistics from 2019 through 2024. Annual averages were selected from the original dataset using the reporting period code M13. Unlike the ACS dataset, the BLS dataset represents annual statistics rather than rolling five-year estimates. Labor force, employment, and unemployment measurements are expressed as counts of individuals, while unemployment rates are expressed as percentages. Observations corresponding to Puerto Rico were excluded during data cleaning. The processed dataset contains no missing values or duplicate county-year records. 
+
+The processed dataset is available in the repository:
+[BLS County Unemployment Dataset](https://github.com/sszatko2/Butter/blob/main/data/processed/bls_county_unemployment_2019_2024.csv).
+
+
+
+#### Bureau of Labor Statistics Attribution
 The unemployment data used in this project has been cleaned and transformed for academic research purposes. The resulting dataset is a team-processed derivative of publicly available BLS statistics.
 The Bureau of Labor Statistics is acknowledged as the original source of the Local Area Unemployment Statistics data used in this project.
 
-- **Describe structure**
-- **Describe content**
-- **Describe characteristics**
-- **Specify location of dataset files in repository**
 
 ### 3.3 Bureau of Economic Analysis - BEA
 **Bureau of Economic Analysis (BEA):** County Gross Domestic Product, 2019–2024. [Source](https://www.bea.gov/data/gdp/gdp-by-county)
