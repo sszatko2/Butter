@@ -17,14 +17,44 @@
 ### 3.1 U.S. Census Bureau - ACS 
 **U.S. Census Bureau:** American Community Survey (ACS) 5-Year Estimates, 2019–2024. [Source](https://www.census.gov/programs-surveys/acs)
 
+The American Community Survey (ACS) dataset serves as the primary source of housing and household income information for our project. The processed dataset contains 19,328 records and seven attributes which have been stored in a structured, tabular CSV format. Each record represents a county or county-equivalent observation for a given reporting year. Counties are identified using five-digit Federal Information Processing Standards (FIPS) codes. The combination of county FIPS code and reporting year uniquely identifies each record within the dataset. 
+
+The dataset attributes are outlined below:
+Attribute
+Description
+county_fips
+Five-digit county identifier
+county_name
+County and state name
+year
+Final year of the five-year reporting period
+median_household_income
+Median annual household income (USD)
+median_home_value
+Median value of owner-occupied housing units (USD)
+median_gross_rent
+Median monthly gross rent (USD)
+home_value_income_ratio
+Derived housing affordability indicator (unitless ratio)
+
+The home-value-to-income ratio was derived by our team to serve as the project’s primary measure of housing affordability. This ratio was calculated using the median home value and median household income attributes from the original dataset as follows: 
+
+$$
+\text{Home-value-to-income ratio} =
+\frac{\text{Median home value}}{\text{Median household income}}
+$$
+
+A higher ratio indicates that home values are greater relative to household income, suggesting lower housing affordability. The home value to income ratio does not account for mortgage interest rates, property taxes, insurance, or other costs associated with homeownership, making it a limited estimate of affordability. Although median gross rent provides additional information about rental housing costs, it was not retained in the integrated dataset, as our primary measure of housing affordability focuses on home values relative to household income.
+
+The dataset covers six reporting years from 2019 through 2024. Each reporting year represents a rolling five-year estimate rather than a single calendar year. For example, the 2024 ACS estimates represent data collected between 2020 and 2024. ACS estimates are derived from survey data and are therefore subject to sampling uncertainty. The processed dataset includes counties and county equivalents across the United States and Puerto Rico. A small proportion of housing and income measurements are missing from the dataset.  
+
+The processed dataset is available in the repository:
+[ACS County Housing and Income Dataset](https://github.com/sszatko2/Butter/blob/main/data/processed/acs_county_housing_income_2019_2024.csv).
+
+
 #### U.S. Census Bureau API Disclaimer
 This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
 The Census ACS data used in this project has been cleaned and transformed for academic research purposes. The resulting datasets are team-processed derivatives and should not be represented as unmodified Census Bureau publications.
-
-- **Describe structure**
-- **Describe content**
-- **Describe characteristics**
-- **Specify location of dataset files in repository**
 
 ### 3.2 Bureau of Labor Statistics - BLS
 **Bureau of Labor Statistics (BLS):** Local Area Unemployment Statistics, 2019–2024. [Source](https://www.bls.gov/lau/)
