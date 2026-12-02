@@ -95,14 +95,39 @@ The Bureau of Labor Statistics is acknowledged as the original source of the Loc
 ### 3.3 Bureau of Economic Analysis - BEA
 **Bureau of Economic Analysis (BEA):** County Gross Domestic Product, 2019–2024. [Source](https://www.bea.gov/data/gdp/gdp-by-county)
 
+The Bureau of Economic Analysis (BEA) County Gross Domestic Product dataset provides a measure of economic output across U.S. counties. The original dataset was obtained from the BEA’s CAGDP2 table, which contains current-dollar GDP by county and industry. The original CSV file follows a wide-format structure, with separate columns for each reporting year. After selecting total GDP across all industries using LineCode == 1, the dataset was transformed into a long-format structure to establish consistent county-year granularity across the three datasets. The processed CSV file contains 18,762 records and five attributes. Each record is identified by a county FIPS code and reporting year.
+
+The dataset attributes are outlined below:
+
+| **Attribute** | **Description** |
+|---|---|
+| `county_fips` | Five-digit county identifier |
+| `county_name` | County and state name |
+| `year` | Reporting year |
+| `gdp_thousands` | Total county GDP in thousands of current dollars (USD) |
+| `gdp_current_dollars` | Total county GDP in current dollars (USD) |
+
+GDP measures the value of final goods and services produced within a geographic area and allows our team to investigate whether differences in county-level economic output are associated with differences in housing affordability. The original GDP measurements were expressed in thousands of dollars. Our team converted these measurements into individual dollars by calculating the gdp_current_dollars attribute as follows:
+
+$$
+\text{GDP current dollars} =
+\text{GDP thousands} \times 1{,}000
+$$
+
+One limitation of using total county GDP as an economic indicator is that it is influenced by county population and economic size. Additionally, changes in nominal GDP may reflect changes in prices rather than changes in real economic output.
+
+The dataset contains annual GDP measurements from 2019 through 2024. GDP is measured in current dollars and has not been adjusted for inflation. National and state-level aggregate records from the original dataset were excluded to maintain county-level granularity. Puerto Rico was excluded during data cleaning. The processed dataset contains 78 missing GDP observations, representing approximately 0.42% of all records. No duplicate county-year records are present in the data.
+
+Two limitations to keep in mind are that total county GDP is influenced by population and economic size, and changes in nominal GDP may reflect changes in prices rather than actual economic growth. Additionally, GDP measures economic production rather than household income or the distribution of wealth within a county.
+
+The processed dataset is available in the repository: 
+[BEA County GDP Dataset](https://github.com/sszatko2/Butter/blob/main/data/processed/bea_county_gdp_2019_2024.csv).
+
+
 #### Bureau of Economic Analysis Attribution
 The county GDP data used in this project has been cleaned and transformed for academic research purposes. The resulting dataset is a team-processed derivative of publicly available BEA statistics.
 The Bureau of Economic Analysis is acknowledged as the original source of the county GDP estimates used in this project.
 
-- **Describe structure**
-- **Describe content**
-- **Describe characteristics**
-- **Specify location of dataset files in repository**
 
 ### 3.4 Data Acquisition
 
