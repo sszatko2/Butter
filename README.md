@@ -129,15 +129,13 @@ The county GDP data used in this project has been cleaned and transformed for ac
 The Bureau of Economic Analysis is acknowledged as the original source of the county GDP estimates used in this project.
 
 
-### 3.4 Data Acquisition
+### 3.4 Data Storage and Organization
 
-### 3.5 Data Storage and Organization
+### 3.5 Dataset Integration and Compatibility
 
-### 3.6 Dataset Integration and Compatibility
+### 3.6 Ethical and Legal Considerations
 
-### 3.7 Ethical and Legal Considerations
-
-### 3.8 Metadata and Data Documentation
+### 3.7 Metadata and Data Documentation
 
 - **Metadata and data documentation:** Data dictionary OR codebook as text file, Machine Readable Descriptive metadata file describing your project in conformance with a standard such as DCAT, DataCite, Schema.org.
 
