@@ -131,6 +131,45 @@ The Bureau of Economic Analysis is acknowledged as the original source of the co
 
 ### 3.4 Dataset Integration and Compatibility
 
+The ACS, BLS, and BEA datasets were selected for their complementary socioeconomic measurements and shared geographic and temporal characteristics. All three processed datasets cover the reporting years 2019 through 2024 and share county-level geographic granularity. County FIPS codes provide a standardized geographic identifier across the three sources. The combination of county_fips and year serves as a composite key for integration. After standardizing county FIPS codes and reporting years, the three processed datasets were combined using one-to-one inner joins, retaining only county-year observations present in all three datasets. Using FIPS codes rather than county names avoids potential inconsistencies in geographic naming conventions. Combining the datasets allows our team to examine housing affordability alongside labor market conditions and economic output. 
+
+The three processed datasets were combined using an inner join on county FIPS codes and reporting years, retaining only county-year observations present in all three datasets. The resulting integrated dataset contains 18,518 records and eight attributes. Each record represents a unique county-year observation. Records with missing numerical measurements were retained for subsequent data quality assessment. No duplicate county-year records are present in the integrated dataset. 
+
+The following table summarizes the attributes retained or derived during integration:
+
+| **Data source** | **Contribution to integrated dataset** |
+|---|---|
+| ACS | County names, median household income, and median home value |
+| BLS | Unemployment rate |
+| BEA | Total county GDP in current dollars |
+| Derived | Home-value-to-income ratio |
+| Shared identifiers | County FIPS code and reporting year |
+
+
+Our integration script recalculates the home-value-to-income ratio using the retained ACS measurements rather than simply renaming the existing ratio attribute.
+
+**Geographic compatibility**
+
+The individual datasets do not contain identical county-year observations. As a result, the inner join excluded records that did not have corresponding observations in all three datasets.
+
+| **Dataset** | **Processed records** | **Retained records** | **Excluded records** |
+|---|---:|---:|---:|
+| ACS | 19,328 | 18,518 | 810 |
+| BLS | 18,857 | 18,518 | 339 |
+| BEA | 18,762 | 18,518 | 244 |
+
+Consequently, the integrated dataset does not necessarily represent every U.S. county in every reporting year, which may limit the geographic representativeness of our analysis.
+
+**Temporal compatibility**
+
+Although all three datasets use the same reporting years, their underlying measurement periods differ. For example, ACS observations labeled 2024 reflect estimates covering 2020–2024, whereas the corresponding BLS and BEA observations represent annual measurements for 2024. This distinction should be considered when interpreting relationships between housing affordability and annual economic conditions.
+
+The integrated dataset is available in the repository: [Integrated County Housing and Economic Dataset](https://github.com/sszatko2/Butter/blob/main/data/integrated/housing_county_2019_2024.csv).
+
+Additional documentation regarding the integration results and county-year matching is available in the [Data Integration Summary](https://github.com/sszatko2/Butter/blob/main/reports/integration_summary.md).
+
+
+
 ### 3.5 Ethical and Legal Considerations
 
 ### 3.6 Metadata and Data Documentation
