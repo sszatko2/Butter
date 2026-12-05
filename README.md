@@ -17,7 +17,7 @@
 ### 3.1 U.S. Census Bureau - ACS 
 **U.S. Census Bureau:** American Community Survey (ACS) 5-Year Estimates, 2019–2024. [Source](https://www.census.gov/programs-surveys/acs)
 
-The American Community Survey (ACS) dataset serves as the primary source of housing and household income information for our project. The processed dataset contains 19,328 records and seven attributes which have been stored in a structured, tabular CSV format. Each record represents a county or county-equivalent observation for a given reporting year. Counties are identified using five-digit Federal Information Processing Standards (FIPS) codes. The combination of county FIPS code and reporting year uniquely identifies each record within the dataset. 
+The American Community Survey (ACS) dataset serves as the primary source of housing and household income information for our project. The processed dataset is stored in a structured, tabular CSV format containing 19,328 records and seven attributes. Each record represents a county or county-equivalent observation for a given reporting year. Counties are identified using five-digit Federal Information Processing Standards (FIPS) codes. The combination of county FIPS code and reporting year uniquely identifies each record within the dataset. 
 
 The dataset attributes are outlined below:
 | **Attribute** | **Description** |
@@ -80,11 +80,10 @@ Higher unemployment may be associated with reduced household purchasing power an
 
 Although the processed dataset contains four labor market measurements, only the unemployment rate was retained in the integrated dataset. The remaining measurements were used to support data quality verification.
 
-The dataset contains annual average labor market statistics from 2019 through 2024. Annual averages were selected from the original dataset using the reporting period code M13. Unlike the ACS dataset, the BLS dataset represents annual statistics rather than rolling five-year estimates. Labor force, employment, and unemployment measurements are expressed as counts of individuals, while unemployment rates are expressed as percentages. Observations corresponding to Puerto Rico were excluded during data cleaning. The processed dataset contains no missing values or duplicate county-year records. 
+The dataset contains annual average labor market statistics from 2019 through 2024. Annual averages were selected from the original dataset using the reporting period code M13. Labor force, employment, and unemployment measurements are expressed as counts of individuals, while unemployment rates are expressed as percentages. Observations corresponding to Puerto Rico were excluded during data cleaning. The processed dataset contains no missing values or duplicate county-year records. 
 
 The processed dataset is available in the repository:
 [BLS County Unemployment Dataset](https://github.com/sszatko2/Butter/blob/main/data/processed/bls_county_unemployment_2019_2024.csv).
-
 
 
 #### Bureau of Labor Statistics Attribution
@@ -114,11 +113,9 @@ $$
 \text{GDP thousands} \times 1{,}000
 $$
 
-One limitation of using total county GDP as an economic indicator is that it is influenced by county population and economic size. Additionally, changes in nominal GDP may reflect changes in prices rather than changes in real economic output.
+Total county GDP has several limitations as an economic indicator as it is influenced by county population and economic size, and changes in nominal GDP may reflect changes in prices rather than changes in real economic output. Furthermore, GDP measures economic production rather than household income or the distribution of wealth within a county.
 
 The dataset contains annual GDP measurements from 2019 through 2024. GDP is measured in current dollars and has not been adjusted for inflation. National and state-level aggregate records from the original dataset were excluded to maintain county-level granularity. Puerto Rico was excluded during data cleaning. The processed dataset contains 78 missing GDP observations, representing approximately 0.42% of all records. No duplicate county-year records are present in the data.
-
-Two limitations to keep in mind are that total county GDP is influenced by population and economic size, and changes in nominal GDP may reflect changes in prices rather than actual economic growth. Additionally, GDP measures economic production rather than household income or the distribution of wealth within a county.
 
 The processed dataset is available in the repository: 
 [BEA County GDP Dataset](https://github.com/sszatko2/Butter/blob/main/data/processed/bea_county_gdp_2019_2024.csv).
@@ -131,9 +128,9 @@ The Bureau of Economic Analysis is acknowledged as the original source of the co
 
 ### 3.4 Dataset Integration and Compatibility
 
-The ACS, BLS, and BEA datasets were selected for their complementary socioeconomic measurements and shared geographic and temporal characteristics. All three processed datasets cover the reporting years 2019 through 2024 and share county-level geographic granularity. County FIPS codes provide a standardized geographic identifier across the three sources. The combination of county_fips and year serves as a composite key for integration. After standardizing county FIPS codes and reporting years, the three processed datasets were combined using one-to-one inner joins, retaining only county-year observations present in all three datasets. Using FIPS codes rather than county names avoids potential inconsistencies in geographic naming conventions. Combining the datasets allows our team to examine housing affordability alongside labor market conditions and economic output. 
+The ACS, BLS, and BEA datasets were selected for their complementary socioeconomic measurements and shared geographic and temporal characteristics. All three processed datasets cover the reporting years 2019 through 2024 and share county-level geographic granularity. County FIPS codes provide a standardized geographic identifier across the three sources. The combination of county_fips and year serves as a composite key for integration. Using FIPS codes rather than county names avoids potential inconsistencies in geographic naming conventions. Combining the datasets allows our team to examine housing affordability alongside labor market conditions and economic output. 
 
-The three processed datasets were combined using an inner join on county FIPS codes and reporting years, retaining only county-year observations present in all three datasets. The resulting integrated dataset contains 18,518 records and eight attributes. Each record represents a unique county-year observation. Records with missing numerical measurements were retained for subsequent data quality assessment. No duplicate county-year records are present in the integrated dataset. 
+After standardizing county FIPS codes and reporting years, the three processed datasets were combined using one-to-one inner joins, retaining only county-year observations present in all three datasets. The three processed datasets were combined using an inner join on county FIPS codes and reporting years, retaining only county-year observations present in all three datasets. The resulting integrated dataset contains 18,518 records and eight attributes. Each record represents a unique county-year observation. Records with missing numerical measurements were retained for subsequent data quality assessment. No duplicate county-year records are present in the integrated dataset. 
 
 The following table summarizes the attributes retained or derived during integration:
 
@@ -146,7 +143,7 @@ The following table summarizes the attributes retained or derived during integra
 | Shared identifiers | County FIPS code and reporting year |
 
 
-Our integration script recalculates the home-value-to-income ratio using the retained ACS measurements rather than simply renaming the existing ratio attribute.
+The home-value-to-income ratio was recalculated during integration using the retained ACS measurements.
 
 **Geographic compatibility**
 
@@ -174,10 +171,6 @@ Additional documentation regarding the integration results and county-year match
 The datasets used in this project were obtained from publicly accessible U.S. federal government agencies, including the Census Bureau, Bureau of Labor Statistics, and Bureau of Economic Analysis. Under [17 U.S.C. § 105](https://www.law.cornell.edu/uscode/text/17/105), works produced by the U.S. federal government are generally not subject to U.S. copyright protection. As such, data produced by the federal government are generally available for public reuse, modification, and redistribution, subject to applicable source-specific conditions. To ensure proper attribution and transparency, our team acknowledges each agency as the original source of its respective dataset and identifies the processed and integrated datasets as team-created derivatives rather than official government publications. Our use and modification of these datasets do not imply endorsement or certification of our research by any of the three agencies.
 
 Privacy and confidentiality risks are relatively limited because all three datasets contain aggregated county-level statistics rather than individual-level records. The datasets contain no personally identifiable information, such as individual names, residential addresses, or personal financial records. Although the ACS collects information from individual households, our project uses publicly released aggregate statistics. Our team integrated records at the county-year level rather than linking individual people or households across datasets. Consequently, the integration process presents relatively low risks of individual identification or disclosure of confidential information.
-
-### 3.6 Metadata and Data Documentation
-
-- **Metadata and data documentation:** Data dictionary OR codebook as text file, Machine Readable Descriptive metadata file describing your project in conformance with a standard such as DCAT, DataCite, Schema.org.
 
 ## 4. Data Quality *500-1000 words*
 
