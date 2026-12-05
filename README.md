@@ -169,8 +169,11 @@ The integrated dataset is available in the repository: [Integrated County Housin
 Additional documentation regarding the integration results and county-year matching is available in the [Data Integration Summary](https://github.com/sszatko2/Butter/blob/main/reports/integration_summary.md).
 
 
-
 ### 3.5 Ethical and Legal Considerations
+
+The datasets used in this project were obtained from publicly accessible U.S. federal government agencies, including the Census Bureau, Bureau of Labor Statistics, and Bureau of Economic Analysis. Under [17 U.S.C. § 105](https://www.law.cornell.edu/uscode/text/17/105), works produced by the U.S. federal government are generally not subject to U.S. copyright protection. As such, data produced by the federal government are generally available for public reuse, modification, and redistribution, subject to applicable source-specific conditions. To ensure proper attribution and transparency, our team acknowledges each agency as the original source of its respective dataset and identifies the processed and integrated datasets as team-created derivatives rather than official government publications. Our use and modification of these datasets do not imply endorsement or certification of our research by any of the three agencies.
+
+Privacy and confidentiality risks are relatively limited because all three datasets contain aggregated county-level statistics rather than individual-level records. The datasets contain no personally identifiable information, such as individual names, residential addresses, or personal financial records. Although the ACS collects information from individual households, our project uses publicly released aggregate statistics. Our team integrated records at the county-year level rather than linking individual people or households across datasets. Consequently, the integration process presents relatively low risks of individual identification or disclosure of confidential information.
 
 ### 3.6 Metadata and Data Documentation
 
