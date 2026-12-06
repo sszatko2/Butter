@@ -185,8 +185,8 @@ Privacy and confidentiality risks are relatively limited because all three datas
 Prior to data integration, our team performed a series of data cleaning and transformation operations to address data quality issues and establish compatibility across all three datasets. Data cleaning was performed through Jupyter Notebooks using Python and the pandas library. The operations performed included identifier and attribute standardization, data type conversion, missing and invalid value handling, and record and attribute filtering. Additional transformations included data restructuring, concatenation, unit conversion, and derived attribute calculation. These operations established consistent county-year granularity and prepared the datasets for integration and analysis.
 
 ### 5.1 ACS Data Cleaning
-- **Summarize data cleaning operations performed**
-- **Explain how each operation addressed specific data quality issues in datasets**
+
+The original ACS dataset stored state and county identifiers in separate attributes, requiring standardization to establish compatibility with the BLS and BEA datasets. These identifiers were imported as strings, zero-padded, and concatenated to establish a standardized five-digit FIPS code while preserving leading zeros. Technical Census variable codes were renamed to descriptive attribute names to improve readability and interpretability. Finally, attributes unrelated to our research objectives were excluded to reduce unnecessary information in the processed dataset.
 
 ### 5.2 BLS Data Cleaning
 - **Summarize data cleaning operations performed**
