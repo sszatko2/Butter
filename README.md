@@ -12,7 +12,7 @@
 - Data Lifecycle Model
 - Summary of Findings
 
-## 3. Data Profile *max 2000 words*
+## 3. Data Profile
 
 ### 3.1 U.S. Census Bureau - ACS 
 **U.S. Census Bureau:** American Community Survey (ACS) 5-Year Estimates, 2019–2024. [Source](https://www.census.gov/programs-surveys/acs)
