@@ -195,8 +195,11 @@ The original ACS data was stored in separate CSV files for each reporting year. 
 The ACS cleaning and transformation operations are documented in the [ACS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/acs_cleaning.ipynb).
 
 ### 5.2 BLS Data Cleaning
-- **Summarize data cleaning operations performed**
-- **Explain how each operation addressed specific data quality issues in datasets**
+The original BLS dataset contained extraneous whitespace which was stripped from attribute names and string values to prevent inconsistencies during filtering and processing. Observations outside the project’s research period of 2019-2024 were excluded. Since the original dataset contained both monthly and annual labor market observations, records with period code M13 were selected to retain annual averages and establish temporal compatibility with the other datasets.
+
+The original BLS dataset embedded geographic identifiers and labor market measurement codes within its series_id attribute which required extraction and standardization. Five-digit county FIPS codes were extracted to establish a common geographic identifier for integration with the other datasets. Labor market measurement codes were extracted and mapped to descriptive attribute names to improve readability and interpretability. Numerical measurements were converted from strings into numeric data types to enable statistical analysis. Any unparseable values were treated as missing to prevent invalid numerical representations.
+
+The BLS dataset was transformed from a long-format structure into a wide-format structure to establish consistent county-year granularity. The four labor market measurements that were originally stored within a shared value attribute were reorganized into separate attributes to improve usability and ensure that each record represented a unique county-year observation. Records corresponding to Puerto Rico were excluded by filtering out FIPS codes beginning with 72 to align the dataset with the intended geographic scope of the project. Relevant attributes were then selected and reordered to establish a consistent tabular structure.
 
 ### 5.3 BEA Data Cleaning 
 - **Summarize data cleaning operations performed**
