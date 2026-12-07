@@ -201,6 +201,8 @@ The original BLS dataset embedded geographic identifiers and labor market measur
 
 The BLS dataset was transformed from a long-format structure into a wide-format structure to establish consistent county-year granularity. The four labor market measurements that were originally stored within a shared value attribute were reorganized into separate attributes to improve usability and ensure that each record represented a unique county-year observation. Records corresponding to Puerto Rico were excluded by filtering out FIPS codes beginning with 72 to align the dataset with the intended geographic scope of the project. Relevant attributes were then selected and reordered to establish a consistent tabular structure.
 
+The BLS cleaning and transformation operations are documented in the [BLS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/bls_cleaning.ipynb).
+
 ### 5.3 BEA Data Cleaning 
 - **Summarize data cleaning operations performed**
 - **Explain how each operation addressed specific data quality issues in datasets**
