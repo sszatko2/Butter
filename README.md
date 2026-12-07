@@ -186,7 +186,13 @@ Prior to data integration, our team performed a series of data cleaning and tran
 
 ### 5.1 ACS Data Cleaning
 
-The original ACS dataset stored state and county identifiers in separate attributes, requiring standardization to establish compatibility with the BLS and BEA datasets. These identifiers were imported as strings, zero-padded, and concatenated to establish a standardized five-digit FIPS code while preserving leading zeros. Technical Census variable codes were renamed to descriptive attribute names to improve readability and interpretability. Finally, attributes unrelated to our research objectives were excluded to reduce unnecessary information in the processed dataset.
+The original ACS dataset stored state and county identifiers in separate attributes, requiring standardization to establish compatibility with the BLS and BEA datasets. These identifiers were imported as strings, zero-padded, and concatenated to establish a standardized five-digit FIPS code while preserving leading zeros. Technical Census variable codes were replaced with descriptive attribute names to improve readability and interpretability. Finally, attributes unrelated to our research objectives were excluded to reduce unnecessary information in the processed dataset.
+
+Housing and income measurements were initially imported as strings and then converted into numeric data types to enable statistical analysis. Unparseable values and negative measurements were converted into missing values to address data validity issues. Missing values were retained rather than replaced with zeros to avoid creating misleading measurements or distorting the calculated home-value-to-income ratio. While this addressed issues of syntactic accuracy, it did not resolve the underlying completeness issues within the dataset.
+
+The original ACS data was stored in separate CSV files for each reporting year. The reporting year  was extracted from each filename and stored in a year attribute before the files were concatenated into a single dataset to facilitate longitudinal analysis and establish consistent county-year granularity. The resulting records were then sorted by county FIPS code and reporting year to improve data organization. Finally, the home-value-to-income ratio was calculated to establish the project’s primary measure of housing affordability.
+
+The ACS cleaning and transformation operations are documented in the [ACS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/acs_cleaning.ipynb).
 
 ### 5.2 BLS Data Cleaning
 - **Summarize data cleaning operations performed**
