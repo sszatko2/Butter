@@ -204,8 +204,13 @@ The BLS dataset was transformed from a long-format structure into a wide-format 
 The BLS cleaning and transformation operations are documented in the [BLS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/bls_cleaning.ipynb).
 
 ### 5.3 BEA Data Cleaning 
-- **Summarize data cleaning operations performed**
-- **Explain how each operation addressed specific data quality issues in datasets**
+The original BEA dataset required geographic identifier standardization and record filtering to establish compatibility with the ACS and BLS datasets. The GeoFIPS attribute was imported as strings to preserve leading zeros, and extraneous whitespace and quotation marks were removed to improve identifier consistency. Records with LineCode == 1 were selected to retain total county GDP across all industries rather than industry-specific measurements. National and state-level aggregate records were excluded by filtering out FIPS codes ending in 000 to maintain county-level granularity. Records corresponding to Puerto Rico were also excluded by filtering out FIPS codes beginning with 72 to align the dataset with the intended geographic scope of the project.
+
+The original BEA dataset followed a wide-format structure, with GDP measurements for each reporting year stored in separate columns. Year columns corresponding to the project’s research period of 2019-2024 were selected, and the dataset was transformed into a long-format structure to establish consistent county-year granularity. Geographic attributes were renamed to establish consistency with the other datasets. GDP measurements were converted from strings into numeric data types to enable statistical analysis, with unparseable values converted into missing values. Missing values were retained rather than replaced with zeros to avoid misrepresenting county-level economic output.
+
+The original GDP measurements were expressed in thousands of current dollars and were converted into individual dollars to standardize the units of measurement, with the resulting values stored in a new gdp_current_dollars attribute. Reporting years were converted from strings into integers to standardize temporal identifiers. Relevant attributes were then selected and reordered to establish a consistent tabular structure. Finally, records were sorted by county FIPS code and reporting year to improve data organization.
+
+The BEA cleaning and transformation operations are documented in the [BEA Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/bea_cleaning.ipynb).
 
 ## 6. Findings *500 words*
 ### 6.1 Analysis Results
