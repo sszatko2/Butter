@@ -3,7 +3,7 @@ import re
 import sys
 import pandas as pd
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 processed = root / "data" / "processed"
 integrated = root / "data" / "integrated"
 reports = root / "reports"

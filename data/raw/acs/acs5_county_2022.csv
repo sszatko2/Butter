@@ -1,0 +1,3223 @@
+NAME,B19013_001E,B25077_001E,B25064_001E,state,county
+"Autauga County, Alabama",68315,191800,1199,01,001
+"Baldwin County, Alabama",71039,266000,1160,01,003
+"Barbour County, Alabama",39712,102700,627,01,005
+"Bibb County, Alabama",50669,120100,765,01,007
+"Blount County, Alabama",57440,159800,734,01,009
+"Bullock County, Alabama",36136,87700,619,01,011
+"Butler County, Alabama",44429,94800,720,01,013
+"Calhoun County, Alabama",54339,140500,806,01,015
+"Chambers County, Alabama",48805,116900,842,01,017
+"Cherokee County, Alabama",46621,158700,700,01,019
+"Chilton County, Alabama",62471,136000,814,01,021
+"Choctaw County, Alabama",43299,101600,616,01,023
+"Clarke County, Alabama",47549,126200,723,01,025
+"Clay County, Alabama",48074,144100,576,01,027
+"Cleburne County, Alabama",51553,131900,782,01,029
+"Coffee County, Alabama",62199,162200,921,01,031
+"Colbert County, Alabama",56149,148500,810,01,033
+"Conecuh County, Alabama",39888,98800,718,01,035
+"Coosa County, Alabama",52279,109500,632,01,037
+"Covington County, Alabama",48772,124300,701,01,039
+"Crenshaw County, Alabama",48557,100400,595,01,041
+"Cullman County, Alabama",58119,166000,848,01,043
+"Dale County, Alabama",52813,123800,829,01,045
+"Dallas County, Alabama",37180,91600,726,01,047
+"DeKalb County, Alabama",47920,129000,684,01,049
+"Elmore County, Alabama",73258,200400,982,01,051
+"Escambia County, Alabama",41153,122000,659,01,053
+"Etowah County, Alabama",52177,148400,779,01,055
+"Fayette County, Alabama",45650,112700,600,01,057
+"Franklin County, Alabama",47359,121600,596,01,059
+"Geneva County, Alabama",47608,120700,696,01,061
+"Greene County, Alabama",32796,88800,682,01,063
+"Hale County, Alabama",35851,109400,668,01,065
+"Henry County, Alabama",58395,132400,678,01,067
+"Houston County, Alabama",55064,164900,858,01,069
+"Jackson County, Alabama",46748,126900,702,01,071
+"Jefferson County, Alabama",63595,208900,1086,01,073
+"Lamar County, Alabama",49565,108200,495,01,075
+"Lauderdale County, Alabama",56081,174800,773,01,077
+"Lawrence County, Alabama",54786,134200,692,01,079
+"Lee County, Alabama",59288,224400,953,01,081
+"Limestone County, Alabama",80146,229400,861,01,083
+"Lowndes County, Alabama",33125,83400,760,01,085
+"Macon County, Alabama",41206,93900,688,01,087
+"Madison County, Alabama",78058,242900,1043,01,089
+"Marengo County, Alabama",42975,98600,702,01,091
+"Marion County, Alabama",49743,104300,581,01,093
+"Marshall County, Alabama",58272,165600,746,01,095
+"Mobile County, Alabama",55352,164600,973,01,097
+"Monroe County, Alabama",39965,109300,692,01,099
+"Montgomery County, Alabama",56707,151300,1028,01,101
+"Morgan County, Alabama",61588,174800,791,01,103
+"Perry County, Alabama",32332,81700,560,01,105
+"Pickens County, Alabama",45339,119800,578,01,107
+"Pike County, Alabama",42616,144500,750,01,109
+"Randolph County, Alabama",49879,155000,704,01,111
+"Russell County, Alabama",47420,141900,908,01,113
+"St. Clair County, Alabama",73218,202000,1044,01,115
+"Shelby County, Alabama",90618,276500,1272,01,117
+"Sumter County, Alabama",31726,88000,770,01,119
+"Talladega County, Alabama",52457,131900,750,01,121
+"Tallapoosa County, Alabama",53282,127100,701,01,123
+"Tuscaloosa County, Alabama",61645,218800,974,01,125
+"Walker County, Alabama",52987,124100,698,01,127
+"Washington County, Alabama",51184,138100,698,01,129
+"Wilcox County, Alabama",38208,83200,787,01,131
+"Winston County, Alabama",49494,111600,680,01,133
+"Aleutians East Borough, Alaska",79961,164100,1035,02,013
+"Aleutians West Census Area, Alaska",100662,377100,1672,02,016
+"Anchorage Municipality, Alaska",95731,363800,1405,02,020
+"Bethel Census Area, Alaska",64094,120600,1408,02,050
+"Bristol Bay Borough, Alaska",94167,253400,1183,02,060
+"Chugach Census Area, Alaska",83068,287900,1364,02,063
+"Copper River Census Area, Alaska",70606,235100,877,02,066
+"Denali Borough, Alaska",87292,227000,863,02,068
+"Dillingham Census Area, Alaska",69412,167700,1106,02,070
+"Fairbanks North Star Borough, Alaska",81655,276800,1360,02,090
+"Haines Borough, Alaska",68276,289200,889,02,100
+"Hoonah-Angoon Census Area, Alaska",62344,243800,996,02,105
+"Juneau City and Borough, Alaska",95711,404600,1464,02,110
+"Kenai Peninsula Borough, Alaska",76272,280900,1126,02,122
+"Ketchikan Gateway Borough, Alaska",82763,361000,1275,02,130
+"Kodiak Island Borough, Alaska",91138,355000,1646,02,150
+"Kusilvak Census Area, Alaska",42663,82200,819,02,158
+"Lake and Peninsula Borough, Alaska",61607,167000,933,02,164
+"Matanuska-Susitna Borough, Alaska",86435,296900,1242,02,170
+"Nome Census Area, Alaska",70121,181300,1349,02,180
+"North Slope Borough, Alaska",83472,193800,1231,02,185
+"Northwest Arctic Borough, Alaska",77647,147200,1386,02,188
+"Petersburg Borough, Alaska",77826,279800,1074,02,195
+"Prince of Wales-Hyder Census Area, Alaska",61779,220800,883,02,198
+"Sitka City and Borough, Alaska",95261,424700,1309,02,220
+"Skagway Municipality, Alaska",79583,434300,1044,02,230
+"Southeast Fairbanks Census Area, Alaska",75378,222200,1190,02,240
+"Wrangell City and Borough, Alaska",61000,273800,966,02,275
+"Yakutat City and Borough, Alaska",76875,152100,1304,02,282
+"Yukon-Koyukuk Census Area, Alaska",47826,86600,906,02,290
+"Apache County, Arizona",37483,62400,635,04,001
+"Cochise County, Arizona",58421,183000,893,04,003
+"Coconino County, Arizona",67266,379400,1353,04,005
+"Gila County, Arizona",55242,222500,966,04,007
+"Graham County, Arizona",64089,178300,856,04,009
+"Greenlee County, Arizona",73756,93900,532,04,011
+"La Paz County, Arizona",46634,117500,691,04,012
+"Maricopa County, Arizona",80675,371400,1437,04,013
+"Mohave County, Arizona",53592,233700,976,04,015
+"Navajo County, Arizona",50335,165600,800,04,017
+"Pima County, Arizona",64323,258300,1071,04,019
+"Pinal County, Arizona",73313,268900,1317,04,021
+"Santa Cruz County, Arizona",51885,196700,741,04,023
+"Yavapai County, Arizona",62430,354300,1128,04,025
+"Yuma County, Arizona",56439,173500,950,04,027
+"Arkansas County, Arkansas",58695,125900,749,05,001
+"Ashley County, Arkansas",44804,86600,610,05,003
+"Baxter County, Arkansas",47403,155600,810,05,005
+"Benton County, Arkansas",85269,254000,1113,05,007
+"Boone County, Arkansas",52275,158100,687,05,009
+"Bradley County, Arkansas",43688,87900,636,05,011
+"Calhoun County, Arkansas",60237,82700,808,05,013
+"Carroll County, Arkansas",56826,169700,751,05,015
+"Chicot County, Arkansas",36593,88100,536,05,017
+"Clark County, Arkansas",48071,143300,690,05,019
+"Clay County, Arkansas",44685,85800,639,05,021
+"Cleburne County, Arkansas",52780,162200,844,05,023
+"Cleveland County, Arkansas",48913,109200,673,05,025
+"Columbia County, Arkansas",47441,123200,690,05,027
+"Conway County, Arkansas",50282,129600,698,05,029
+"Craighead County, Arkansas",55169,182600,870,05,031
+"Crawford County, Arkansas",56702,154900,789,05,033
+"Crittenden County, Arkansas",51860,147300,831,05,035
+"Cross County, Arkansas",48129,97500,815,05,037
+"Dallas County, Arkansas",40085,94300,563,05,039
+"Desha County, Arkansas",38067,88300,628,05,041
+"Drew County, Arkansas",44968,123900,708,05,043
+"Faulkner County, Arkansas",61273,195800,931,05,045
+"Franklin County, Arkansas",47695,117500,684,05,047
+"Fulton County, Arkansas",38917,100000,649,05,049
+"Garland County, Arkansas",54229,166600,913,05,051
+"Grant County, Arkansas",68598,141400,802,05,053
+"Greene County, Arkansas",54879,157400,808,05,055
+"Hempstead County, Arkansas",45049,104700,764,05,057
+"Hot Spring County, Arkansas",50260,119600,713,05,059
+"Howard County, Arkansas",44824,125300,732,05,061
+"Independence County, Arkansas",52361,111300,774,05,063
+"Izard County, Arkansas",46159,110600,616,05,065
+"Jackson County, Arkansas",41929,85700,650,05,067
+"Jefferson County, Arkansas",46855,105300,820,05,069
+"Johnson County, Arkansas",42470,119800,710,05,071
+"Lafayette County, Arkansas",40262,70900,659,05,073
+"Lawrence County, Arkansas",43606,84300,690,05,075
+"Lee County, Arkansas",33801,80600,641,05,077
+"Lincoln County, Arkansas",50526,112500,595,05,079
+"Little River County, Arkansas",58627,108200,683,05,081
+"Logan County, Arkansas",51131,121600,693,05,083
+"Lonoke County, Arkansas",68078,169600,944,05,085
+"Madison County, Arkansas",51514,148300,718,05,087
+"Marion County, Arkansas",42891,147100,749,05,089
+"Miller County, Arkansas",47613,137700,831,05,091
+"Mississippi County, Arkansas",50012,110000,750,05,093
+"Monroe County, Arkansas",41786,84600,543,05,095
+"Montgomery County, Arkansas",47103,126200,637,05,097
+"Nevada County, Arkansas",43421,85100,773,05,099
+"Newton County, Arkansas",50699,160500,577,05,101
+"Ouachita County, Arkansas",47348,96000,723,05,103
+"Perry County, Arkansas",53980,123400,716,05,105
+"Phillips County, Arkansas",37458,74100,719,05,107
+"Pike County, Arkansas",49248,99200,657,05,109
+"Poinsett County, Arkansas",43440,93900,642,05,111
+"Polk County, Arkansas",48449,120800,730,05,113
+"Pope County, Arkansas",51678,152000,810,05,115
+"Prairie County, Arkansas",47045,87200,645,05,117
+"Pulaski County, Arkansas",58326,187600,985,05,119
+"Randolph County, Arkansas",45993,110700,674,05,121
+"St. Francis County, Arkansas",39822,82400,748,05,123
+"Saline County, Arkansas",73236,194400,948,05,125
+"Scott County, Arkansas",45340,97600,702,05,127
+"Searcy County, Arkansas",42063,107100,611,05,129
+"Sebastian County, Arkansas",54047,154900,805,05,131
+"Sevier County, Arkansas",53567,99200,700,05,133
+"Sharp County, Arkansas",43332,89900,610,05,135
+"Stone County, Arkansas",37664,153700,669,05,137
+"Union County, Arkansas",49745,110900,775,05,139
+"Van Buren County, Arkansas",45768,117900,716,05,141
+"Washington County, Arkansas",61985,235500,935,05,143
+"White County, Arkansas",51144,150700,793,05,145
+"Woodruff County, Arkansas",49608,96100,582,05,147
+"Yell County, Arkansas",55879,128400,647,05,149
+"Alameda County, California",122488,999200,2229,06,001
+"Alpine County, California",101125,463900,-666666666,06,003
+"Amador County, California",74853,409600,1257,06,005
+"Butte County, California",66085,371600,1280,06,007
+"Calaveras County, California",77526,404200,1621,06,009
+"Colusa County, California",69619,360100,1061,06,011
+"Contra Costa County, California",120020,787300,2234,06,013
+"Del Norte County, California",61149,282500,1146,06,015
+"El Dorado County, California",99246,597600,1597,06,017
+"Fresno County, California",67756,338200,1207,06,019
+"Glenn County, California",64033,295400,978,06,021
+"Humboldt County, California",57881,386000,1191,06,023
+"Imperial County, California",53847,256000,961,06,025
+"Inyo County, California",63417,325900,1131,06,027
+"Kern County, California",63883,282800,1161,06,029
+"Kings County, California",68540,281400,1201,06,031
+"Lake County, California",56259,291300,1206,06,033
+"Lassen County, California",59515,233100,1038,06,035
+"Los Angeles County, California",83411,732200,1805,06,037
+"Madera County, California",73543,340300,1185,06,039
+"Marin County, California",142019,1291800,2487,06,041
+"Mariposa County, California",60021,335900,1134,06,043
+"Mendocino County, California",61335,463700,1240,06,045
+"Merced County, California",64772,342300,1200,06,047
+"Modoc County, California",54962,184900,796,06,049
+"Mono County, California",82038,496800,1259,06,051
+"Monterey County, California",91043,683700,1873,06,053
+"Napa County, California",105809,794500,2037,06,055
+"Nevada County, California",79395,559700,1487,06,057
+"Orange County, California",109361,862900,2248,06,059
+"Placer County, California",109375,627100,1874,06,061
+"Plumas County, California",67885,310100,1102,06,063
+"Riverside County, California",84505,462900,1711,06,065
+"Sacramento County, California",84010,465900,1599,06,067
+"San Benito County, California",104451,703200,1830,06,069
+"San Bernardino County, California",77423,438000,1584,06,071
+"San Diego County, California",96974,725200,2011,06,073
+"San Francisco County, California",136689,1348700,2316,06,075
+"San Joaquin County, California",82837,462000,1542,06,077
+"San Luis Obispo County, California",90158,726700,1800,06,079
+"San Mateo County, California",149907,1441300,2805,06,081
+"Santa Barbara County, California",92332,714800,1964,06,083
+"Santa Clara County, California",153792,1316800,2719,06,085
+"Santa Cruz County, California",104409,951300,2094,06,087
+"Shasta County, California",68347,327500,1232,06,089
+"Sierra County, California",61108,289400,1184,06,091
+"Siskiyou County, California",53898,260200,984,06,093
+"Solano County, California",97037,549100,1981,06,095
+"Sonoma County, California",99266,748500,2029,06,097
+"Stanislaus County, California",74872,393300,1433,06,099
+"Sutter County, California",72654,375400,1289,06,101
+"Tehama County, California",59029,290400,1119,06,103
+"Trinity County, California",47317,326200,928,06,105
+"Tulare County, California",64474,280900,1137,06,107
+"Tuolumne County, California",70432,377700,1129,06,109
+"Ventura County, California",102141,719100,2140,06,111
+"Yolo County, California",85097,555200,1655,06,113
+"Yuba County, California",66693,350600,1137,06,115
+"Adams County, Colorado",86297,425000,1632,08,001
+"Alamosa County, Colorado",52271,198500,815,08,003
+"Arapahoe County, Colorado",92292,480500,1708,08,005
+"Archuleta County, Colorado",66813,432400,1184,08,007
+"Baca County, Colorado",42115,119700,474,08,009
+"Bent County, Colorado",45776,110700,778,08,011
+"Boulder County, Colorado",99770,671100,1828,08,013
+"Broomfield County, Colorado",117541,581600,1923,08,014
+"Chaffee County, Colorado",65703,514900,1330,08,015
+"Cheyenne County, Colorado",65577,166300,860,08,017
+"Clear Creek County, Colorado",87169,506900,1201,08,019
+"Conejos County, Colorado",44093,154500,686,08,021
+"Costilla County, Colorado",34578,145200,691,08,023
+"Crowley County, Colorado",40685,92700,988,08,025
+"Custer County, Colorado",66250,327100,865,08,027
+"Delta County, Colorado",56349,291400,933,08,029
+"Denver County, Colorado",85853,540400,1665,08,031
+"Dolores County, Colorado",64708,208000,1513,08,033
+"Douglas County, Colorado",139010,635100,1953,08,035
+"Eagle County, Colorado",98887,728400,1868,08,037
+"Elbert County, Colorado",124360,623300,1436,08,039
+"El Paso County, Colorado",82748,390500,1507,08,041
+"Fremont County, Colorado",56165,264300,959,08,043
+"Garfield County, Colorado",82772,449300,1444,08,045
+"Gilpin County, Colorado",95902,465300,1263,08,047
+"Grand County, Colorado",79367,461200,1243,08,049
+"Gunnison County, Colorado",76538,530300,1168,08,051
+"Hinsdale County, Colorado",58712,369200,979,08,053
+"Huerfano County, Colorado",49631,231200,735,08,055
+"Jackson County, Colorado",38686,227300,1266,08,057
+"Jefferson County, Colorado",103167,556800,1696,08,059
+"Kiowa County, Colorado",45250,127400,813,08,061
+"Kit Carson County, Colorado",58992,182700,931,08,063
+"Lake County, Colorado",78942,331000,1554,08,065
+"La Plata County, Colorado",81936,497800,1344,08,067
+"Larimer County, Colorado",87199,488300,1584,08,069
+"Las Animas County, Colorado",48965,190900,806,08,071
+"Lincoln County, Colorado",59167,238000,820,08,073
+"Logan County, Colorado",54864,203100,854,08,075
+"Mesa County, Colorado",68077,312600,1089,08,077
+"Mineral County, Colorado",58929,379000,824,08,079
+"Moffat County, Colorado",63983,247500,974,08,081
+"Montezuma County, Colorado",61377,282500,893,08,083
+"Montrose County, Colorado",62817,314100,1061,08,085
+"Morgan County, Colorado",70471,277400,1038,08,087
+"Otero County, Colorado",47500,132600,802,08,089
+"Ouray County, Colorado",78750,596400,1239,08,091
+"Park County, Colorado",85019,458600,1788,08,093
+"Phillips County, Colorado",58474,258200,848,08,095
+"Pitkin County, Colorado",96123,912300,1772,08,097
+"Prowers County, Colorado",49422,120200,764,08,099
+"Pueblo County, Colorado",59436,238400,967,08,101
+"Rio Blanco County, Colorado",69882,231800,893,08,103
+"Rio Grande County, Colorado",57591,202300,649,08,105
+"Routt County, Colorado",95144,691800,1721,08,107
+"Saguache County, Colorado",51946,166500,720,08,109
+"San Juan County, Colorado",67344,344600,1031,08,111
+"San Miguel County, Colorado",72829,561400,1267,08,113
+"Sedgwick County, Colorado",45855,136000,692,08,115
+"Summit County, Colorado",100611,760000,1807,08,117
+"Teller County, Colorado",69655,405500,1609,08,119
+"Washington County, Colorado",59087,208300,908,08,121
+"Weld County, Colorado",89182,412200,1351,08,123
+"Yuma County, Colorado",60118,201500,866,08,125
+"Capitol Planning Region, Connecticut",88190,283800,1297,09,110
+"Greater Bridgeport Planning Region, Connecticut",83147,372000,1446,09,120
+"Lower Connecticut River Valley Planning Region, Connecticut",99742,341300,1345,09,130
+"Naugatuck Valley Planning Region, Connecticut",82939,273500,1218,09,140
+"Northeastern Connecticut Planning Region, Connecticut",83119,268500,1119,09,150
+"Northwest Hills Planning Region, Connecticut",87971,296800,1149,09,160
+"South Central Connecticut Planning Region, Connecticut",83617,309600,1408,09,170
+"Southeastern Connecticut Planning Region, Connecticut",80330,275900,1254,09,180
+"Western Connecticut Planning Region, Connecticut",118930,595600,1952,09,190
+"Kent County, Delaware",69278,272300,1224,10,001
+"New Castle County, Delaware",85309,312000,1327,10,003
+"Sussex County, Delaware",75406,324400,1162,10,005
+"District of Columbia, District of Columbia",101722,705000,1817,11,001
+"Alachua County, Florida",57566,245600,1191,12,001
+"Baker County, Florida",67872,198900,959,12,003
+"Bay County, Florida",65999,246800,1311,12,005
+"Bradford County, Florida",54759,153900,902,12,007
+"Brevard County, Florida",71308,278000,1327,12,009
+"Broward County, Florida",70331,348600,1683,12,011
+"Calhoun County, Florida",41526,118100,610,12,013
+"Charlotte County, Florida",62164,265800,1206,12,015
+"Citrus County, Florida",52569,190800,1000,12,017
+"Clay County, Florida",82242,254500,1372,12,019
+"Collier County, Florida",82011,443700,1599,12,021
+"Columbia County, Florida",53501,165300,905,12,023
+"DeSoto County, Florida",45000,139500,861,12,027
+"Dixie County, Florida",45057,93200,805,12,029
+"Duval County, Florida",65579,251300,1293,12,031
+"Escambia County, Florida",61642,206400,1170,12,033
+"Flagler County, Florida",69251,293700,1561,12,035
+"Franklin County, Florida",58107,236100,1045,12,037
+"Gadsden County, Florida",45721,137300,781,12,039
+"Gilchrist County, Florida",56823,165500,801,12,041
+"Glades County, Florida",37221,91300,832,12,043
+"Gulf County, Florida",56250,197700,1143,12,045
+"Hamilton County, Florida",47668,100800,778,12,047
+"Hardee County, Florida",44665,118700,904,12,049
+"Hendry County, Florida",49259,153200,892,12,051
+"Hernando County, Florida",59202,214700,1155,12,053
+"Highlands County, Florida",53679,155900,919,12,055
+"Hillsborough County, Florida",70612,294900,1413,12,057
+"Holmes County, Florida",46063,94900,792,12,059
+"Indian River County, Florida",67543,284400,1183,12,061
+"Jackson County, Florida",46144,113300,756,12,063
+"Jefferson County, Florida",51573,167600,727,12,065
+"Lafayette County, Florida",57852,118600,853,12,067
+"Lake County, Florida",66239,262500,1323,12,069
+"Lee County, Florida",69368,290900,1466,12,071
+"Leon County, Florida",61317,256900,1157,12,073
+"Levy County, Florida",49933,151800,798,12,075
+"Liberty County, Florida",51723,113300,884,12,077
+"Madison County, Florida",43386,92400,832,12,079
+"Manatee County, Florida",71385,323900,1418,12,081
+"Marion County, Florida",55265,194900,1092,12,083
+"Martin County, Florida",77894,359200,1374,12,085
+"Miami-Dade County, Florida",64215,387000,1623,12,086
+"Monroe County, Florida",80111,696900,1919,12,087
+"Nassau County, Florida",84085,306800,1171,12,089
+"Okaloosa County, Florida",73988,295400,1382,12,091
+"Okeechobee County, Florida",50476,158500,963,12,093
+"Orange County, Florida",72629,329000,1553,12,095
+"Osceola County, Florida",64312,285200,1537,12,097
+"Palm Beach County, Florida",76066,368300,1700,12,099
+"Pasco County, Florida",63187,233600,1282,12,101
+"Pinellas County, Florida",66406,284300,1389,12,103
+"Polk County, Florida",60901,215700,1192,12,105
+"Putnam County, Florida",44852,125700,844,12,107
+"St. Johns County, Florida",100020,416100,1601,12,109
+"St. Lucie County, Florida",66154,275900,1363,12,111
+"Santa Rosa County, Florida",84715,272500,1386,12,113
+"Sarasota County, Florida",77213,338500,1590,12,115
+"Seminole County, Florida",79490,329300,1545,12,117
+"Sumter County, Florida",70105,324400,1185,12,119
+"Suwannee County, Florida",49729,136500,760,12,121
+"Taylor County, Florida",46239,89300,909,12,123
+"Union County, Florida",64043,146200,785,12,125
+"Volusia County, Florida",63075,251400,1271,12,127
+"Wakulla County, Florida",72035,198600,1041,12,129
+"Walton County, Florida",74832,327000,1463,12,131
+"Washington County, Florida",47536,137600,853,12,133
+"Appling County, Georgia",43268,88500,683,13,001
+"Atkinson County, Georgia",38007,77100,566,13,003
+"Bacon County, Georgia",43938,95600,685,13,005
+"Baker County, Georgia",45417,121600,596,13,007
+"Baldwin County, Georgia",54699,154400,832,13,009
+"Banks County, Georgia",69096,229900,776,13,011
+"Barrow County, Georgia",75053,228400,1137,13,013
+"Bartow County, Georgia",74812,237000,1090,13,015
+"Ben Hill County, Georgia",38255,100000,668,13,017
+"Berrien County, Georgia",48670,108300,718,13,019
+"Bibb County, Georgia",48897,155200,967,13,021
+"Bleckley County, Georgia",56021,121600,757,13,023
+"Brantley County, Georgia",40166,91900,728,13,025
+"Brooks County, Georgia",42263,128400,738,13,027
+"Bryan County, Georgia",90627,276100,1390,13,029
+"Bulloch County, Georgia",53675,172500,931,13,031
+"Burke County, Georgia",50321,98300,747,13,033
+"Butts County, Georgia",60076,200000,961,13,035
+"Calhoun County, Georgia",48663,77100,676,13,037
+"Camden County, Georgia",68104,213400,1136,13,039
+"Candler County, Georgia",45519,141500,682,13,043
+"Carroll County, Georgia",66895,196900,1055,13,045
+"Catoosa County, Georgia",68896,191200,921,13,047
+"Charlton County, Georgia",45770,107500,704,13,049
+"Chatham County, Georgia",66171,256400,1284,13,051
+"Chattahoochee County, Georgia",52943,129300,1260,13,053
+"Chattooga County, Georgia",43556,86400,753,13,055
+"Cherokee County, Georgia",100824,358400,1580,13,057
+"Clarke County, Georgia",48692,242600,1045,13,059
+"Clay County, Georgia",43264,81200,383,13,061
+"Clayton County, Georgia",56207,167200,1216,13,063
+"Clinch County, Georgia",53350,73900,547,13,065
+"Cobb County, Georgia",94244,346000,1535,13,067
+"Coffee County, Georgia",48398,122500,702,13,069
+"Colquitt County, Georgia",47235,113900,747,13,071
+"Columbia County, Georgia",92571,259000,1295,13,073
+"Cook County, Georgia",46706,113600,887,13,075
+"Coweta County, Georgia",90031,291900,1326,13,077
+"Crawford County, Georgia",56948,149400,677,13,079
+"Crisp County, Georgia",47463,106900,735,13,081
+"Dade County, Georgia",59531,157900,861,13,083
+"Dawson County, Georgia",84516,312600,1360,13,085
+"Decatur County, Georgia",47383,140800,796,13,087
+"DeKalb County, Georgia",76044,301100,1464,13,089
+"Dodge County, Georgia",46091,104600,695,13,091
+"Dooly County, Georgia",54109,94500,717,13,093
+"Dougherty County, Georgia",45640,119100,898,13,095
+"Douglas County, Georgia",76930,227800,1326,13,097
+"Early County, Georgia",48355,126500,803,13,099
+"Echols County, Georgia",61184,114900,789,13,101
+"Effingham County, Georgia",79474,219000,1098,13,103
+"Elbert County, Georgia",48190,104500,828,13,105
+"Emanuel County, Georgia",47905,87500,724,13,107
+"Evans County, Georgia",55222,130500,715,13,109
+"Fannin County, Georgia",54857,260100,813,13,111
+"Fayette County, Georgia",105910,369700,1693,13,113
+"Floyd County, Georgia",57868,174000,890,13,115
+"Forsyth County, Georgia",131660,451100,1779,13,117
+"Franklin County, Georgia",52597,146700,751,13,119
+"Fulton County, Georgia",86267,398300,1529,13,121
+"Gilmer County, Georgia",70334,259700,907,13,123
+"Glascock County, Georgia",60469,117300,779,13,125
+"Glynn County, Georgia",65970,238000,1031,13,127
+"Gordon County, Georgia",57555,179100,830,13,129
+"Grady County, Georgia",51929,147000,806,13,131
+"Greene County, Georgia",77527,308000,825,13,133
+"Gwinnett County, Georgia",82296,307300,1594,13,135
+"Habersham County, Georgia",61292,188800,861,13,137
+"Hall County, Georgia",74153,277900,1179,13,139
+"Hancock County, Georgia",31767,93500,576,13,141
+"Haralson County, Georgia",65940,187700,837,13,143
+"Harris County, Georgia",85936,273200,869,13,145
+"Hart County, Georgia",61765,180500,782,13,147
+"Heard County, Georgia",62965,134900,815,13,149
+"Henry County, Georgia",79663,245200,1411,13,151
+"Houston County, Georgia",76968,189500,1094,13,153
+"Irwin County, Georgia",46383,94700,772,13,155
+"Jackson County, Georgia",82056,280600,1007,13,157
+"Jasper County, Georgia",57374,184000,1009,13,159
+"Jeff Davis County, Georgia",41780,106800,626,13,161
+"Jefferson County, Georgia",46865,90900,701,13,163
+"Jenkins County, Georgia",31463,81800,665,13,165
+"Johnson County, Georgia",47796,81300,590,13,167
+"Jones County, Georgia",66288,159500,850,13,169
+"Lamar County, Georgia",64966,177000,888,13,171
+"Lanier County, Georgia",39971,150200,813,13,173
+"Laurens County, Georgia",46776,132000,722,13,175
+"Lee County, Georgia",83632,208800,1144,13,177
+"Liberty County, Georgia",55149,158400,1178,13,179
+"Lincoln County, Georgia",50754,164300,724,13,181
+"Long County, Georgia",56819,159900,846,13,183
+"Lowndes County, Georgia",52821,177800,951,13,185
+"Lumpkin County, Georgia",67592,249400,1055,13,187
+"McDuffie County, Georgia",54752,140900,834,13,189
+"McIntosh County, Georgia",51262,157600,760,13,191
+"Macon County, Georgia",33960,78100,627,13,193
+"Madison County, Georgia",53626,170600,884,13,195
+"Marion County, Georgia",48836,111300,663,13,197
+"Meriwether County, Georgia",52392,147200,864,13,199
+"Miller County, Georgia",52132,119400,698,13,201
+"Mitchell County, Georgia",45966,98400,725,13,205
+"Monroe County, Georgia",74867,204100,872,13,207
+"Montgomery County, Georgia",49138,105300,684,13,209
+"Morgan County, Georgia",81524,293300,1003,13,211
+"Murray County, Georgia",60617,153700,800,13,213
+"Muscogee County, Georgia",54561,168400,1038,13,215
+"Newton County, Georgia",70732,200300,1264,13,217
+"Oconee County, Georgia",116221,389200,1391,13,219
+"Oglethorpe County, Georgia",66672,176300,789,13,221
+"Paulding County, Georgia",89237,251100,1464,13,223
+"Peach County, Georgia",60940,170500,817,13,225
+"Pickens County, Georgia",72558,263200,990,13,227
+"Pierce County, Georgia",54861,116800,764,13,229
+"Pike County, Georgia",83866,234700,989,13,231
+"Polk County, Georgia",51956,151400,814,13,233
+"Pulaski County, Georgia",42545,120500,863,13,235
+"Putnam County, Georgia",60825,203300,934,13,237
+"Quitman County, Georgia",38889,85800,740,13,239
+"Rabun County, Georgia",57261,236900,945,13,241
+"Randolph County, Georgia",24638,83800,557,13,243
+"Richmond County, Georgia",50605,142100,1024,13,245
+"Rockdale County, Georgia",68999,221800,1263,13,247
+"Schley County, Georgia",53274,154300,775,13,249
+"Screven County, Georgia",49941,107800,632,13,251
+"Seminole County, Georgia",46063,110300,813,13,253
+"Spalding County, Georgia",57367,178800,1024,13,255
+"Stephens County, Georgia",52901,154200,797,13,257
+"Stewart County, Georgia",43094,72500,588,13,259
+"Sumter County, Georgia",38899,130000,812,13,261
+"Talbot County, Georgia",48065,119400,864,13,263
+"Taliaferro County, Georgia",45881,69200,693,13,265
+"Tattnall County, Georgia",51868,115600,609,13,267
+"Taylor County, Georgia",40727,90100,730,13,269
+"Telfair County, Georgia",41801,90000,644,13,271
+"Terrell County, Georgia",43507,97000,709,13,273
+"Thomas County, Georgia",55958,178900,974,13,275
+"Tift County, Georgia",52561,140700,760,13,277
+"Toombs County, Georgia",47310,124800,661,13,279
+"Towns County, Georgia",55574,278700,839,13,281
+"Treutlen County, Georgia",38641,98500,653,13,283
+"Troup County, Georgia",53599,166700,956,13,285
+"Turner County, Georgia",39666,85600,617,13,287
+"Twiggs County, Georgia",50446,89300,727,13,289
+"Union County, Georgia",59783,252100,781,13,291
+"Upson County, Georgia",48740,136500,778,13,293
+"Walker County, Georgia",52276,149600,847,13,295
+"Walton County, Georgia",79425,267400,1192,13,297
+"Ware County, Georgia",44138,94600,760,13,299
+"Warren County, Georgia",45091,82700,674,13,301
+"Washington County, Georgia",43810,113700,777,13,303
+"Wayne County, Georgia",49847,142200,805,13,305
+"Webster County, Georgia",35000,77100,652,13,307
+"Wheeler County, Georgia",36354,82600,414,13,309
+"White County, Georgia",66256,232000,950,13,311
+"Whitfield County, Georgia",59659,175000,849,13,313
+"Wilcox County, Georgia",46759,65300,611,13,315
+"Wilkes County, Georgia",51780,92500,777,13,317
+"Wilkinson County, Georgia",40757,87600,715,13,319
+"Worth County, Georgia",56496,98000,875,13,321
+"Hawaii County, Hawaii",74238,454900,1352,15,001
+"Honolulu County, Hawaii",99816,832200,1976,15,003
+"Kalawao County, Hawaii",87813,-666666666,1297,15,005
+"Kauai County, Hawaii",88869,742900,1686,15,007
+"Maui County, Hawaii",95379,800100,1805,15,009
+"Ada County, Idaho",83881,423500,1320,16,001
+"Adams County, Idaho",55891,284300,763,16,003
+"Bannock County, Idaho",60998,233500,823,16,005
+"Bear Lake County, Idaho",63244,194700,636,16,007
+"Benewah County, Idaho",54191,241700,812,16,009
+"Bingham County, Idaho",69433,230500,787,16,011
+"Blaine County, Idaho",81794,558600,1238,16,013
+"Boise County, Idaho",70776,369300,837,16,015
+"Bonner County, Idaho",61816,378200,995,16,017
+"Bonneville County, Idaho",73103,288300,971,16,019
+"Boundary County, Idaho",58810,318600,802,16,021
+"Butte County, Idaho",37358,194700,573,16,023
+"Camas County, Idaho",63750,225000,950,16,025
+"Canyon County, Idaho",68473,306200,1138,16,027
+"Caribou County, Idaho",65380,204400,709,16,029
+"Cassia County, Idaho",63525,227100,874,16,031
+"Clark County, Idaho",53500,172500,727,16,033
+"Clearwater County, Idaho",55885,213000,838,16,035
+"Custer County, Idaho",60357,282000,771,16,037
+"Elmore County, Idaho",55000,235200,1030,16,039
+"Franklin County, Idaho",61679,269100,792,16,041
+"Fremont County, Idaho",67015,243700,750,16,043
+"Gem County, Idaho",65204,324700,827,16,045
+"Gooding County, Idaho",60938,197800,841,16,047
+"Idaho County, Idaho",54745,258900,766,16,049
+"Jefferson County, Idaho",77491,284700,971,16,051
+"Jerome County, Idaho",67347,234300,834,16,053
+"Kootenai County, Idaho",71949,407000,1216,16,055
+"Latah County, Idaho",62258,309300,869,16,057
+"Lemhi County, Idaho",49216,254800,725,16,059
+"Lewis County, Idaho",46484,184800,662,16,061
+"Lincoln County, Idaho",62250,183400,804,16,063
+"Madison County, Idaho",53025,324300,916,16,065
+"Minidoka County, Idaho",63594,198400,871,16,067
+"Nez Perce County, Idaho",65023,259600,888,16,069
+"Oneida County, Idaho",67383,226000,884,16,071
+"Owyhee County, Idaho",58440,247200,734,16,073
+"Payette County, Idaho",62721,265500,823,16,075
+"Power County, Idaho",56671,174200,720,16,077
+"Shoshone County, Idaho",44807,183200,823,16,079
+"Teton County, Idaho",88906,479800,1071,16,081
+"Twin Falls County, Idaho",61183,262200,951,16,083
+"Valley County, Idaho",72878,471000,962,16,085
+"Washington County, Idaho",50046,212000,881,16,087
+"Adams County, Illinois",63767,151300,782,17,001
+"Alexander County, Illinois",40365,58600,652,17,003
+"Bond County, Illinois",58617,130300,698,17,005
+"Boone County, Illinois",80502,181700,938,17,007
+"Brown County, Illinois",64760,122100,625,17,009
+"Bureau County, Illinois",64165,120200,787,17,011
+"Calhoun County, Illinois",88059,160900,448,17,013
+"Carroll County, Illinois",61539,109900,751,17,015
+"Cass County, Illinois",64826,92000,681,17,017
+"Champaign County, Illinois",61090,192600,977,17,019
+"Christian County, Illinois",56933,108800,705,17,021
+"Clark County, Illinois",65874,112400,816,17,023
+"Clay County, Illinois",58028,103600,706,17,025
+"Clinton County, Illinois",78054,171500,888,17,027
+"Coles County, Illinois",53732,114000,778,17,029
+"Cook County, Illinois",78304,293700,1318,17,031
+"Crawford County, Illinois",64163,108200,763,17,033
+"Cumberland County, Illinois",71274,116000,683,17,035
+"DeKalb County, Illinois",68617,218600,1024,17,037
+"De Witt County, Illinois",61823,121100,801,17,039
+"Douglas County, Illinois",67177,137100,748,17,041
+"DuPage County, Illinois",107035,361700,1551,17,043
+"Edgar County, Illinois",56687,94100,716,17,045
+"Edwards County, Illinois",60784,92700,710,17,047
+"Effingham County, Illinois",73181,166500,697,17,049
+"Fayette County, Illinois",51962,111500,716,17,051
+"Ford County, Illinois",58930,113400,708,17,053
+"Franklin County, Illinois",51031,87500,725,17,055
+"Fulton County, Illinois",57223,99800,782,17,057
+"Gallatin County, Illinois",51868,81000,532,17,059
+"Greene County, Illinois",58900,92400,741,17,061
+"Grundy County, Illinois",89993,245400,1126,17,063
+"Hamilton County, Illinois",60574,100300,690,17,065
+"Hancock County, Illinois",61026,104200,736,17,067
+"Hardin County, Illinois",53026,90600,318,17,069
+"Henderson County, Illinois",64946,99800,732,17,071
+"Henry County, Illinois",66313,138900,814,17,073
+"Iroquois County, Illinois",62866,120900,773,17,075
+"Jackson County, Illinois",44847,123400,757,17,077
+"Jasper County, Illinois",67429,117900,770,17,079
+"Jefferson County, Illinois",58384,115000,838,17,081
+"Jersey County, Illinois",77607,161800,778,17,083
+"Jo Daviess County, Illinois",67729,179300,768,17,085
+"Johnson County, Illinois",63295,141200,630,17,087
+"Kane County, Illinois",96400,290100,1335,17,089
+"Kankakee County, Illinois",65489,176800,1025,17,091
+"Kendall County, Illinois",106358,288100,1695,17,093
+"Knox County, Illinois",50263,96800,694,17,095
+"Lake County, Illinois",104553,313700,1382,17,097
+"LaSalle County, Illinois",67942,147400,874,17,099
+"Lawrence County, Illinois",55811,93900,781,17,101
+"Lee County, Illinois",64588,147100,806,17,103
+"Livingston County, Illinois",68175,128100,836,17,105
+"Logan County, Illinois",62547,118200,761,17,107
+"McDonough County, Illinois",48904,100400,688,17,109
+"McHenry County, Illinois",100101,270600,1310,17,111
+"McLean County, Illinois",75356,191300,941,17,113
+"Macon County, Illinois",59622,119800,774,17,115
+"Macoupin County, Illinois",64706,121300,796,17,117
+"Madison County, Illinois",71759,159400,938,17,119
+"Marion County, Illinois",59099,96200,734,17,121
+"Marshall County, Illinois",64940,124600,746,17,123
+"Mason County, Illinois",58479,97000,747,17,125
+"Massac County, Illinois",57365,115200,738,17,127
+"Menard County, Illinois",84846,177100,748,17,129
+"Mercer County, Illinois",67028,131000,759,17,131
+"Monroe County, Illinois",100685,254100,956,17,133
+"Montgomery County, Illinois",61796,102000,684,17,135
+"Morgan County, Illinois",61188,122000,700,17,137
+"Moultrie County, Illinois",72833,116400,767,17,139
+"Ogle County, Illinois",75782,172900,841,17,141
+"Peoria County, Illinois",63409,150400,909,17,143
+"Perry County, Illinois",56338,102000,656,17,145
+"Piatt County, Illinois",81151,168300,917,17,147
+"Pike County, Illinois",55514,97000,641,17,149
+"Pope County, Illinois",57582,137500,393,17,151
+"Pulaski County, Illinois",41038,81600,599,17,153
+"Putnam County, Illinois",75726,161500,766,17,155
+"Randolph County, Illinois",63860,129400,740,17,157
+"Richland County, Illinois",61607,106400,724,17,159
+"Rock Island County, Illinois",64435,139800,846,17,161
+"St. Clair County, Illinois",68915,158500,1002,17,163
+"Saline County, Illinois",51710,87900,720,17,165
+"Sangamon County, Illinois",71653,162400,927,17,167
+"Schuyler County, Illinois",63737,100500,817,17,169
+"Scott County, Illinois",70500,95000,619,17,171
+"Shelby County, Illinois",65585,125200,768,17,173
+"Stark County, Illinois",58125,95900,758,17,175
+"Stephenson County, Illinois",57527,122000,755,17,177
+"Tazewell County, Illinois",74606,159100,850,17,179
+"Union County, Illinois",54090,129300,710,17,181
+"Vermilion County, Illinois",52787,91000,769,17,183
+"Wabash County, Illinois",54074,94100,728,17,185
+"Warren County, Illinois",62700,98200,697,17,187
+"Washington County, Illinois",75111,147100,801,17,189
+"Wayne County, Illinois",53522,107900,607,17,191
+"White County, Illinois",54605,101000,672,17,193
+"Whiteside County, Illinois",62828,122200,785,17,195
+"Will County, Illinois",103678,283600,1342,17,197
+"Williamson County, Illinois",60325,139500,824,17,199
+"Winnebago County, Illinois",61738,146800,941,17,201
+"Woodford County, Illinois",80093,186100,938,17,203
+"Adams County, Indiana",61731,164500,762,18,001
+"Allen County, Indiana",66222,173600,924,18,003
+"Bartholomew County, Indiana",76912,197500,1063,18,005
+"Benton County, Indiana",58620,122600,805,18,007
+"Blackford County, Indiana",51108,90200,701,18,009
+"Boone County, Indiana",103038,320000,1190,18,011
+"Brown County, Indiana",73933,227600,902,18,013
+"Carroll County, Indiana",61464,152900,846,18,015
+"Cass County, Indiana",55862,110600,747,18,017
+"Clark County, Indiana",69005,195100,1002,18,019
+"Clay County, Indiana",68364,130000,788,18,021
+"Clinton County, Indiana",59515,140100,844,18,023
+"Crawford County, Indiana",46706,105500,624,18,025
+"Daviess County, Indiana",64113,174000,820,18,027
+"Dearborn County, Indiana",80352,210800,863,18,029
+"Decatur County, Indiana",71566,174400,815,18,031
+"DeKalb County, Indiana",68110,157700,783,18,033
+"Delaware County, Indiana",53377,120500,841,18,035
+"Dubois County, Indiana",68945,187000,771,18,037
+"Elkhart County, Indiana",63978,181800,945,18,039
+"Fayette County, Indiana",52219,99100,763,18,041
+"Floyd County, Indiana",75686,214800,943,18,043
+"Fountain County, Indiana",60559,123400,793,18,045
+"Franklin County, Indiana",75985,200700,743,18,047
+"Fulton County, Indiana",62644,143400,795,18,049
+"Gibson County, Indiana",64153,159700,818,18,051
+"Grant County, Indiana",53033,109300,774,18,053
+"Greene County, Indiana",57771,116400,740,18,055
+"Hamilton County, Indiana",114866,350900,1412,18,057
+"Hancock County, Indiana",85262,235500,1058,18,059
+"Harrison County, Indiana",71302,202900,847,18,061
+"Hendricks County, Indiana",95261,257700,1271,18,063
+"Henry County, Indiana",57632,124900,787,18,065
+"Howard County, Indiana",62014,143100,855,18,067
+"Huntington County, Indiana",59894,134000,802,18,069
+"Jackson County, Indiana",65609,161300,905,18,071
+"Jasper County, Indiana",77777,190700,906,18,073
+"Jay County, Indiana",52231,101500,771,18,075
+"Jefferson County, Indiana",57801,168100,798,18,077
+"Jennings County, Indiana",66892,133200,873,18,079
+"Johnson County, Indiana",82730,240700,1155,18,081
+"Knox County, Indiana",58173,122100,746,18,083
+"Kosciusko County, Indiana",70945,183300,946,18,085
+"LaGrange County, Indiana",81658,230300,817,18,087
+"Lake County, Indiana",66375,195100,1039,18,089
+"LaPorte County, Indiana",66854,166200,860,18,091
+"Lawrence County, Indiana",64210,146700,776,18,093
+"Madison County, Indiana",60060,135100,888,18,095
+"Marion County, Indiana",59504,184100,1042,18,097
+"Marshall County, Indiana",66016,170800,882,18,099
+"Martin County, Indiana",65489,142400,603,18,101
+"Miami County, Indiana",59551,112800,776,18,103
+"Monroe County, Indiana",60308,240600,1105,18,105
+"Montgomery County, Indiana",62937,156400,787,18,107
+"Morgan County, Indiana",79134,200600,952,18,109
+"Newton County, Indiana",63673,147900,811,18,111
+"Noble County, Indiana",70286,168100,774,18,113
+"Ohio County, Indiana",66333,189600,852,18,115
+"Orange County, Indiana",60775,125100,767,18,117
+"Owen County, Indiana",57947,151400,843,18,119
+"Parke County, Indiana",63393,121500,780,18,121
+"Perry County, Indiana",58936,136700,632,18,123
+"Pike County, Indiana",64182,127000,648,18,125
+"Porter County, Indiana",82915,242300,1092,18,127
+"Posey County, Indiana",75594,200900,735,18,129
+"Pulaski County, Indiana",56823,131500,702,18,131
+"Putnam County, Indiana",70609,175600,866,18,133
+"Randolph County, Indiana",59674,97600,758,18,135
+"Ripley County, Indiana",70285,188400,750,18,137
+"Rush County, Indiana",62386,147200,802,18,139
+"St. Joseph County, Indiana",61877,165700,969,18,141
+"Scott County, Indiana",49343,137200,813,18,143
+"Shelby County, Indiana",66449,170000,910,18,145
+"Spencer County, Indiana",66168,168200,715,18,147
+"Starke County, Indiana",59916,145600,656,18,149
+"Steuben County, Indiana",68837,187500,896,18,151
+"Sullivan County, Indiana",54556,115200,797,18,153
+"Switzerland County, Indiana",66525,162000,697,18,155
+"Tippecanoe County, Indiana",55728,199300,1020,18,157
+"Tipton County, Indiana",71947,150700,842,18,159
+"Union County, Indiana",68514,149500,809,18,161
+"Vanderburgh County, Indiana",58839,162800,930,18,163
+"Vermillion County, Indiana",59567,99400,783,18,165
+"Vigo County, Indiana",52789,130300,853,18,167
+"Wabash County, Indiana",66194,135800,731,18,169
+"Warren County, Indiana",72833,151400,841,18,171
+"Warrick County, Indiana",91105,215600,964,18,173
+"Washington County, Indiana",60695,158200,714,18,175
+"Wayne County, Indiana",54854,119400,793,18,177
+"Wells County, Indiana",68074,161300,803,18,179
+"White County, Indiana",65345,153200,819,18,181
+"Whitley County, Indiana",73636,189800,902,18,183
+"Adair County, Iowa",63172,131600,723,19,001
+"Adams County, Iowa",64750,109400,787,19,003
+"Allamakee County, Iowa",64049,156900,721,19,005
+"Appanoose County, Iowa",50684,113900,757,19,007
+"Audubon County, Iowa",54973,99900,735,19,009
+"Benton County, Iowa",79444,189000,766,19,011
+"Black Hawk County, Iowa",62329,172500,932,19,013
+"Boone County, Iowa",75759,171600,852,19,015
+"Bremer County, Iowa",84727,202600,783,19,017
+"Buchanan County, Iowa",73493,166200,788,19,019
+"Buena Vista County, Iowa",62662,138100,781,19,021
+"Butler County, Iowa",65743,146300,749,19,023
+"Calhoun County, Iowa",65614,104900,696,19,025
+"Carroll County, Iowa",68041,162000,697,19,027
+"Cass County, Iowa",60815,127400,699,19,029
+"Cedar County, Iowa",76959,180700,830,19,031
+"Cerro Gordo County, Iowa",63149,145200,812,19,033
+"Cherokee County, Iowa",63638,145300,655,19,035
+"Chickasaw County, Iowa",72734,151700,745,19,037
+"Clarke County, Iowa",63120,127200,701,19,039
+"Clay County, Iowa",61756,151400,752,19,041
+"Clayton County, Iowa",60441,149500,738,19,043
+"Clinton County, Iowa",61080,144900,795,19,045
+"Crawford County, Iowa",61188,118400,732,19,047
+"Dallas County, Iowa",99533,314900,1198,19,049
+"Davis County, Iowa",77176,140300,835,19,051
+"Decatur County, Iowa",56068,97000,621,19,053
+"Delaware County, Iowa",75896,154600,732,19,055
+"Des Moines County, Iowa",58084,135300,882,19,057
+"Dickinson County, Iowa",72446,236100,902,19,059
+"Dubuque County, Iowa",73495,210300,912,19,061
+"Emmet County, Iowa",64461,102700,724,19,063
+"Fayette County, Iowa",56043,123000,780,19,065
+"Floyd County, Iowa",62356,128800,627,19,067
+"Franklin County, Iowa",62214,108200,707,19,069
+"Fremont County, Iowa",69375,140400,709,19,071
+"Greene County, Iowa",56884,119100,828,19,073
+"Grundy County, Iowa",80701,166300,742,19,075
+"Guthrie County, Iowa",75795,153100,788,19,077
+"Hamilton County, Iowa",66685,116000,830,19,079
+"Hancock County, Iowa",67865,116000,782,19,081
+"Hardin County, Iowa",64656,109300,752,19,083
+"Harrison County, Iowa",75830,152000,819,19,085
+"Henry County, Iowa",62365,145200,727,19,087
+"Howard County, Iowa",63947,125100,708,19,089
+"Humboldt County, Iowa",66617,134300,662,19,091
+"Ida County, Iowa",63125,108000,646,19,093
+"Iowa County, Iowa",69787,175600,732,19,095
+"Jackson County, Iowa",69709,162100,726,19,097
+"Jasper County, Iowa",67784,163800,812,19,099
+"Jefferson County, Iowa",52210,141500,838,19,101
+"Johnson County, Iowa",72977,277800,1086,19,103
+"Jones County, Iowa",68781,165200,693,19,105
+"Keokuk County, Iowa",60016,105500,744,19,107
+"Kossuth County, Iowa",62553,118800,818,19,109
+"Lee County, Iowa",58094,121000,782,19,111
+"Linn County, Iowa",75457,188800,878,19,113
+"Louisa County, Iowa",72500,125500,747,19,115
+"Lucas County, Iowa",63405,111000,773,19,117
+"Lyon County, Iowa",73735,190800,776,19,119
+"Madison County, Iowa",88110,230500,932,19,121
+"Mahaska County, Iowa",65200,135100,773,19,123
+"Marion County, Iowa",74193,192300,845,19,125
+"Marshall County, Iowa",70828,125900,832,19,127
+"Mills County, Iowa",81907,225500,843,19,129
+"Mitchell County, Iowa",66056,149200,720,19,131
+"Monona County, Iowa",59897,108700,761,19,133
+"Monroe County, Iowa",76324,128000,723,19,135
+"Montgomery County, Iowa",61261,99300,718,19,137
+"Muscatine County, Iowa",67427,159000,936,19,139
+"O'Brien County, Iowa",65076,141900,691,19,141
+"Osceola County, Iowa",67561,114800,801,19,143
+"Page County, Iowa",58264,112400,742,19,145
+"Palo Alto County, Iowa",67306,117000,631,19,147
+"Plymouth County, Iowa",79963,199800,816,19,149
+"Pocahontas County, Iowa",61434,90400,735,19,151
+"Polk County, Iowa",78827,232000,1060,19,153
+"Pottawattamie County, Iowa",68718,169400,956,19,155
+"Poweshiek County, Iowa",61192,173600,850,19,157
+"Ringgold County, Iowa",67898,143100,699,19,159
+"Sac County, Iowa",68778,119500,622,19,161
+"Scott County, Iowa",72792,198000,919,19,163
+"Shelby County, Iowa",70295,152900,879,19,165
+"Sioux County, Iowa",81914,220700,795,19,167
+"Story County, Iowa",66197,229100,991,19,169
+"Tama County, Iowa",65483,129400,829,19,171
+"Taylor County, Iowa",65926,104500,636,19,173
+"Union County, Iowa",56495,113800,712,19,175
+"Van Buren County, Iowa",58417,107700,661,19,177
+"Wapello County, Iowa",56209,105800,909,19,179
+"Warren County, Iowa",89741,234300,943,19,181
+"Washington County, Iowa",71122,182400,849,19,183
+"Wayne County, Iowa",58257,98700,627,19,185
+"Webster County, Iowa",65335,130400,747,19,187
+"Winnebago County, Iowa",62853,121700,669,19,189
+"Winneshiek County, Iowa",67770,225400,763,19,191
+"Woodbury County, Iowa",68399,158000,913,19,193
+"Worth County, Iowa",69897,130600,685,19,195
+"Wright County, Iowa",58240,105400,731,19,197
+"Allen County, Kansas",55059,95700,703,20,001
+"Anderson County, Kansas",67651,141700,778,20,003
+"Atchison County, Kansas",55281,123400,771,20,005
+"Barber County, Kansas",53774,83300,695,20,007
+"Barton County, Kansas",54634,113200,738,20,009
+"Bourbon County, Kansas",55826,95600,774,20,011
+"Brown County, Kansas",55876,108700,662,20,013
+"Butler County, Kansas",77724,181700,963,20,015
+"Chase County, Kansas",52481,108300,602,20,017
+"Chautauqua County, Kansas",51210,58400,740,20,019
+"Cherokee County, Kansas",53382,91800,743,20,021
+"Cheyenne County, Kansas",52730,114700,673,20,023
+"Clark County, Kansas",58287,78500,798,20,025
+"Clay County, Kansas",57765,136600,750,20,027
+"Cloud County, Kansas",51197,91100,713,20,029
+"Coffey County, Kansas",67645,131200,813,20,031
+"Comanche County, Kansas",49754,63800,635,20,033
+"Cowley County, Kansas",55726,104000,776,20,035
+"Crawford County, Kansas",49779,114100,821,20,037
+"Decatur County, Kansas",49412,76100,700,20,039
+"Dickinson County, Kansas",62971,137000,755,20,041
+"Doniphan County, Kansas",66358,116400,733,20,043
+"Douglas County, Kansas",66153,259500,1041,20,045
+"Edwards County, Kansas",52750,65500,715,20,047
+"Elk County, Kansas",50000,57100,554,20,049
+"Ellis County, Kansas",59665,199100,864,20,051
+"Ellsworth County, Kansas",59844,109400,675,20,053
+"Finney County, Kansas",68481,183900,964,20,055
+"Ford County, Kansas",67997,121500,948,20,057
+"Franklin County, Kansas",68217,175500,882,20,059
+"Geary County, Kansas",57992,162400,1132,20,061
+"Gove County, Kansas",59417,112800,726,20,063
+"Graham County, Kansas",47071,87400,696,20,065
+"Grant County, Kansas",84808,147800,676,20,067
+"Gray County, Kansas",74500,162400,802,20,069
+"Greeley County, Kansas",69948,115700,749,20,071
+"Greenwood County, Kansas",51812,64900,663,20,073
+"Hamilton County, Kansas",58750,116800,900,20,075
+"Harper County, Kansas",53032,81000,654,20,077
+"Harvey County, Kansas",70685,160100,857,20,079
+"Haskell County, Kansas",66458,132500,713,20,081
+"Hodgeman County, Kansas",63125,86100,854,20,083
+"Jackson County, Kansas",70385,169100,821,20,085
+"Jefferson County, Kansas",74562,193000,832,20,087
+"Jewell County, Kansas",47109,58400,570,20,089
+"Johnson County, Kansas",103644,343300,1312,20,091
+"Kearny County, Kansas",68750,143200,996,20,093
+"Kingman County, Kansas",59640,97500,832,20,095
+"Kiowa County, Kansas",70347,121600,706,20,097
+"Labette County, Kansas",56143,94600,723,20,099
+"Lane County, Kansas",52222,82300,575,20,101
+"Leavenworth County, Kansas",84307,240800,1102,20,103
+"Lincoln County, Kansas",52540,94100,532,20,105
+"Linn County, Kansas",56697,148200,763,20,107
+"Logan County, Kansas",70382,116100,793,20,109
+"Lyon County, Kansas",56415,136100,763,20,111
+"McPherson County, Kansas",71250,180900,871,20,113
+"Marion County, Kansas",60011,114700,680,20,115
+"Marshall County, Kansas",64306,112300,671,20,117
+"Meade County, Kansas",74063,137500,736,20,119
+"Miami County, Kansas",85564,253100,1034,20,121
+"Mitchell County, Kansas",63008,100700,668,20,123
+"Montgomery County, Kansas",51513,90200,747,20,125
+"Morris County, Kansas",52866,111700,706,20,127
+"Morton County, Kansas",57943,96000,653,20,129
+"Nemaha County, Kansas",72788,174500,780,20,131
+"Neosho County, Kansas",54894,99400,623,20,133
+"Ness County, Kansas",64907,80400,606,20,135
+"Norton County, Kansas",52710,109800,722,20,137
+"Osage County, Kansas",66155,138400,781,20,139
+"Osborne County, Kansas",58750,80600,618,20,141
+"Ottawa County, Kansas",74551,157800,717,20,143
+"Pawnee County, Kansas",54141,93800,769,20,145
+"Phillips County, Kansas",57611,95400,601,20,147
+"Pottawatomie County, Kansas",85241,221600,1009,20,149
+"Pratt County, Kansas",61685,111100,763,20,151
+"Rawlins County, Kansas",61827,108500,695,20,153
+"Reno County, Kansas",57390,119200,828,20,155
+"Republic County, Kansas",54531,71000,656,20,157
+"Rice County, Kansas",58523,87700,711,20,159
+"Riley County, Kansas",56327,231000,1016,20,161
+"Rooks County, Kansas",60821,88200,676,20,163
+"Rush County, Kansas",53523,74900,724,20,165
+"Russell County, Kansas",49929,103500,757,20,167
+"Saline County, Kansas",59887,161900,869,20,169
+"Scott County, Kansas",53365,166100,642,20,171
+"Sedgwick County, Kansas",65372,175700,937,20,173
+"Seward County, Kansas",57131,126000,827,20,175
+"Shawnee County, Kansas",63463,159900,942,20,177
+"Sheridan County, Kansas",66719,134900,622,20,179
+"Sherman County, Kansas",61404,123900,827,20,181
+"Smith County, Kansas",50943,83900,564,20,183
+"Stafford County, Kansas",60000,96100,598,20,185
+"Stanton County, Kansas",66000,74000,825,20,187
+"Stevens County, Kansas",67950,133800,899,20,189
+"Sumner County, Kansas",59397,116400,838,20,191
+"Thomas County, Kansas",72417,165300,742,20,193
+"Trego County, Kansas",77500,114900,646,20,195
+"Wabaunsee County, Kansas",70000,169600,790,20,197
+"Wallace County, Kansas",57708,96200,564,20,199
+"Washington County, Kansas",59432,106100,540,20,201
+"Wichita County, Kansas",69551,96700,683,20,203
+"Wilson County, Kansas",55439,91700,725,20,205
+"Woodson County, Kansas",50670,85300,584,20,207
+"Wyandotte County, Kansas",57771,139800,1043,20,209
+"Adair County, Kentucky",49690,126900,725,21,001
+"Allen County, Kentucky",57159,160200,831,21,003
+"Anderson County, Kentucky",69885,198800,839,21,005
+"Ballard County, Kentucky",57111,102000,758,21,007
+"Barren County, Kentucky",48141,156800,745,21,009
+"Bath County, Kentucky",51471,101300,566,21,011
+"Bell County, Kentucky",33658,76700,608,21,013
+"Boone County, Kentucky",91697,237600,1177,21,015
+"Bourbon County, Kentucky",54580,187700,761,21,017
+"Boyd County, Kentucky",58327,129000,796,21,019
+"Boyle County, Kentucky",56568,179800,762,21,021
+"Bracken County, Kentucky",59911,115100,744,21,023
+"Breathitt County, Kentucky",38209,58800,501,21,025
+"Breckinridge County, Kentucky",51756,124800,697,21,027
+"Bullitt County, Kentucky",73900,214000,947,21,029
+"Butler County, Kentucky",47589,102200,650,21,031
+"Caldwell County, Kentucky",52488,103200,706,21,033
+"Calloway County, Kentucky",48276,169100,770,21,035
+"Campbell County, Kentucky",71979,214400,979,21,037
+"Carlisle County, Kentucky",53065,90100,764,21,039
+"Carroll County, Kentucky",50625,128100,806,21,041
+"Carter County, Kentucky",47004,122300,708,21,043
+"Casey County, Kentucky",42190,124300,618,21,045
+"Christian County, Kentucky",48920,142000,984,21,047
+"Clark County, Kentucky",61878,183200,858,21,049
+"Clay County, Kentucky",37888,73500,642,21,051
+"Clinton County, Kentucky",41180,90600,605,21,053
+"Crittenden County, Kentucky",45810,105300,670,21,055
+"Cumberland County, Kentucky",40515,126100,516,21,057
+"Daviess County, Kentucky",64021,171100,890,21,059
+"Edmonson County, Kentucky",53029,116000,672,21,061
+"Elliott County, Kentucky",39469,90400,625,21,063
+"Estill County, Kentucky",39980,100600,665,21,065
+"Fayette County, Kentucky",66087,247900,1065,21,067
+"Fleming County, Kentucky",46885,109300,684,21,069
+"Floyd County, Kentucky",38723,89900,740,21,071
+"Franklin County, Kentucky",62929,184000,902,21,073
+"Fulton County, Kentucky",35449,75000,622,21,075
+"Gallatin County, Kentucky",58641,154600,815,21,077
+"Garrard County, Kentucky",58263,170800,825,21,079
+"Grant County, Kentucky",65461,173600,835,21,081
+"Graves County, Kentucky",52526,134900,662,21,083
+"Grayson County, Kentucky",47024,141500,636,21,085
+"Green County, Kentucky",38595,97100,610,21,087
+"Greenup County, Kentucky",58562,132200,824,21,089
+"Hancock County, Kentucky",68102,116800,785,21,091
+"Hardin County, Kentucky",64136,186500,909,21,093
+"Harlan County, Kentucky",35128,71300,625,21,095
+"Harrison County, Kentucky",58840,170600,710,21,097
+"Hart County, Kentucky",45561,115500,658,21,099
+"Henderson County, Kentucky",56912,156200,775,21,101
+"Henry County, Kentucky",58294,161600,863,21,103
+"Hickman County, Kentucky",68589,112700,755,21,105
+"Hopkins County, Kentucky",54466,125800,815,21,107
+"Jackson County, Kentucky",38516,101900,652,21,109
+"Jefferson County, Kentucky",66296,222200,1045,21,111
+"Jessamine County, Kentucky",69905,226900,972,21,113
+"Johnson County, Kentucky",44231,130900,714,21,115
+"Kenton County, Kentucky",76016,207700,961,21,117
+"Knott County, Kentucky",38336,66600,635,21,119
+"Knox County, Kentucky",34254,109200,623,21,121
+"Larue County, Kentucky",57867,164000,816,21,123
+"Laurel County, Kentucky",53693,141300,772,21,125
+"Lawrence County, Kentucky",42488,100300,735,21,127
+"Lee County, Kentucky",31682,77400,567,21,129
+"Leslie County, Kentucky",37019,77900,550,21,131
+"Letcher County, Kentucky",38466,66000,625,21,133
+"Lewis County, Kentucky",36662,83400,690,21,135
+"Lincoln County, Kentucky",49487,130100,678,21,137
+"Livingston County, Kentucky",56125,108100,849,21,139
+"Logan County, Kentucky",58869,134200,683,21,141
+"Lyon County, Kentucky",64081,164100,689,21,143
+"McCracken County, Kentucky",58490,172300,849,21,145
+"McCreary County, Kentucky",35000,85300,580,21,147
+"McLean County, Kentucky",64020,139400,534,21,149
+"Madison County, Kentucky",59797,200600,826,21,151
+"Magoffin County, Kentucky",31927,83400,623,21,153
+"Marion County, Kentucky",49627,141000,687,21,155
+"Marshall County, Kentucky",64597,160600,742,21,157
+"Martin County, Kentucky",45265,91800,695,21,159
+"Mason County, Kentucky",48460,156600,697,21,161
+"Meade County, Kentucky",68518,187400,929,21,163
+"Menifee County, Kentucky",43797,104600,646,21,165
+"Mercer County, Kentucky",60728,181400,720,21,167
+"Metcalfe County, Kentucky",46932,95100,585,21,169
+"Monroe County, Kentucky",47252,113900,654,21,171
+"Montgomery County, Kentucky",53436,142300,775,21,173
+"Morgan County, Kentucky",46018,90800,681,21,175
+"Muhlenberg County, Kentucky",50935,115900,658,21,177
+"Nelson County, Kentucky",66212,204000,913,21,179
+"Nicholas County, Kentucky",57539,111300,661,21,181
+"Ohio County, Kentucky",52474,114900,760,21,183
+"Oldham County, Kentucky",117334,357500,1113,21,185
+"Owen County, Kentucky",56485,151300,827,21,187
+"Owsley County, Kentucky",32844,78500,-666666666,21,189
+"Pendleton County, Kentucky",58723,152000,838,21,191
+"Perry County, Kentucky",45330,92800,735,21,193
+"Pike County, Kentucky",41271,96900,826,21,195
+"Powell County, Kentucky",38415,123400,693,21,197
+"Pulaski County, Kentucky",48768,140400,810,21,199
+"Robertson County, Kentucky",53798,143500,625,21,201
+"Rockcastle County, Kentucky",45693,100300,685,21,203
+"Rowan County, Kentucky",50038,149900,759,21,205
+"Russell County, Kentucky",48220,121400,611,21,207
+"Scott County, Kentucky",80782,240800,1098,21,209
+"Shelby County, Kentucky",81012,247500,939,21,211
+"Simpson County, Kentucky",55907,178600,968,21,213
+"Spencer County, Kentucky",101118,288200,927,21,215
+"Taylor County, Kentucky",63211,156800,708,21,217
+"Todd County, Kentucky",57891,126600,789,21,219
+"Trigg County, Kentucky",55864,173900,639,21,221
+"Trimble County, Kentucky",66492,152600,894,21,223
+"Union County, Kentucky",58260,109100,735,21,225
+"Warren County, Kentucky",63074,227300,942,21,227
+"Washington County, Kentucky",65456,158700,782,21,229
+"Wayne County, Kentucky",41583,112800,676,21,231
+"Webster County, Kentucky",55451,86700,710,21,233
+"Whitley County, Kentucky",44332,114300,692,21,235
+"Wolfe County, Kentucky",28666,62200,440,21,237
+"Woodford County, Kentucky",78295,259100,936,21,239
+"Acadia Parish, Louisiana",44977,145100,719,22,001
+"Allen Parish, Louisiana",52755,113400,734,22,003
+"Ascension Parish, Louisiana",93800,255600,1230,22,005
+"Assumption Parish, Louisiana",47023,130600,766,22,007
+"Avoyelles Parish, Louisiana",38696,123600,749,22,009
+"Beauregard Parish, Louisiana",68525,150200,867,22,011
+"Bienville Parish, Louisiana",34268,85800,541,22,013
+"Bossier Parish, Louisiana",64598,206600,1101,22,015
+"Caddo Parish, Louisiana",47572,166700,927,22,017
+"Calcasieu Parish, Louisiana",64370,196900,1025,22,019
+"Caldwell Parish, Louisiana",45707,103500,801,22,021
+"Cameron Parish, Louisiana",69847,177600,-666666666,22,023
+"Catahoula Parish, Louisiana",48259,91300,712,22,025
+"Claiborne Parish, Louisiana",32034,79100,626,22,027
+"Concordia Parish, Louisiana",38929,94600,772,22,029
+"De Soto Parish, Louisiana",49807,144100,660,22,031
+"East Baton Rouge Parish, Louisiana",62083,232800,1081,22,033
+"East Carroll Parish, Louisiana",30856,72600,724,22,035
+"East Feliciana Parish, Louisiana",64709,204800,678,22,037
+"Evangeline Parish, Louisiana",34526,101000,667,22,039
+"Franklin Parish, Louisiana",41129,99200,701,22,041
+"Grant Parish, Louisiana",57362,128100,816,22,043
+"Iberia Parish, Louisiana",55190,152400,846,22,045
+"Iberville Parish, Louisiana",59410,161400,803,22,047
+"Jackson Parish, Louisiana",40406,105700,703,22,049
+"Jefferson Parish, Louisiana",63257,231700,1121,22,051
+"Jefferson Davis Parish, Louisiana",52470,149800,787,22,053
+"Lafayette Parish, Louisiana",66617,222400,986,22,055
+"Lafourche Parish, Louisiana",61381,177200,873,22,057
+"LaSalle Parish, Louisiana",59926,120500,646,22,059
+"Lincoln Parish, Louisiana",37001,184300,817,22,061
+"Livingston Parish, Louisiana",77978,210100,1130,22,063
+"Madison Parish, Louisiana",34508,88200,603,22,065
+"Morehouse Parish, Louisiana",37875,104300,714,22,067
+"Natchitoches Parish, Louisiana",41310,155700,786,22,069
+"Orleans Parish, Louisiana",51116,281500,1162,22,071
+"Ouachita Parish, Louisiana",49261,172800,886,22,073
+"Plaquemines Parish, Louisiana",77996,253300,1559,22,075
+"Pointe Coupee Parish, Louisiana",53045,172500,843,22,077
+"Rapides Parish, Louisiana",55407,171400,925,22,079
+"Red River Parish, Louisiana",43821,99100,710,22,081
+"Richland Parish, Louisiana",48125,121800,772,22,083
+"Sabine Parish, Louisiana",40777,112300,659,22,085
+"St. Bernard Parish, Louisiana",55857,184000,1037,22,087
+"St. Charles Parish, Louisiana",79191,248600,1122,22,089
+"St. Helena Parish, Louisiana",46402,104700,761,22,091
+"St. James Parish, Louisiana",62946,185200,801,22,093
+"St. John the Baptist Parish, Louisiana",65114,173200,1139,22,095
+"St. Landry Parish, Louisiana",44478,148400,739,22,097
+"St. Martin Parish, Louisiana",50806,139900,773,22,099
+"St. Mary Parish, Louisiana",47322,128000,829,22,101
+"St. Tammany Parish, Louisiana",76914,262400,1247,22,103
+"Tangipahoa Parish, Louisiana",55274,193300,930,22,105
+"Tensas Parish, Louisiana",35653,78300,622,22,107
+"Terrebonne Parish, Louisiana",63088,174400,956,22,109
+"Union Parish, Louisiana",47068,117300,698,22,111
+"Vermilion Parish, Louisiana",56194,154000,745,22,113
+"Vernon Parish, Louisiana",56547,141900,1020,22,115
+"Washington Parish, Louisiana",41803,133200,731,22,117
+"Webster Parish, Louisiana",34263,100100,735,22,119
+"West Baton Rouge Parish, Louisiana",80510,223900,976,22,121
+"West Carroll Parish, Louisiana",45035,100600,673,22,123
+"West Feliciana Parish, Louisiana",71985,239700,1034,22,125
+"Winn Parish, Louisiana",44922,98100,624,22,127
+"Androscoggin County, Maine",64500,211800,916,23,001
+"Aroostook County, Maine",50843,125400,681,23,003
+"Cumberland County, Maine",87710,372900,1389,23,005
+"Franklin County, Maine",56890,170600,752,23,007
+"Hancock County, Maine",64149,250900,949,23,009
+"Kennebec County, Maine",62118,198300,900,23,011
+"Knox County, Maine",68904,260800,1027,23,013
+"Lincoln County, Maine",69638,276400,930,23,015
+"Oxford County, Maine",54780,176800,781,23,017
+"Penobscot County, Maine",59438,176700,932,23,019
+"Piscataquis County, Maine",51805,137800,792,23,021
+"Sagadahoc County, Maine",77591,268600,991,23,023
+"Somerset County, Maine",53527,150500,849,23,025
+"Waldo County, Maine",62694,210600,886,23,027
+"Washington County, Maine",51669,135400,687,23,029
+"York County, Maine",79743,323500,1166,23,031
+"Allegany County, Maryland",55248,143300,743,24,001
+"Anne Arundel County, Maryland",116009,432000,1908,24,003
+"Baltimore County, Maryland",88157,310800,1479,24,005
+"Calvert County, Maryland",128078,418900,1589,24,009
+"Caroline County, Maryland",65326,258800,1074,24,011
+"Carroll County, Maryland",111672,390200,1283,24,013
+"Cecil County, Maryland",86869,292500,1322,24,015
+"Charles County, Maryland",116882,382800,1839,24,017
+"Dorchester County, Maryland",57490,226000,968,24,019
+"Frederick County, Maryland",115724,412500,1633,24,021
+"Garrett County, Maryland",64447,220100,681,24,023
+"Harford County, Maryland",106417,351100,1475,24,025
+"Howard County, Maryland",140971,551300,1920,24,027
+"Kent County, Maryland",71635,291900,1072,24,029
+"Montgomery County, Maryland",125583,588900,1957,24,031
+"Prince George's County, Maryland",97935,380500,1713,24,033
+"Queen Anne's County, Maryland",108332,421900,1600,24,035
+"St. Mary's County, Maryland",113668,376900,1595,24,037
+"Somerset County, Maryland",52149,157200,934,24,039
+"Talbot County, Maryland",81667,382000,1204,24,041
+"Washington County, Maryland",73017,262400,1049,24,043
+"Wicomico County, Maryland",69421,226900,1190,24,045
+"Worcester County, Maryland",76689,310300,1144,24,047
+"Baltimore city, Maryland",58349,202900,1235,24,510
+"Barnstable County, Massachusetts",90447,519100,1536,25,001
+"Berkshire County, Massachusetts",69744,266400,1003,25,003
+"Bristol County, Massachusetts",80628,385000,1116,25,005
+"Dukes County, Massachusetts",93225,998100,1636,25,007
+"Essex County, Massachusetts",94378,535300,1580,25,009
+"Franklin County, Massachusetts",70383,284100,1109,25,011
+"Hampden County, Massachusetts",66619,258100,1051,25,013
+"Hampshire County, Massachusetts",84025,344200,1263,25,015
+"Middlesex County, Massachusetts",121304,654300,2004,25,017
+"Nantucket County, Massachusetts",135590,1265600,2052,25,019
+"Norfolk County, Massachusetts",120621,612100,1933,25,021
+"Plymouth County, Massachusetts",105387,475500,1550,25,023
+"Suffolk County, Massachusetts",87669,650900,1953,25,025
+"Worcester County, Massachusetts",88524,363200,1263,25,027
+"Alcona County, Michigan",50295,148200,801,26,001
+"Alger County, Michigan",55528,156500,716,26,003
+"Allegan County, Michigan",75543,225000,1004,26,005
+"Alpena County, Michigan",49133,128000,638,26,007
+"Antrim County, Michigan",68850,199800,919,26,009
+"Arenac County, Michigan",53487,118200,665,26,011
+"Baraga County, Michigan",51911,121700,562,26,013
+"Barry County, Michigan",75182,223600,966,26,015
+"Bay County, Michigan",57887,125000,786,26,017
+"Benzie County, Michigan",71327,243600,970,26,019
+"Berrien County, Michigan",60379,193600,885,26,021
+"Branch County, Michigan",60600,140200,899,26,023
+"Calhoun County, Michigan",58191,138700,897,26,025
+"Cass County, Michigan",65183,181100,835,26,027
+"Charlevoix County, Michigan",69764,220000,894,26,029
+"Cheboygan County, Michigan",59557,167400,787,26,031
+"Chippewa County, Michigan",58408,142000,785,26,033
+"Clare County, Michigan",47816,112400,750,26,035
+"Clinton County, Michigan",82594,226000,1022,26,037
+"Crawford County, Michigan",57998,135400,834,26,039
+"Delta County, Michigan",53852,139200,655,26,041
+"Dickinson County, Michigan",59651,122600,710,26,043
+"Eaton County, Michigan",77158,194500,1013,26,045
+"Emmet County, Michigan",69690,246300,985,26,047
+"Genesee County, Michigan",58594,158400,893,26,049
+"Gladwin County, Michigan",53717,140600,680,26,051
+"Gogebic County, Michigan",47913,87800,503,26,053
+"Grand Traverse County, Michigan",75553,273300,1147,26,055
+"Gratiot County, Michigan",57934,126500,757,26,057
+"Hillsdale County, Michigan",59425,159000,770,26,059
+"Houghton County, Michigan",52736,129200,743,26,061
+"Huron County, Michigan",54475,129500,710,26,063
+"Ingham County, Michigan",62548,173600,1027,26,065
+"Ionia County, Michigan",71720,169600,870,26,067
+"Iosco County, Michigan",46224,118400,696,26,069
+"Iron County, Michigan",52241,95800,627,26,071
+"Isabella County, Michigan",52638,159500,840,26,073
+"Jackson County, Michigan",62581,166700,920,26,075
+"Kalamazoo County, Michigan",67905,209700,994,26,077
+"Kalkaska County, Michigan",56380,152800,791,26,079
+"Kent County, Michigan",76247,242200,1111,26,081
+"Keweenaw County, Michigan",55560,155900,638,26,083
+"Lake County, Michigan",45946,117100,764,26,085
+"Lapeer County, Michigan",75402,219300,908,26,087
+"Leelanau County, Michigan",82345,371200,1157,26,089
+"Lenawee County, Michigan",65484,168100,924,26,091
+"Livingston County, Michigan",96135,311800,1207,26,093
+"Luce County, Michigan",51015,104600,746,26,095
+"Mackinac County, Michigan",60620,157000,749,26,097
+"Macomb County, Michigan",73876,216200,1124,26,099
+"Manistee County, Michigan",59467,157800,801,26,101
+"Marquette County, Michigan",63115,184300,904,26,103
+"Mason County, Michigan",60744,181200,846,26,105
+"Mecosta County, Michigan",54132,153000,844,26,107
+"Menominee County, Michigan",54074,132200,663,26,109
+"Midland County, Michigan",73643,171600,931,26,111
+"Missaukee County, Michigan",57667,153300,808,26,113
+"Monroe County, Michigan",72573,202200,996,26,115
+"Montcalm County, Michigan",61250,154900,823,26,117
+"Montmorency County, Michigan",46345,125600,802,26,119
+"Muskegon County, Michigan",61347,162300,915,26,121
+"Newaygo County, Michigan",59065,165000,854,26,123
+"Oakland County, Michigan",92620,302800,1243,26,125
+"Oceana County, Michigan",60691,151700,796,26,127
+"Ogemaw County, Michigan",50377,125300,782,26,129
+"Ontonagon County, Michigan",48316,89700,545,26,131
+"Osceola County, Michigan",54875,128200,739,26,133
+"Oscoda County, Michigan",48692,122500,736,26,135
+"Otsego County, Michigan",62865,178400,865,26,137
+"Ottawa County, Michigan",83932,269200,1080,26,139
+"Presque Isle County, Michigan",55986,124800,633,26,141
+"Roscommon County, Michigan",49898,133400,776,26,143
+"Saginaw County, Michigan",56579,131100,876,26,145
+"St. Clair County, Michigan",66887,197300,982,26,147
+"St. Joseph County, Michigan",62281,152800,811,26,149
+"Sanilac County, Michigan",55740,149300,770,26,151
+"Schoolcraft County, Michigan",55071,129100,572,26,153
+"Shiawassee County, Michigan",62498,151900,851,26,155
+"Tuscola County, Michigan",59815,127200,782,26,157
+"Van Buren County, Michigan",65531,172100,843,26,159
+"Washtenaw County, Michigan",84245,336300,1335,26,161
+"Wayne County, Michigan",57223,158600,1043,26,163
+"Wexford County, Michigan",58652,146100,831,26,165
+"Aitkin County, Minnesota",56406,222100,815,27,001
+"Anoka County, Minnesota",95782,302300,1356,27,003
+"Becker County, Minnesota",68683,249600,854,27,005
+"Beltrami County, Minnesota",62173,203900,935,27,007
+"Benton County, Minnesota",70346,229300,907,27,009
+"Big Stone County, Minnesota",63024,115000,707,27,011
+"Blue Earth County, Minnesota",70906,239200,1007,27,013
+"Brown County, Minnesota",67038,165200,825,27,015
+"Carlton County, Minnesota",74660,218000,955,27,017
+"Carver County, Minnesota",116308,400500,1384,27,019
+"Cass County, Minnesota",61970,241000,874,27,021
+"Chippewa County, Minnesota",62112,138900,788,27,023
+"Chisago County, Minnesota",97446,299800,1095,27,025
+"Clay County, Minnesota",75006,241400,972,27,027
+"Clearwater County, Minnesota",62723,161800,753,27,029
+"Cook County, Minnesota",71937,289500,874,27,031
+"Cottonwood County, Minnesota",63586,141600,755,27,033
+"Crow Wing County, Minnesota",65975,245200,888,27,035
+"Dakota County, Minnesota",101360,341200,1410,27,037
+"Dodge County, Minnesota",92890,245800,901,27,039
+"Douglas County, Minnesota",72472,277800,847,27,041
+"Faribault County, Minnesota",64000,116000,697,27,043
+"Fillmore County, Minnesota",73234,196200,724,27,045
+"Freeborn County, Minnesota",65679,154700,803,27,047
+"Goodhue County, Minnesota",78338,254500,895,27,049
+"Grant County, Minnesota",67600,161100,778,27,051
+"Hennepin County, Minnesota",92595,358000,1373,27,053
+"Houston County, Minnesota",71580,216400,870,27,055
+"Hubbard County, Minnesota",67197,245500,827,27,057
+"Isanti County, Minnesota",84063,262500,1161,27,059
+"Itasca County, Minnesota",63962,198500,896,27,061
+"Jackson County, Minnesota",68368,140500,764,27,063
+"Kanabec County, Minnesota",68995,205400,863,27,065
+"Kandiyohi County, Minnesota",73285,214600,800,27,067
+"Kittson County, Minnesota",66000,122100,649,27,069
+"Koochiching County, Minnesota",59779,132200,686,27,071
+"Lac qui Parle County, Minnesota",66967,127300,750,27,073
+"Lake County, Minnesota",73860,200900,837,27,075
+"Lake of the Woods County, Minnesota",61667,204300,821,27,077
+"Le Sueur County, Minnesota",87180,271900,878,27,079
+"Lincoln County, Minnesota",64750,139500,677,27,081
+"Lyon County, Minnesota",68919,177600,718,27,083
+"McLeod County, Minnesota",73296,214300,831,27,085
+"Mahnomen County, Minnesota",52739,132900,693,27,087
+"Marshall County, Minnesota",69396,140900,694,27,089
+"Martin County, Minnesota",61674,148100,767,27,091
+"Meeker County, Minnesota",75926,216800,860,27,093
+"Mille Lacs County, Minnesota",68088,221300,874,27,095
+"Morrison County, Minnesota",66264,220600,779,27,097
+"Mower County, Minnesota",66972,158000,818,27,099
+"Murray County, Minnesota",71500,163500,697,27,101
+"Nicollet County, Minnesota",79113,240700,901,27,103
+"Nobles County, Minnesota",62973,161000,852,27,105
+"Norman County, Minnesota",65278,129300,717,27,107
+"Olmsted County, Minnesota",90420,285600,1193,27,109
+"Otter Tail County, Minnesota",67990,234200,769,27,111
+"Pennington County, Minnesota",71504,173800,935,27,113
+"Pine County, Minnesota",65059,207100,863,27,115
+"Pipestone County, Minnesota",68341,126500,677,27,117
+"Polk County, Minnesota",69540,204600,822,27,119
+"Pope County, Minnesota",71212,225900,779,27,121
+"Ramsey County, Minnesota",78108,289300,1214,27,123
+"Red Lake County, Minnesota",73889,150700,631,27,125
+"Redwood County, Minnesota",65617,138700,759,27,127
+"Renville County, Minnesota",66313,138200,746,27,129
+"Rice County, Minnesota",78214,279700,1021,27,131
+"Rock County, Minnesota",75060,189100,788,27,133
+"Roseau County, Minnesota",70122,164200,794,27,135
+"St. Louis County, Minnesota",66491,192900,927,27,137
+"Scott County, Minnesota",118268,376000,1419,27,139
+"Sherburne County, Minnesota",99431,306000,1166,27,141
+"Sibley County, Minnesota",74781,196600,818,27,143
+"Stearns County, Minnesota",73105,241100,975,27,145
+"Steele County, Minnesota",79722,217100,914,27,147
+"Stevens County, Minnesota",69737,170700,821,27,149
+"Swift County, Minnesota",58362,132400,823,27,151
+"Todd County, Minnesota",63216,173200,785,27,153
+"Traverse County, Minnesota",63456,109300,589,27,155
+"Wabasha County, Minnesota",75063,230400,800,27,157
+"Wadena County, Minnesota",54747,163400,694,27,159
+"Waseca County, Minnesota",71856,191800,831,27,161
+"Washington County, Minnesota",110828,379300,1577,27,163
+"Watonwan County, Minnesota",65197,119200,736,27,165
+"Wilkin County, Minnesota",67114,169100,549,27,167
+"Winona County, Minnesota",66162,203500,803,27,169
+"Wright County, Minnesota",102980,310900,1149,27,171
+"Yellow Medicine County, Minnesota",70605,145400,640,27,173
+"Adams County, Mississippi",37271,99300,695,28,001
+"Alcorn County, Mississippi",47716,125800,700,28,003
+"Amite County, Mississippi",34866,91400,677,28,005
+"Attala County, Mississippi",42680,99100,693,28,007
+"Benton County, Mississippi",38750,96200,675,28,009
+"Bolivar County, Mississippi",37845,118200,698,28,011
+"Calhoun County, Mississippi",44505,82900,617,28,013
+"Carroll County, Mississippi",42285,103700,563,28,015
+"Chickasaw County, Mississippi",40224,88000,709,28,017
+"Choctaw County, Mississippi",41887,104200,649,28,019
+"Claiborne County, Mississippi",34282,78500,584,28,021
+"Clarke County, Mississippi",46329,99300,752,28,023
+"Clay County, Mississippi",37412,110600,731,28,025
+"Coahoma County, Mississippi",36075,84400,706,28,027
+"Copiah County, Mississippi",46889,93600,696,28,029
+"Covington County, Mississippi",40164,76700,711,28,031
+"DeSoto County, Mississippi",79666,227600,1252,28,033
+"Forrest County, Mississippi",49340,144000,911,28,035
+"Franklin County, Mississippi",43942,96200,697,28,037
+"George County, Mississippi",51349,157200,796,28,039
+"Greene County, Mississippi",50000,97500,753,28,041
+"Grenada County, Mississippi",45745,130100,773,28,043
+"Hancock County, Mississippi",63623,197400,956,28,045
+"Harrison County, Mississippi",55211,185000,1034,28,047
+"Hinds County, Mississippi",48596,141600,1004,28,049
+"Holmes County, Mississippi",28818,73900,610,28,051
+"Humphreys County, Mississippi",31907,79900,669,28,053
+"Issaquena County, Mississippi",17900,96300,297,28,055
+"Itawamba County, Mississippi",57252,114300,789,28,057
+"Jackson County, Mississippi",60045,161700,1001,28,059
+"Jasper County, Mississippi",43914,110400,804,28,061
+"Jefferson County, Mississippi",31544,76400,411,28,063
+"Jefferson Davis County, Mississippi",36473,87800,644,28,065
+"Jones County, Mississippi",49451,120100,779,28,067
+"Kemper County, Mississippi",42947,89300,475,28,069
+"Lafayette County, Mississippi",59748,242800,1092,28,071
+"Lamar County, Mississippi",67972,209700,1034,28,073
+"Lauderdale County, Mississippi",45649,121900,865,28,075
+"Lawrence County, Mississippi",41096,104300,785,28,077
+"Leake County, Mississippi",46669,98800,771,28,079
+"Lee County, Mississippi",64479,172900,898,28,081
+"Leflore County, Mississippi",33115,95100,688,28,083
+"Lincoln County, Mississippi",47069,128100,705,28,085
+"Lowndes County, Mississippi",53687,155300,903,28,087
+"Madison County, Mississippi",79105,264700,1062,28,089
+"Marion County, Mississippi",38399,104100,625,28,091
+"Marshall County, Mississippi",51431,150400,887,28,093
+"Monroe County, Mississippi",51190,109500,724,28,095
+"Montgomery County, Mississippi",36845,97100,656,28,097
+"Neshoba County, Mississippi",47400,94300,756,28,099
+"Newton County, Mississippi",49160,100800,684,28,101
+"Noxubee County, Mississippi",42298,85000,582,28,103
+"Oktibbeha County, Mississippi",42953,211200,880,28,105
+"Panola County, Mississippi",47894,115800,830,28,107
+"Pearl River County, Mississippi",54220,167700,909,28,109
+"Perry County, Mississippi",48333,126400,732,28,111
+"Pike County, Mississippi",40131,115900,831,28,113
+"Pontotoc County, Mississippi",54414,136700,820,28,115
+"Prentiss County, Mississippi",51578,112200,656,28,117
+"Quitman County, Mississippi",31192,65500,634,28,119
+"Rankin County, Mississippi",76460,203300,1177,28,121
+"Scott County, Mississippi",44968,81300,775,28,123
+"Sharkey County, Mississippi",41000,88100,628,28,125
+"Simpson County, Mississippi",50867,104600,793,28,127
+"Smith County, Mississippi",51983,120200,649,28,129
+"Stone County, Mississippi",55894,164400,772,28,131
+"Sunflower County, Mississippi",37403,103800,650,28,133
+"Tallahatchie County, Mississippi",35428,83400,682,28,135
+"Tate County, Mississippi",61286,163700,876,28,137
+"Tippah County, Mississippi",47968,117100,703,28,139
+"Tishomingo County, Mississippi",45545,123100,677,28,141
+"Tunica County, Mississippi",41676,150800,901,28,143
+"Union County, Mississippi",55970,144900,855,28,145
+"Walthall County, Mississippi",37145,113800,708,28,147
+"Warren County, Mississippi",54117,142100,874,28,149
+"Washington County, Mississippi",38394,93000,756,28,151
+"Wayne County, Mississippi",34875,89100,771,28,153
+"Webster County, Mississippi",55657,107700,626,28,155
+"Wilkinson County, Mississippi",34928,78500,497,28,157
+"Winston County, Mississippi",45516,110100,622,28,159
+"Yalobusha County, Mississippi",47006,94100,683,28,161
+"Yazoo County, Mississippi",41867,117800,829,28,163
+"Adair County, Missouri",51020,146700,758,29,001
+"Andrew County, Missouri",68774,175300,872,29,003
+"Atchison County, Missouri",58521,96100,608,29,005
+"Audrain County, Missouri",51745,112300,707,29,007
+"Barry County, Missouri",55592,159000,710,29,009
+"Barton County, Missouri",48105,115600,681,29,011
+"Bates County, Missouri",54122,151300,736,29,013
+"Benton County, Missouri",50229,154700,825,29,015
+"Bollinger County, Missouri",52306,123500,752,29,017
+"Boone County, Missouri",66564,237600,994,29,019
+"Buchanan County, Missouri",58303,149600,856,29,021
+"Butler County, Missouri",47245,132600,729,29,023
+"Caldwell County, Missouri",58269,143300,632,29,025
+"Callaway County, Missouri",70599,184300,807,29,027
+"Camden County, Missouri",59834,248700,799,29,029
+"Cape Girardeau County, Missouri",65070,194200,854,29,031
+"Carroll County, Missouri",59101,105500,754,29,033
+"Carter County, Missouri",45737,181100,625,29,035
+"Cass County, Missouri",82473,242300,1097,29,037
+"Cedar County, Missouri",43589,152700,759,29,039
+"Chariton County, Missouri",61910,121000,525,29,041
+"Christian County, Missouri",75787,229200,937,29,043
+"Clark County, Missouri",53362,124600,580,29,045
+"Clay County, Missouri",82264,237200,1133,29,047
+"Clinton County, Missouri",66494,187200,938,29,049
+"Cole County, Missouri",70667,198900,783,29,051
+"Cooper County, Missouri",62239,168200,724,29,053
+"Crawford County, Missouri",52367,156500,784,29,055
+"Dade County, Missouri",46806,137400,641,29,057
+"Dallas County, Missouri",46547,139400,635,29,059
+"Daviess County, Missouri",59706,133400,689,29,061
+"DeKalb County, Missouri",67910,160300,745,29,063
+"Dent County, Missouri",51410,123300,648,29,065
+"Douglas County, Missouri",47848,148900,704,29,067
+"Dunklin County, Missouri",44868,93300,629,29,069
+"Franklin County, Missouri",70111,201700,831,29,071
+"Gasconade County, Missouri",62638,159100,661,29,073
+"Gentry County, Missouri",53799,115400,595,29,075
+"Greene County, Missouri",54968,182800,895,29,077
+"Grundy County, Missouri",51045,111300,676,29,079
+"Harrison County, Missouri",51809,95900,638,29,081
+"Henry County, Missouri",54903,153600,732,29,083
+"Hickory County, Missouri",33302,108900,692,29,085
+"Holt County, Missouri",55153,115500,658,29,087
+"Howard County, Missouri",59023,140900,823,29,089
+"Howell County, Missouri",46401,141600,686,29,091
+"Iron County, Missouri",53401,109400,662,29,093
+"Jackson County, Missouri",65169,196900,1096,29,095
+"Jasper County, Missouri",54963,147500,878,29,097
+"Jefferson County, Missouri",77217,202500,957,29,099
+"Johnson County, Missouri",62503,206600,912,29,101
+"Knox County, Missouri",49167,89000,639,29,103
+"Laclede County, Missouri",49202,151800,791,29,105
+"Lafayette County, Missouri",78397,187000,834,29,107
+"Lawrence County, Missouri",52225,145800,783,29,109
+"Lewis County, Missouri",49779,104500,606,29,111
+"Lincoln County, Missouri",82543,206800,958,29,113
+"Linn County, Missouri",58435,107600,648,29,115
+"Livingston County, Missouri",58772,139700,755,29,117
+"McDonald County, Missouri",46494,117200,737,29,119
+"Macon County, Missouri",54113,115900,699,29,121
+"Madison County, Missouri",54042,127300,825,29,123
+"Maries County, Missouri",56491,197400,583,29,125
+"Marion County, Missouri",62492,150900,757,29,127
+"Mercer County, Missouri",55592,104800,496,29,129
+"Miller County, Missouri",53490,164900,726,29,131
+"Mississippi County, Missouri",40833,92600,686,29,133
+"Moniteau County, Missouri",66792,162100,747,29,135
+"Monroe County, Missouri",50245,136600,693,29,137
+"Montgomery County, Missouri",58660,162200,769,29,139
+"Morgan County, Missouri",48841,174500,687,29,141
+"New Madrid County, Missouri",44092,93400,708,29,143
+"Newton County, Missouri",60313,162900,781,29,145
+"Nodaway County, Missouri",53917,157200,739,29,147
+"Oregon County, Missouri",41365,115700,789,29,149
+"Osage County, Missouri",70313,183000,592,29,151
+"Ozark County, Missouri",39125,142600,636,29,153
+"Pemiscot County, Missouri",37426,94900,722,29,155
+"Perry County, Missouri",61486,179900,877,29,157
+"Pettis County, Missouri",57581,150000,838,29,159
+"Phelps County, Missouri",53242,174100,770,29,161
+"Pike County, Missouri",53363,114100,724,29,163
+"Platte County, Missouri",92543,288100,1210,29,165
+"Polk County, Missouri",54487,171700,752,29,167
+"Pulaski County, Missouri",62541,177400,1032,29,169
+"Putnam County, Missouri",50950,99600,609,29,171
+"Ralls County, Missouri",62615,144300,777,29,173
+"Randolph County, Missouri",51480,131200,735,29,175
+"Ray County, Missouri",69779,169200,840,29,177
+"Reynolds County, Missouri",43856,105300,643,29,179
+"Ripley County, Missouri",42541,103700,699,29,181
+"St. Charles County, Missouri",99596,278300,1209,29,183
+"St. Clair County, Missouri",43483,126500,572,29,185
+"Ste. Genevieve County, Missouri",61215,197600,744,29,186
+"St. Francois County, Missouri",53083,141700,748,29,187
+"St. Louis County, Missouri",78067,249400,1119,29,189
+"Saline County, Missouri",55396,129600,718,29,195
+"Schuyler County, Missouri",53728,106200,414,29,197
+"Scotland County, Missouri",58656,136500,471,29,199
+"Scott County, Missouri",54621,132800,798,29,201
+"Shannon County, Missouri",46767,141600,556,29,203
+"Shelby County, Missouri",50387,85900,630,29,205
+"Stoddard County, Missouri",51703,123000,712,29,207
+"Stone County, Missouri",58392,220400,867,29,209
+"Sullivan County, Missouri",53438,91400,719,29,211
+"Taney County, Missouri",54467,175100,873,29,213
+"Texas County, Missouri",42870,120800,631,29,215
+"Vernon County, Missouri",53318,127800,706,29,217
+"Warren County, Missouri",75531,227000,956,29,219
+"Washington County, Missouri",49364,112300,694,29,221
+"Wayne County, Missouri",42758,110000,626,29,223
+"Webster County, Missouri",65103,185100,713,29,225
+"Worth County, Missouri",43536,88100,355,29,227
+"Wright County, Missouri",43573,141600,593,29,229
+"St. Louis city, Missouri",52941,174100,938,29,510
+"Beaverhead County, Montana",55867,278300,839,30,001
+"Big Horn County, Montana",52463,159700,707,30,003
+"Blaine County, Montana",58507,119400,597,30,005
+"Broadwater County, Montana",61679,335700,846,30,007
+"Carbon County, Montana",66780,355600,900,30,009
+"Carter County, Montana",46486,140900,754,30,011
+"Cascade County, Montana",61351,227600,866,30,013
+"Chouteau County, Montana",51791,172000,428,30,015
+"Custer County, Montana",61114,201000,872,30,017
+"Daniels County, Montana",47378,162300,530,30,019
+"Dawson County, Montana",68168,197100,791,30,021
+"Deer Lodge County, Montana",46436,175700,650,30,023
+"Fallon County, Montana",79750,231300,812,30,025
+"Fergus County, Montana",58321,175800,815,30,027
+"Flathead County, Montana",68025,414200,1029,30,029
+"Gallatin County, Montana",83434,526700,1405,30,031
+"Garfield County, Montana",61786,164900,635,30,033
+"Glacier County, Montana",41078,139400,599,30,035
+"Golden Valley County, Montana",54792,138900,725,30,037
+"Granite County, Montana",53917,283300,735,30,039
+"Hill County, Montana",58427,183300,729,30,041
+"Jefferson County, Montana",73875,354700,869,30,043
+"Judith Basin County, Montana",58750,206000,443,30,045
+"Lake County, Montana",58009,337700,851,30,047
+"Lewis and Clark County, Montana",71967,332000,1006,30,049
+"Liberty County, Montana",48047,118300,670,30,051
+"Lincoln County, Montana",44593,233400,769,30,053
+"McCone County, Montana",79022,186700,474,30,055
+"Madison County, Montana",61226,375200,1101,30,057
+"Meagher County, Montana",55753,205900,848,30,059
+"Mineral County, Montana",56098,274700,761,30,061
+"Missoula County, Montana",66840,382400,1068,30,063
+"Musselshell County, Montana",54875,222200,1035,30,065
+"Park County, Montana",67602,399900,896,30,067
+"Petroleum County, Montana",57981,152600,713,30,069
+"Phillips County, Montana",61250,178100,523,30,071
+"Pondera County, Montana",59861,172000,785,30,073
+"Powder River County, Montana",60313,167500,680,30,075
+"Powell County, Montana",60994,226600,752,30,077
+"Prairie County, Montana",44107,140600,866,30,079
+"Ravalli County, Montana",67424,378400,935,30,081
+"Richland County, Montana",67515,245900,797,30,083
+"Roosevelt County, Montana",51038,112800,650,30,085
+"Rosebud County, Montana",57656,159900,641,30,087
+"Sanders County, Montana",47110,285300,731,30,089
+"Sheridan County, Montana",67457,121800,789,30,091
+"Silver Bow County, Montana",56297,195800,793,30,093
+"Stillwater County, Montana",78380,316200,855,30,095
+"Sweet Grass County, Montana",64872,271100,876,30,097
+"Teton County, Montana",65224,217200,890,30,099
+"Toole County, Montana",54040,166200,741,30,101
+"Treasure County, Montana",70096,210700,950,30,103
+"Valley County, Montana",59725,183200,675,30,105
+"Wheatland County, Montana",48272,163200,685,30,107
+"Wibaux County, Montana",58750,101800,964,30,109
+"Yellowstone County, Montana",72300,289300,1055,30,111
+"Adams County, Nebraska",61502,166300,812,31,001
+"Antelope County, Nebraska",61924,104500,732,31,003
+"Arthur County, Nebraska",66667,164300,933,31,005
+"Banner County, Nebraska",62375,174200,1042,31,007
+"Blaine County, Nebraska",52083,85700,788,31,009
+"Boone County, Nebraska",66800,165400,687,31,011
+"Box Butte County, Nebraska",67893,161600,748,31,013
+"Boyd County, Nebraska",57120,95200,656,31,015
+"Brown County, Nebraska",44267,89700,926,31,017
+"Buffalo County, Nebraska",70093,218600,885,31,019
+"Burt County, Nebraska",54950,123100,666,31,021
+"Butler County, Nebraska",75690,150400,740,31,023
+"Cass County, Nebraska",87673,234300,970,31,025
+"Cedar County, Nebraska",72035,160700,681,31,027
+"Chase County, Nebraska",57313,176900,748,31,029
+"Cherry County, Nebraska",62373,137300,832,31,031
+"Cheyenne County, Nebraska",54038,117300,857,31,033
+"Clay County, Nebraska",73933,129600,668,31,035
+"Colfax County, Nebraska",71205,103400,907,31,037
+"Cuming County, Nebraska",68917,160000,782,31,039
+"Custer County, Nebraska",62288,133400,765,31,041
+"Dakota County, Nebraska",66112,158700,959,31,043
+"Dawes County, Nebraska",53760,142100,887,31,045
+"Dawson County, Nebraska",67462,136900,857,31,047
+"Deuel County, Nebraska",58875,91900,778,31,049
+"Dixon County, Nebraska",60568,123500,676,31,051
+"Dodge County, Nebraska",66793,168900,890,31,053
+"Douglas County, Nebraska",76083,227400,1109,31,055
+"Dundy County, Nebraska",58977,109900,503,31,057
+"Fillmore County, Nebraska",72335,122700,643,31,059
+"Franklin County, Nebraska",55625,95400,605,31,061
+"Frontier County, Nebraska",62928,124500,614,31,063
+"Furnas County, Nebraska",58895,85600,870,31,065
+"Gage County, Nebraska",60035,155600,725,31,067
+"Garden County, Nebraska",47139,91700,733,31,069
+"Garfield County, Nebraska",64957,123500,680,31,071
+"Gosper County, Nebraska",76583,192100,789,31,073
+"Grant County, Nebraska",65139,104200,917,31,075
+"Greeley County, Nebraska",52813,85300,603,31,077
+"Hall County, Nebraska",63553,190800,886,31,079
+"Hamilton County, Nebraska",73254,201200,822,31,081
+"Harlan County, Nebraska",64583,135800,689,31,083
+"Hayes County, Nebraska",59405,104800,488,31,085
+"Hitchcock County, Nebraska",49456,85500,734,31,087
+"Holt County, Nebraska",66325,148900,741,31,089
+"Hooker County, Nebraska",43333,78300,589,31,091
+"Howard County, Nebraska",70766,181600,816,31,093
+"Jefferson County, Nebraska",54494,116700,681,31,095
+"Johnson County, Nebraska",64352,117300,777,31,097
+"Kearney County, Nebraska",74276,203200,784,31,099
+"Keith County, Nebraska",59511,158900,727,31,101
+"Keya Paha County, Nebraska",63977,109000,830,31,103
+"Kimball County, Nebraska",53151,92500,807,31,105
+"Knox County, Nebraska",61250,112700,666,31,107
+"Lancaster County, Nebraska",70387,239900,997,31,109
+"Lincoln County, Nebraska",63019,167900,854,31,111
+"Logan County, Nebraska",69250,123600,715,31,113
+"Loup County, Nebraska",50000,116500,525,31,115
+"McPherson County, Nebraska",58250,105300,636,31,117
+"Madison County, Nebraska",61139,187100,800,31,119
+"Merrick County, Nebraska",57873,159300,707,31,121
+"Morrill County, Nebraska",57325,107700,725,31,123
+"Nance County, Nebraska",60054,108000,710,31,125
+"Nemaha County, Nebraska",57196,118300,657,31,127
+"Nuckolls County, Nebraska",66000,88500,614,31,129
+"Otoe County, Nebraska",73031,172500,881,31,131
+"Pawnee County, Nebraska",55833,74000,586,31,133
+"Perkins County, Nebraska",61786,143300,756,31,135
+"Phelps County, Nebraska",65114,161300,713,31,137
+"Pierce County, Nebraska",65603,167400,788,31,139
+"Platte County, Nebraska",69943,195800,872,31,141
+"Polk County, Nebraska",67695,152700,636,31,143
+"Red Willow County, Nebraska",58344,144700,785,31,145
+"Richardson County, Nebraska",50321,89500,700,31,147
+"Rock County, Nebraska",57566,87300,554,31,149
+"Saline County, Nebraska",71104,155800,763,31,151
+"Sarpy County, Nebraska",95911,263000,1203,31,153
+"Saunders County, Nebraska",84474,220600,892,31,155
+"Scotts Bluff County, Nebraska",60137,150600,876,31,157
+"Seward County, Nebraska",79677,208700,916,31,159
+"Sheridan County, Nebraska",53609,96900,756,31,161
+"Sherman County, Nebraska",60194,112500,808,31,163
+"Sioux County, Nebraska",50833,157800,754,31,165
+"Stanton County, Nebraska",76035,170900,829,31,167
+"Thayer County, Nebraska",60305,91600,719,31,169
+"Thomas County, Nebraska",70069,140600,657,31,171
+"Thurston County, Nebraska",63459,90000,724,31,173
+"Valley County, Nebraska",62321,125800,526,31,175
+"Washington County, Nebraska",89671,265800,926,31,177
+"Wayne County, Nebraska",64951,176200,764,31,179
+"Webster County, Nebraska",62571,92800,604,31,181
+"Wheeler County, Nebraska",59167,101400,500,31,183
+"York County, Nebraska",72914,160500,842,31,185
+"Churchill County, Nevada",69922,255200,1142,32,001
+"Clark County, Nevada",69911,368800,1406,32,003
+"Douglas County, Nevada",84262,529600,1360,32,005
+"Elko County, Nevada",87755,274200,1077,32,007
+"Esmeralda County, Nevada",40694,95500,1312,32,009
+"Eureka County, Nevada",73929,177400,875,32,011
+"Humboldt County, Nevada",75574,242200,927,32,013
+"Lander County, Nevada",92388,198000,869,32,015
+"Lincoln County, Nevada",67412,171800,739,32,017
+"Lyon County, Nevada",70026,314200,1196,32,019
+"Mineral County, Nevada",46625,153400,868,32,021
+"Nye County, Nevada",53602,235500,1004,32,023
+"Pershing County, Nevada",66304,164400,652,32,027
+"Storey County, Nevada",86932,297800,913,32,029
+"Washoe County, Nevada",81531,460000,1401,32,031
+"White Pine County, Nevada",71297,197600,983,32,033
+"Carson City, Nevada",67465,390800,1127,32,510
+"Belknap County, New Hampshire",80719,295900,1153,33,001
+"Carroll County, New Hampshire",77049,315800,1138,33,003
+"Cheshire County, New Hampshire",76551,238800,1139,33,005
+"Coos County, New Hampshire",55247,157900,825,33,007
+"Grafton County, New Hampshire",79949,273100,1197,33,009
+"Hillsborough County, New Hampshire",95112,356200,1444,33,011
+"Merrimack County, New Hampshire",88806,297600,1199,33,013
+"Rockingham County, New Hampshire",110225,424100,1518,33,015
+"Strafford County, New Hampshire",83212,300200,1308,33,017
+"Sullivan County, New Hampshire",70788,211400,1118,33,019
+"Atlantic County, New Jersey",73113,254100,1268,34,001
+"Bergen County, New Jersey",118714,561500,1782,34,003
+"Burlington County, New Jersey",102615,304600,1575,34,005
+"Camden County, New Jersey",82005,241300,1264,34,007
+"Cape May County, New Jersey",83870,372300,1285,34,009
+"Cumberland County, New Jersey",62310,192900,1202,34,011
+"Essex County, New Jersey",73785,466500,1404,34,013
+"Gloucester County, New Jersey",99668,265200,1435,34,015
+"Hudson County, New Jersey",86854,486900,1722,34,017
+"Hunterdon County, New Jersey",133534,478600,1627,34,019
+"Mercer County, New Jersey",92697,327600,1454,34,021
+"Middlesex County, New Jersey",105206,411900,1739,34,023
+"Monmouth County, New Jersey",118527,519300,1683,34,025
+"Morris County, New Jersey",130808,531800,1814,34,027
+"Ocean County, New Jersey",82379,343500,1639,34,029
+"Passaic County, New Jersey",84465,413500,1484,34,031
+"Salem County, New Jersey",73378,208200,1165,34,033
+"Somerset County, New Jersey",131948,489500,1846,34,035
+"Sussex County, New Jersey",111094,322300,1501,34,037
+"Union County, New Jersey",95000,458000,1570,34,039
+"Warren County, New Jersey",92620,302300,1292,34,041
+"Bernalillo County, New Mexico",62220,247300,1017,35,001
+"Catron County, New Mexico",44777,156400,847,35,003
+"Chaves County, New Mexico",49673,133200,850,35,005
+"Cibola County, New Mexico",49866,101900,753,35,006
+"Colfax County, New Mexico",46286,138400,656,35,007
+"Curry County, New Mexico",55427,151300,956,35,009
+"De Baca County, New Mexico",34702,219200,688,35,011
+"Doña Ana County, New Mexico",51232,187400,858,35,013
+"Eddy County, New Mexico",77458,188400,1095,35,015
+"Grant County, New Mexico",44895,153900,802,35,017
+"Guadalupe County, New Mexico",38713,116400,412,35,019
+"Harding County, New Mexico",39489,95500,1018,35,021
+"Hidalgo County, New Mexico",53651,102500,668,35,023
+"Lea County, New Mexico",65855,162000,1031,35,025
+"Lincoln County, New Mexico",47919,195800,831,35,027
+"Los Alamos County, New Mexico",135801,412700,1235,35,028
+"Luna County, New Mexico",38241,100900,572,35,029
+"McKinley County, New Mexico",44029,70200,806,35,031
+"Mora County, New Mexico",40231,105600,560,35,033
+"Otero County, New Mexico",50833,139100,882,35,035
+"Quay County, New Mexico",38998,76800,710,35,037
+"Rio Arriba County, New Mexico",52031,212700,704,35,039
+"Roosevelt County, New Mexico",52644,128100,795,35,041
+"Sandoval County, New Mexico",76424,258100,1280,35,043
+"San Juan County, New Mexico",50734,170700,894,35,045
+"San Miguel County, New Mexico",43490,150400,727,35,047
+"Santa Fe County, New Mexico",70522,374200,1252,35,049
+"Sierra County, New Mexico",35256,138400,729,35,051
+"Socorro County, New Mexico",40699,132700,702,35,053
+"Taos County, New Mexico",55145,313400,982,35,055
+"Torrance County, New Mexico",50727,132600,731,35,057
+"Union County, New Mexico",41714,126900,587,35,059
+"Valencia County, New Mexico",56246,184400,873,35,061
+"Albany County, New York",78829,263800,1196,36,001
+"Allegany County, New York",58725,93200,735,36,003
+"Bronx County, New York",47036,501400,1401,36,005
+"Broome County, New York",58317,139200,882,36,007
+"Cattaraugus County, New York",56889,105100,745,36,009
+"Cayuga County, New York",63227,158900,868,36,011
+"Chautauqua County, New York",54625,110900,759,36,013
+"Chemung County, New York",61358,128200,991,36,015
+"Chenango County, New York",61741,121100,798,36,017
+"Clinton County, New York",67097,165200,944,36,019
+"Columbia County, New York",81741,283700,1114,36,021
+"Cortland County, New York",65029,148200,884,36,023
+"Delaware County, New York",58338,160400,785,36,025
+"Dutchess County, New York",94578,348700,1425,36,027
+"Erie County, New York",68014,197400,984,36,029
+"Essex County, New York",68090,189500,875,36,031
+"Franklin County, New York",60270,131600,788,36,033
+"Fulton County, New York",60557,142000,855,36,035
+"Genesee County, New York",68178,148600,866,36,037
+"Greene County, New York",70294,229500,1013,36,039
+"Hamilton County, New York",66891,204900,902,36,041
+"Herkimer County, New York",68104,130900,776,36,043
+"Jefferson County, New York",62782,169600,1143,36,045
+"Kings County, New York",74692,865300,1715,36,047
+"Lewis County, New York",64401,146100,768,36,049
+"Livingston County, New York",70443,159900,919,36,051
+"Madison County, New York",68869,162800,867,36,053
+"Monroe County, New York",71450,182700,1085,36,055
+"Montgomery County, New York",58033,132300,867,36,057
+"Nassau County, New York",137709,633800,2131,36,059
+"New York County, New York",99880,1104000,2024,36,061
+"Niagara County, New York",65882,163100,823,36,063
+"Oneida County, New York",66402,157600,889,36,065
+"Onondaga County, New York",71479,172800,1002,36,067
+"Ontario County, New York",76603,192800,1061,36,069
+"Orange County, New York",91806,337800,1494,36,071
+"Orleans County, New York",61069,122200,840,36,073
+"Oswego County, New York",65054,131800,899,36,075
+"Otsego County, New York",65778,166500,927,36,077
+"Putnam County, New York",120970,421800,1691,36,079
+"Queens County, New York",82431,677700,1847,36,081
+"Rensselaer County, New York",83734,230800,1141,36,083
+"Richmond County, New York",96185,637100,1602,36,085
+"Rockland County, New York",106173,528900,1755,36,087
+"St. Lawrence County, New York",58339,114700,788,36,089
+"Saratoga County, New York",97038,306000,1305,36,091
+"Schenectady County, New York",75056,204400,1092,36,093
+"Schoharie County, New York",71479,169400,883,36,095
+"Schuyler County, New York",61316,151100,808,36,097
+"Seneca County, New York",64050,132000,871,36,099
+"Steuben County, New York",62506,121000,832,36,101
+"Suffolk County, New York",122498,490800,2113,36,103
+"Sullivan County, New York",67841,220200,996,36,105
+"Tioga County, New York",70427,144200,894,36,107
+"Tompkins County, New York",69995,264300,1320,36,109
+"Ulster County, New York",77197,288400,1269,36,111
+"Warren County, New York",74531,240600,1062,36,113
+"Washington County, New York",68703,176900,964,36,115
+"Wayne County, New York",71007,151900,877,36,117
+"Westchester County, New York",114651,619000,1796,36,119
+"Wyoming County, New York",65066,143000,787,36,121
+"Yates County, New York",63974,159800,773,36,123
+"Alamance County, North Carolina",60866,197700,959,37,001
+"Alexander County, North Carolina",62764,169300,735,37,003
+"Alleghany County, North Carolina",42115,171800,708,37,005
+"Anson County, North Carolina",42000,116300,818,37,007
+"Ashe County, North Carolina",49176,199200,730,37,009
+"Avery County, North Carolina",53513,215900,811,37,011
+"Beaufort County, North Carolina",56081,159900,835,37,013
+"Bertie County, North Carolina",41652,87500,823,37,015
+"Bladen County, North Carolina",40476,115900,731,37,017
+"Brunswick County, North Carolina",71193,284100,1187,37,019
+"Buncombe County, North Carolina",66531,328900,1209,37,021
+"Burke County, North Carolina",53732,155500,768,37,023
+"Cabarrus County, North Carolina",83828,281600,1185,37,025
+"Caldwell County, North Carolina",52362,158300,717,37,027
+"Camden County, North Carolina",79120,261000,1151,37,029
+"Carteret County, North Carolina",66965,277400,1009,37,031
+"Caswell County, North Carolina",56999,138600,678,37,033
+"Catawba County, North Carolina",62070,194000,866,37,035
+"Chatham County, North Carolina",84222,373300,995,37,037
+"Cherokee County, North Carolina",49254,193500,819,37,039
+"Chowan County, North Carolina",51188,181400,814,37,041
+"Clay County, North Carolina",57065,251900,793,37,043
+"Cleveland County, North Carolina",50723,155000,794,37,045
+"Columbus County, North Carolina",43206,119800,738,37,047
+"Craven County, North Carolina",61676,194100,1056,37,049
+"Cumberland County, North Carolina",55551,166600,1098,37,051
+"Currituck County, North Carolina",82793,314100,1217,37,053
+"Dare County, North Carolina",79742,386600,1259,37,055
+"Davidson County, North Carolina",58473,184300,822,37,057
+"Davie County, North Carolina",69105,219400,838,37,059
+"Duplin County, North Carolina",49376,112400,765,37,061
+"Durham County, North Carolina",74927,311300,1301,37,063
+"Edgecombe County, North Carolina",46370,106200,779,37,065
+"Forsyth County, North Carolina",61229,205700,969,37,067
+"Franklin County, North Carolina",70493,209500,971,37,069
+"Gaston County, North Carolina",62628,206700,1005,37,071
+"Gates County, North Carolina",55750,153000,921,37,073
+"Graham County, North Carolina",46010,134000,580,37,075
+"Granville County, North Carolina",68079,208600,937,37,077
+"Greene County, North Carolina",50320,108300,826,37,079
+"Guilford County, North Carolina",62880,215700,1049,37,081
+"Halifax County, North Carolina",41629,98700,760,37,083
+"Harnett County, North Carolina",64992,195900,1022,37,085
+"Haywood County, North Carolina",56596,227500,954,37,087
+"Henderson County, North Carolina",65508,291500,1032,37,089
+"Hertford County, North Carolina",46196,103600,846,37,091
+"Hoke County, North Carolina",57141,177500,1036,37,093
+"Hyde County, North Carolina",43724,105300,917,37,095
+"Iredell County, North Carolina",73103,261200,1105,37,097
+"Jackson County, North Carolina",51482,240500,804,37,099
+"Johnston County, North Carolina",75288,240100,970,37,101
+"Jones County, North Carolina",53053,115400,680,37,103
+"Lee County, North Carolina",60941,186000,923,37,105
+"Lenoir County, North Carolina",43063,101600,792,37,107
+"Lincoln County, North Carolina",75672,241200,928,37,109
+"McDowell County, North Carolina",53532,153300,725,37,111
+"Macon County, North Carolina",51042,210900,818,37,113
+"Madison County, North Carolina",56664,236300,760,37,115
+"Martin County, North Carolina",44799,99200,758,37,117
+"Mecklenburg County, North Carolina",79265,334700,1413,37,119
+"Mitchell County, North Carolina",55534,191400,701,37,121
+"Montgomery County, North Carolina",55523,139900,710,37,123
+"Moore County, North Carolina",77981,284000,1084,37,125
+"Nash County, North Carolina",56770,162100,879,37,127
+"New Hanover County, North Carolina",67515,320000,1249,37,129
+"Northampton County, North Carolina",45698,96000,764,37,131
+"Onslow County, North Carolina",59976,196800,1132,37,133
+"Orange County, North Carolina",85785,395600,1316,37,135
+"Pamlico County, North Carolina",55867,198600,830,37,137
+"Pasquotank County, North Carolina",61411,201500,1039,37,139
+"Pender County, North Carolina",74538,240800,1039,37,141
+"Perquimans County, North Carolina",59401,211100,1033,37,143
+"Person County, North Carolina",60688,173200,777,37,145
+"Pitt County, North Carolina",54915,178700,911,37,147
+"Polk County, North Carolina",60465,255000,984,37,149
+"Randolph County, North Carolina",56423,158300,813,37,151
+"Richmond County, North Carolina",42354,111900,720,37,153
+"Robeson County, North Carolina",39393,87700,741,37,155
+"Rockingham County, North Carolina",50737,142900,743,37,157
+"Rowan County, North Carolina",59717,187300,925,37,159
+"Rutherford County, North Carolina",50512,158200,729,37,161
+"Sampson County, North Carolina",49963,116600,752,37,163
+"Scotland County, North Carolina",41948,99900,736,37,165
+"Stanly County, North Carolina",60634,190700,816,37,167
+"Stokes County, North Carolina",57539,168600,784,37,169
+"Surry County, North Carolina",52743,153700,706,37,171
+"Swain County, North Carolina",52818,178900,690,37,173
+"Transylvania County, North Carolina",62056,298600,861,37,175
+"Tyrrell County, North Carolina",55341,140500,722,37,177
+"Union County, North Carolina",95533,336600,1274,37,179
+"Vance County, North Carolina",48340,133000,830,37,181
+"Wake County, North Carolina",96734,385700,1412,37,183
+"Warren County, North Carolina",42282,121300,726,37,185
+"Washington County, North Carolina",38927,97800,755,37,187
+"Watauga County, North Carolina",50034,283000,1067,37,189
+"Wayne County, North Carolina",54323,152300,899,37,191
+"Wilkes County, North Carolina",49119,146200,712,37,193
+"Wilson County, North Carolina",49827,153800,853,37,195
+"Yadkin County, North Carolina",57486,160500,711,37,197
+"Yancey County, North Carolina",53103,206100,757,37,199
+"Adams County, North Dakota",57950,109600,589,38,001
+"Barnes County, North Dakota",64447,157800,773,38,003
+"Benson County, North Dakota",63220,79300,563,38,005
+"Billings County, North Dakota",74000,237500,650,38,007
+"Bottineau County, North Dakota",80113,188500,670,38,009
+"Bowman County, North Dakota",79709,168200,862,38,011
+"Burke County, North Dakota",94583,135100,669,38,013
+"Burleigh County, North Dakota",82141,302300,975,38,015
+"Cass County, North Dakota",73249,270300,909,38,017
+"Cavalier County, North Dakota",61174,122900,731,38,019
+"Dickey County, North Dakota",60250,164700,759,38,021
+"Divide County, North Dakota",95938,162900,1032,38,023
+"Dunn County, North Dakota",91758,251700,906,38,025
+"Eddy County, North Dakota",50375,108400,555,38,027
+"Emmons County, North Dakota",63750,110200,585,38,029
+"Foster County, North Dakota",78426,160300,710,38,031
+"Golden Valley County, North Dakota",84750,142500,838,38,033
+"Grand Forks County, North Dakota",64698,235400,941,38,035
+"Grant County, North Dakota",57069,88800,629,38,037
+"Griggs County, North Dakota",66688,119500,499,38,039
+"Hettinger County, North Dakota",66797,111100,852,38,041
+"Kidder County, North Dakota",57240,140300,740,38,043
+"LaMoure County, North Dakota",70227,116900,571,38,045
+"Logan County, North Dakota",59750,94400,771,38,047
+"McHenry County, North Dakota",78071,136600,753,38,049
+"McIntosh County, North Dakota",64375,83300,605,38,051
+"McKenzie County, North Dakota",83813,330200,1192,38,053
+"McLean County, North Dakota",80556,222100,766,38,055
+"Mercer County, North Dakota",82155,192000,1039,38,057
+"Morton County, North Dakota",79555,247200,973,38,059
+"Mountrail County, North Dakota",81886,205000,929,38,061
+"Nelson County, North Dakota",62219,107400,539,38,063
+"Oliver County, North Dakota",69722,226900,594,38,065
+"Pembina County, North Dakota",64243,112700,658,38,067
+"Pierce County, North Dakota",59583,154400,757,38,069
+"Ramsey County, North Dakota",61490,193300,663,38,071
+"Ransom County, North Dakota",71462,145900,840,38,073
+"Renville County, North Dakota",77067,165500,885,38,075
+"Richland County, North Dakota",67089,164500,725,38,077
+"Rolette County, North Dakota",53806,90200,482,38,079
+"Sargent County, North Dakota",75648,134900,837,38,081
+"Sheridan County, North Dakota",68684,108500,439,38,083
+"Sioux County, North Dakota",41201,97200,430,38,085
+"Slope County, North Dakota",70625,109900,531,38,087
+"Stark County, North Dakota",78734,255200,988,38,089
+"Steele County, North Dakota",85750,119900,594,38,091
+"Stutsman County, North Dakota",59167,191000,746,38,093
+"Towner County, North Dakota",61250,127600,622,38,095
+"Traill County, North Dakota",81157,172700,709,38,097
+"Walsh County, North Dakota",68082,111700,695,38,099
+"Ward County, North Dakota",78143,249800,1005,38,101
+"Wells County, North Dakota",59732,104200,594,38,103
+"Williams County, North Dakota",86139,255000,1097,38,105
+"Adams County, Ohio",46234,138700,667,39,001
+"Allen County, Ohio",58976,147000,844,39,003
+"Ashland County, Ohio",62254,163600,815,39,005
+"Ashtabula County, Ohio",53663,139000,811,39,007
+"Athens County, Ohio",48750,161700,907,39,009
+"Auglaize County, Ohio",75231,168200,815,39,011
+"Belmont County, Ohio",56943,130200,754,39,013
+"Brown County, Ohio",66677,164500,785,39,015
+"Butler County, Ohio",77062,224300,1048,39,017
+"Carroll County, Ohio",59872,157500,756,39,019
+"Champaign County, Ohio",70486,166900,856,39,021
+"Clark County, Ohio",58954,144900,820,39,023
+"Clermont County, Ohio",79573,224800,984,39,025
+"Clinton County, Ohio",64210,172800,837,39,027
+"Columbiana County, Ohio",55473,124400,696,39,029
+"Coshocton County, Ohio",52048,128600,694,39,031
+"Crawford County, Ohio",52486,117000,746,39,033
+"Cuyahoga County, Ohio",60074,168700,952,39,035
+"Darke County, Ohio",60237,157800,731,39,037
+"Defiance County, Ohio",69302,147600,808,39,039
+"Delaware County, Ohio",123995,393000,1338,39,041
+"Erie County, Ohio",65171,169400,884,39,043
+"Fairfield County, Ohio",82969,247800,1042,39,045
+"Fayette County, Ohio",56773,151400,772,39,047
+"Franklin County, Ohio",71070,243100,1169,39,049
+"Fulton County, Ohio",71453,163100,807,39,051
+"Gallia County, Ohio",55533,134000,803,39,053
+"Geauga County, Ohio",97162,288000,1009,39,055
+"Greene County, Ohio",81243,222300,1027,39,057
+"Guernsey County, Ohio",53901,145800,801,39,059
+"Hamilton County, Ohio",68249,205000,961,39,061
+"Hancock County, Ohio",67006,179600,877,39,063
+"Hardin County, Ohio",55876,125600,755,39,065
+"Harrison County, Ohio",54056,112500,682,39,067
+"Henry County, Ohio",71616,157500,846,39,069
+"Highland County, Ohio",60522,146300,736,39,071
+"Hocking County, Ohio",59007,164100,773,39,073
+"Holmes County, Ohio",72987,245800,749,39,075
+"Huron County, Ohio",64144,151600,805,39,077
+"Jackson County, Ohio",56549,127500,744,39,079
+"Jefferson County, Ohio",53124,115100,760,39,081
+"Knox County, Ohio",71246,197400,878,39,083
+"Lake County, Ohio",76835,189600,1027,39,085
+"Lawrence County, Ohio",51846,127900,806,39,087
+"Licking County, Ohio",78505,232200,960,39,089
+"Logan County, Ohio",69125,168300,802,39,091
+"Lorain County, Ohio",67272,191900,886,39,093
+"Lucas County, Ohio",57265,144200,879,39,095
+"Madison County, Ohio",77062,201200,899,39,097
+"Mahoning County, Ohio",54279,132000,753,39,099
+"Marion County, Ohio",55106,135900,837,39,101
+"Medina County, Ohio",89968,249700,1053,39,103
+"Meigs County, Ohio",46255,104400,689,39,105
+"Mercer County, Ohio",73278,192800,749,39,107
+"Miami County, Ohio",71440,190900,906,39,109
+"Monroe County, Ohio",55381,122800,668,39,111
+"Montgomery County, Ohio",61942,154300,925,39,113
+"Morgan County, Ohio",51056,121200,689,39,115
+"Morrow County, Ohio",70412,185800,895,39,117
+"Muskingum County, Ohio",56810,156100,776,39,119
+"Noble County, Ohio",51547,137500,716,39,121
+"Ottawa County, Ohio",69515,179100,846,39,123
+"Paulding County, Ohio",65331,122200,718,39,125
+"Perry County, Ohio",62899,161300,695,39,127
+"Pickaway County, Ohio",67600,219900,906,39,129
+"Pike County, Ohio",50832,131300,817,39,131
+"Portage County, Ohio",69796,197100,990,39,133
+"Preble County, Ohio",66355,158700,803,39,135
+"Putnam County, Ohio",79453,176200,807,39,137
+"Richland County, Ohio",56557,140500,768,39,139
+"Ross County, Ohio",58048,153500,827,39,141
+"Sandusky County, Ohio",60814,142300,756,39,143
+"Scioto County, Ohio",46360,122900,723,39,145
+"Seneca County, Ohio",62476,128100,789,39,147
+"Shelby County, Ohio",73502,174200,865,39,149
+"Stark County, Ohio",63130,164900,838,39,151
+"Summit County, Ohio",68360,182500,956,39,153
+"Trumbull County, Ohio",53537,121400,752,39,155
+"Tuscarawas County, Ohio",61953,163700,844,39,157
+"Union County, Ohio",104496,282900,1144,39,159
+"Van Wert County, Ohio",64841,129300,769,39,161
+"Vinton County, Ohio",50967,123400,675,39,163
+"Warren County, Ohio",103128,290900,1254,39,165
+"Washington County, Ohio",59053,164000,794,39,167
+"Wayne County, Ohio",70320,189800,824,39,169
+"Williams County, Ohio",60632,131100,771,39,171
+"Wood County, Ohio",70537,203300,907,39,173
+"Wyandot County, Ohio",68552,154200,753,39,175
+"Adair County, Oklahoma",44955,108200,608,40,001
+"Alfalfa County, Oklahoma",75028,96300,654,40,003
+"Atoka County, Oklahoma",49181,123000,669,40,005
+"Beaver County, Oklahoma",62981,106500,838,40,007
+"Beckham County, Oklahoma",51499,149800,793,40,009
+"Blaine County, Oklahoma",56843,122800,844,40,011
+"Bryan County, Oklahoma",54289,151500,877,40,013
+"Caddo County, Oklahoma",52443,99900,686,40,015
+"Canadian County, Oklahoma",82364,212700,1129,40,017
+"Carter County, Oklahoma",56390,144400,908,40,019
+"Cherokee County, Oklahoma",52410,144600,773,40,021
+"Choctaw County, Oklahoma",43252,113500,662,40,023
+"Cimarron County, Oklahoma",57100,77900,615,40,025
+"Cleveland County, Oklahoma",71757,203900,1073,40,027
+"Coal County, Oklahoma",47117,90800,679,40,029
+"Comanche County, Oklahoma",57150,145800,903,40,031
+"Cotton County, Oklahoma",60208,105500,738,40,033
+"Craig County, Oklahoma",48018,120000,810,40,035
+"Creek County, Oklahoma",61657,158900,880,40,037
+"Custer County, Oklahoma",58669,168700,732,40,039
+"Delaware County, Oklahoma",53290,152500,833,40,041
+"Dewey County, Oklahoma",61310,117200,844,40,043
+"Ellis County, Oklahoma",57768,106800,732,40,045
+"Garfield County, Oklahoma",64165,142000,868,40,047
+"Garvin County, Oklahoma",53600,124300,791,40,049
+"Grady County, Oklahoma",74349,177100,841,40,051
+"Grant County, Oklahoma",58980,84700,830,40,053
+"Greer County, Oklahoma",55204,97400,641,40,055
+"Harmon County, Oklahoma",55729,78500,727,40,057
+"Harper County, Oklahoma",59934,96700,791,40,059
+"Haskell County, Oklahoma",46239,109600,730,40,061
+"Hughes County, Oklahoma",44799,87300,604,40,063
+"Jackson County, Oklahoma",60954,115200,842,40,065
+"Jefferson County, Oklahoma",48346,72200,566,40,067
+"Johnston County, Oklahoma",48476,99100,690,40,069
+"Kay County, Oklahoma",53746,111600,786,40,071
+"Kingfisher County, Oklahoma",65167,189000,905,40,073
+"Kiowa County, Oklahoma",42679,80200,572,40,075
+"Latimer County, Oklahoma",42735,102400,694,40,077
+"Le Flore County, Oklahoma",46750,111300,753,40,079
+"Lincoln County, Oklahoma",57656,141400,731,40,081
+"Logan County, Oklahoma",80565,221300,869,40,083
+"Love County, Oklahoma",60758,154500,812,40,085
+"McClain County, Oklahoma",80150,214400,920,40,087
+"McCurtain County, Oklahoma",47046,111400,677,40,089
+"McIntosh County, Oklahoma",43467,121000,700,40,091
+"Major County, Oklahoma",67621,123200,628,40,093
+"Marshall County, Oklahoma",53734,136500,761,40,095
+"Mayes County, Oklahoma",56552,153500,788,40,097
+"Murray County, Oklahoma",60213,148200,824,40,099
+"Muskogee County, Oklahoma",50289,128900,793,40,101
+"Noble County, Oklahoma",66813,140900,710,40,103
+"Nowata County, Oklahoma",50960,113100,741,40,105
+"Okfuskee County, Oklahoma",45429,104300,677,40,107
+"Oklahoma County, Oklahoma",62505,190500,1008,40,109
+"Okmulgee County, Oklahoma",50819,106300,765,40,111
+"Osage County, Oklahoma",58189,155200,773,40,113
+"Ottawa County, Oklahoma",46186,107500,742,40,115
+"Pawnee County, Oklahoma",56279,115000,842,40,117
+"Payne County, Oklahoma",46658,196100,899,40,119
+"Pittsburg County, Oklahoma",53054,135800,798,40,121
+"Pontotoc County, Oklahoma",59457,151500,847,40,123
+"Pottawatomie County, Oklahoma",58270,147000,848,40,125
+"Pushmataha County, Oklahoma",42274,103500,557,40,127
+"Roger Mills County, Oklahoma",57574,150700,679,40,129
+"Rogers County, Oklahoma",75312,206300,980,40,131
+"Seminole County, Oklahoma",43239,88100,695,40,133
+"Sequoyah County, Oklahoma",47494,118600,788,40,135
+"Stephens County, Oklahoma",57065,127500,831,40,137
+"Texas County, Oklahoma",55682,146200,865,40,139
+"Tillman County, Oklahoma",46306,62900,682,40,141
+"Tulsa County, Oklahoma",65229,196300,1002,40,143
+"Wagoner County, Oklahoma",75082,201600,1000,40,145
+"Washington County, Oklahoma",59426,151000,879,40,147
+"Washita County, Oklahoma",60600,102600,752,40,149
+"Woods County, Oklahoma",50724,146700,793,40,151
+"Woodward County, Oklahoma",61207,161600,839,40,153
+"Baker County, Oregon",51657,231100,765,41,001
+"Benton County, Oregon",72882,442300,1315,41,003
+"Clackamas County, Oregon",95740,532200,1605,41,005
+"Clatsop County, Oregon",68025,407700,1096,41,007
+"Columbia County, Oregon",83265,365100,1211,41,009
+"Coos County, Oregon",57563,276300,952,41,011
+"Crook County, Oregon",74969,368200,1129,41,013
+"Curry County, Oregon",64300,353200,1105,41,015
+"Deschutes County, Oregon",82042,526200,1550,41,017
+"Douglas County, Oregon",56440,262400,957,41,019
+"Gilliam County, Oregon",58409,151500,1071,41,021
+"Grant County, Oregon",56045,185500,803,41,023
+"Harney County, Oregon",45462,174100,665,41,025
+"Hood River County, Oregon",80254,492500,1281,41,027
+"Jackson County, Oregon",67690,369500,1208,41,029
+"Jefferson County, Oregon",69345,307200,940,41,031
+"Josephine County, Oregon",56068,353800,1093,41,033
+"Klamath County, Oregon",57219,234200,921,41,035
+"Lake County, Oregon",54663,169000,816,41,037
+"Lane County, Oregon",65157,363800,1210,41,039
+"Lincoln County, Oregon",57794,345300,1057,41,041
+"Linn County, Oregon",69523,319800,1160,41,043
+"Malheur County, Oregon",48371,187500,761,41,045
+"Marion County, Oregon",70926,352500,1228,41,047
+"Morrow County, Oregon",64975,213900,837,41,049
+"Multnomah County, Oregon",83668,492100,1515,41,051
+"Polk County, Oregon",77353,382200,1219,41,053
+"Sherman County, Oregon",57171,186300,911,41,055
+"Tillamook County, Oregon",63098,363100,1148,41,057
+"Umatilla County, Oregon",70322,236800,930,41,059
+"Union County, Oregon",61946,243400,930,41,061
+"Wallowa County, Oregon",62238,336900,830,41,063
+"Wasco County, Oregon",61316,298200,925,41,065
+"Washington County, Oregon",100121,504300,1695,41,067
+"Wheeler County, Oregon",50774,194900,730,41,069
+"Yamhill County, Oregon",80125,408500,1302,41,071
+"Adams County, Pennsylvania",78975,242800,1060,42,001
+"Allegheny County, Pennsylvania",72537,200200,1050,42,003
+"Armstrong County, Pennsylvania",61011,135800,777,42,005
+"Beaver County, Pennsylvania",67194,170900,830,42,007
+"Bedford County, Pennsylvania",58337,165200,727,42,009
+"Berks County, Pennsylvania",74617,225700,1078,42,011
+"Blair County, Pennsylvania",59386,149300,838,42,013
+"Bradford County, Pennsylvania",60650,169700,824,42,015
+"Bucks County, Pennsylvania",107826,395800,1461,42,017
+"Butler County, Pennsylvania",82932,258500,978,42,019
+"Cambria County, Pennsylvania",54221,110900,700,42,021
+"Cameron County, Pennsylvania",46186,85900,657,42,023
+"Carbon County, Pennsylvania",64538,179600,941,42,025
+"Centre County, Pennsylvania",70087,289800,1118,42,027
+"Chester County, Pennsylvania",118574,435000,1601,42,029
+"Clarion County, Pennsylvania",58690,143300,754,42,031
+"Clearfield County, Pennsylvania",56982,118300,737,42,033
+"Clinton County, Pennsylvania",59011,165100,840,42,035
+"Columbia County, Pennsylvania",59457,183200,862,42,037
+"Crawford County, Pennsylvania",58734,136000,769,42,039
+"Cumberland County, Pennsylvania",82849,246200,1146,42,041
+"Dauphin County, Pennsylvania",71046,208200,1090,42,043
+"Delaware County, Pennsylvania",86390,289700,1257,42,045
+"Elk County, Pennsylvania",61672,121900,707,42,047
+"Erie County, Pennsylvania",59396,160200,851,42,049
+"Fayette County, Pennsylvania",55579,121800,754,42,051
+"Forest County, Pennsylvania",46188,102300,720,42,053
+"Franklin County, Pennsylvania",71808,222000,1019,42,055
+"Fulton County, Pennsylvania",63153,188000,759,42,057
+"Greene County, Pennsylvania",66283,140900,754,42,059
+"Huntingdon County, Pennsylvania",61300,169000,759,42,061
+"Indiana County, Pennsylvania",57170,140700,771,42,063
+"Jefferson County, Pennsylvania",56607,121100,743,42,065
+"Juniata County, Pennsylvania",61915,185900,715,42,067
+"Lackawanna County, Pennsylvania",63739,175700,917,42,069
+"Lancaster County, Pennsylvania",81458,263600,1221,42,071
+"Lawrence County, Pennsylvania",57585,130000,787,42,073
+"Lebanon County, Pennsylvania",72532,211400,1023,42,075
+"Lehigh County, Pennsylvania",74973,254500,1259,42,077
+"Luzerne County, Pennsylvania",60836,152400,904,42,079
+"Lycoming County, Pennsylvania",63437,182500,886,42,081
+"McKean County, Pennsylvania",57861,96600,756,42,083
+"Mercer County, Pennsylvania",57353,146100,761,42,085
+"Mifflin County, Pennsylvania",58012,131300,763,42,087
+"Monroe County, Pennsylvania",80656,221100,1311,42,089
+"Montgomery County, Pennsylvania",107441,382300,1514,42,091
+"Montour County, Pennsylvania",72626,227800,998,42,093
+"Northampton County, Pennsylvania",82201,265600,1280,42,095
+"Northumberland County, Pennsylvania",55952,141300,751,42,097
+"Perry County, Pennsylvania",76103,210600,803,42,099
+"Philadelphia County, Pennsylvania",57537,215500,1250,42,101
+"Pike County, Pennsylvania",76416,225100,1344,42,103
+"Potter County, Pennsylvania",56491,135200,725,42,105
+"Schuylkill County, Pennsylvania",63574,127900,801,42,107
+"Snyder County, Pennsylvania",65914,197300,849,42,109
+"Somerset County, Pennsylvania",57357,124500,704,42,111
+"Sullivan County, Pennsylvania",62910,179000,688,42,113
+"Susquehanna County, Pennsylvania",63968,199000,855,42,115
+"Tioga County, Pennsylvania",59707,165000,811,42,117
+"Union County, Pennsylvania",64914,210300,899,42,119
+"Venango County, Pennsylvania",59278,108500,740,42,121
+"Warren County, Pennsylvania",57925,116300,728,42,123
+"Washington County, Pennsylvania",74403,205600,879,42,125
+"Wayne County, Pennsylvania",59240,211000,933,42,127
+"Westmoreland County, Pennsylvania",69454,181600,822,42,129
+"Wyoming County, Pennsylvania",67968,194700,876,42,131
+"York County, Pennsylvania",79183,220700,1094,42,133
+"Bristol County, Rhode Island",105875,443700,1264,44,001
+"Kent County, Rhode Island",85732,306000,1226,44,003
+"Newport County, Rhode Island",96319,503700,1544,44,005
+"Providence County, Rhode Island",72579,310500,1161,44,007
+"Washington County, Rhode Island",99510,436000,1284,44,009
+"Abbeville County, South Carolina",49759,118400,791,45,001
+"Aiken County, South Carolina",63212,181800,973,45,003
+"Allendale County, South Carolina",37096,61800,713,45,005
+"Anderson County, South Carolina",62347,189400,904,45,007
+"Bamberg County, South Carolina",43920,97200,772,45,009
+"Barnwell County, South Carolina",42470,97100,763,45,011
+"Beaufort County, South Carolina",81260,377900,1435,45,013
+"Berkeley County, South Carolina",77874,253100,1410,45,015
+"Calhoun County, South Carolina",55550,130900,968,45,017
+"Charleston County, South Carolina",78795,415000,1427,45,019
+"Cherokee County, South Carolina",47011,124500,828,45,021
+"Chester County, South Carolina",50022,133600,831,45,023
+"Chesterfield County, South Carolina",46326,91400,796,45,025
+"Clarendon County, South Carolina",48677,134000,670,45,027
+"Colleton County, South Carolina",46795,127200,826,45,029
+"Darlington County, South Carolina",44317,132600,804,45,031
+"Dillon County, South Carolina",42454,89500,716,45,033
+"Dorchester County, South Carolina",73686,273000,1259,45,035
+"Edgefield County, South Carolina",60033,162900,786,45,037
+"Fairfield County, South Carolina",44521,123200,830,45,039
+"Florence County, South Carolina",56088,157400,871,45,041
+"Georgetown County, South Carolina",59782,234600,1046,45,043
+"Greenville County, South Carolina",71328,248900,1122,45,045
+"Greenwood County, South Carolina",47553,144000,849,45,047
+"Hampton County, South Carolina",40157,93900,808,45,049
+"Horry County, South Carolina",59880,235000,1128,45,051
+"Jasper County, South Carolina",60452,243700,1259,45,053
+"Kershaw County, South Carolina",61343,173800,844,45,055
+"Lancaster County, South Carolina",72186,272100,881,45,057
+"Laurens County, South Carolina",52077,138600,826,45,059
+"Lee County, South Carolina",39099,93400,753,45,061
+"Lexington County, South Carolina",71280,197600,1061,45,063
+"McCormick County, South Carolina",55569,119500,736,45,065
+"Marion County, South Carolina",35972,90200,643,45,067
+"Marlboro County, South Carolina",34275,77900,680,45,069
+"Newberry County, South Carolina",56706,139200,855,45,071
+"Oconee County, South Carolina",56710,192800,852,45,073
+"Orangeburg County, South Carolina",41020,105500,771,45,075
+"Pickens County, South Carolina",57628,196600,896,45,077
+"Richland County, South Carolina",59850,201200,1142,45,079
+"Saluda County, South Carolina",51041,117800,709,45,081
+"Spartanburg County, South Carolina",61955,195800,960,45,083
+"Sumter County, South Carolina",53970,146300,995,45,085
+"Union County, South Carolina",42305,95300,782,45,087
+"Williamsburg County, South Carolina",40848,86900,786,45,089
+"York County, South Carolina",80158,287600,1204,45,091
+"Aurora County, South Dakota",71490,120800,735,46,003
+"Beadle County, South Dakota",63813,152100,807,46,005
+"Bennett County, South Dakota",44821,128100,621,46,007
+"Bon Homme County, South Dakota",57554,112700,702,46,009
+"Brookings County, South Dakota",64438,227800,870,46,011
+"Brown County, South Dakota",70379,200400,748,46,013
+"Brule County, South Dakota",64821,187900,755,46,015
+"Buffalo County, South Dakota",42917,103800,575,46,017
+"Butte County, South Dakota",58106,189000,885,46,019
+"Campbell County, South Dakota",66932,80300,713,46,021
+"Charles Mix County, South Dakota",60729,163200,713,46,023
+"Clark County, South Dakota",59340,135500,684,46,025
+"Clay County, South Dakota",55963,209300,758,46,027
+"Codington County, South Dakota",65747,206600,863,46,029
+"Corson County, South Dakota",48125,76000,515,46,031
+"Custer County, South Dakota",75943,294700,948,46,033
+"Davison County, South Dakota",55606,178100,772,46,035
+"Day County, South Dakota",57558,134800,594,46,037
+"Deuel County, South Dakota",76997,178100,628,46,039
+"Dewey County, South Dakota",55077,74800,670,46,041
+"Douglas County, South Dakota",75048,120900,763,46,043
+"Edmunds County, South Dakota",76806,142300,839,46,045
+"Fall River County, South Dakota",54886,158500,813,46,047
+"Faulk County, South Dakota",56734,115300,775,46,049
+"Grant County, South Dakota",70851,168500,493,46,051
+"Gregory County, South Dakota",48272,109100,565,46,053
+"Haakon County, South Dakota",53109,139200,620,46,055
+"Hamlin County, South Dakota",76995,181800,717,46,057
+"Hand County, South Dakota",72857,150000,543,46,059
+"Hanson County, South Dakota",86827,171300,810,46,061
+"Harding County, South Dakota",71484,128300,445,46,063
+"Hughes County, South Dakota",83750,216500,920,46,065
+"Hutchinson County, South Dakota",69139,143800,660,46,067
+"Hyde County, South Dakota",69712,97300,792,46,069
+"Jackson County, South Dakota",26078,108400,527,46,071
+"Jerauld County, South Dakota",66607,117600,509,46,073
+"Jones County, South Dakota",61250,99000,700,46,075
+"Kingsbury County, South Dakota",65964,149300,681,46,077
+"Lake County, South Dakota",74884,196600,819,46,079
+"Lawrence County, South Dakota",62977,267900,888,46,081
+"Lincoln County, South Dakota",92317,292200,1206,46,083
+"Lyman County, South Dakota",60284,132100,615,46,085
+"McCook County, South Dakota",74873,186100,778,46,087
+"McPherson County, South Dakota",58529,77900,553,46,089
+"Marshall County, South Dakota",74018,141100,690,46,091
+"Meade County, South Dakota",70256,252300,1109,46,093
+"Mellette County, South Dakota",41397,60700,670,46,095
+"Miner County, South Dakota",62037,93900,598,46,097
+"Minnehaha County, South Dakota",73110,246200,927,46,099
+"Moody County, South Dakota",71469,194000,644,46,101
+"Oglala Lakota County, South Dakota",32279,46700,545,46,102
+"Pennington County, South Dakota",67823,247800,996,46,103
+"Perkins County, South Dakota",64410,108900,685,46,105
+"Potter County, South Dakota",71786,129800,730,46,107
+"Roberts County, South Dakota",59022,127800,596,46,109
+"Sanborn County, South Dakota",65806,128800,595,46,111
+"Spink County, South Dakota",65795,108200,651,46,115
+"Stanley County, South Dakota",82298,170400,917,46,117
+"Sully County, South Dakota",66875,190800,935,46,119
+"Todd County, South Dakota",33792,40500,519,46,121
+"Tripp County, South Dakota",56758,128100,800,46,123
+"Turner County, South Dakota",72312,175300,691,46,125
+"Union County, South Dakota",82036,254900,1008,46,127
+"Walworth County, South Dakota",57697,115900,832,46,129
+"Yankton County, South Dakota",68847,190400,765,46,135
+"Ziebach County, South Dakota",46023,93000,685,46,137
+"Anderson County, Tennessee",60633,193900,937,47,001
+"Bedford County, Tennessee",59955,221200,863,47,003
+"Benton County, Tennessee",47737,112000,779,47,005
+"Bledsoe County, Tennessee",51783,153700,751,47,007
+"Blount County, Tennessee",70935,247600,957,47,009
+"Bradley County, Tennessee",60692,209800,917,47,011
+"Campbell County, Tennessee",48258,142100,704,47,013
+"Cannon County, Tennessee",57651,217700,689,47,015
+"Carroll County, Tennessee",49700,117500,723,47,017
+"Carter County, Tennessee",47994,145000,727,47,019
+"Cheatham County, Tennessee",77014,262200,1190,47,021
+"Chester County, Tennessee",57471,136700,658,47,023
+"Claiborne County, Tennessee",42406,135400,710,47,025
+"Clay County, Tennessee",39572,132500,588,47,027
+"Cocke County, Tennessee",45110,137000,763,47,029
+"Coffee County, Tennessee",57424,203400,844,47,031
+"Crockett County, Tennessee",59136,127000,852,47,033
+"Cumberland County, Tennessee",56002,199800,786,47,035
+"Davidson County, Tennessee",71863,354700,1394,47,037
+"Decatur County, Tennessee",48466,128600,705,47,039
+"DeKalb County, Tennessee",46907,183100,745,47,041
+"Dickson County, Tennessee",68492,243800,947,47,043
+"Dyer County, Tennessee",53150,148900,734,47,045
+"Fayette County, Tennessee",81074,282600,871,47,047
+"Fentress County, Tennessee",47884,137000,645,47,049
+"Franklin County, Tennessee",57933,192400,828,47,051
+"Gibson County, Tennessee",55455,130900,756,47,053
+"Giles County, Tennessee",56877,172500,817,47,055
+"Grainger County, Tennessee",47098,151200,648,47,057
+"Greene County, Tennessee",51975,166500,689,47,059
+"Grundy County, Tennessee",47948,126400,694,47,061
+"Hamblen County, Tennessee",49656,166300,799,47,063
+"Hamilton County, Tennessee",69069,250900,1079,47,065
+"Hancock County, Tennessee",31809,112600,571,47,067
+"Hardeman County, Tennessee",43566,112700,773,47,069
+"Hardin County, Tennessee",46902,142300,735,47,071
+"Hawkins County, Tennessee",53647,153800,737,47,073
+"Haywood County, Tennessee",44890,116900,715,47,075
+"Henderson County, Tennessee",51576,139600,759,47,077
+"Henry County, Tennessee",48025,141000,727,47,079
+"Hickman County, Tennessee",54669,163900,796,47,081
+"Houston County, Tennessee",51544,149200,719,47,083
+"Humphreys County, Tennessee",54185,175600,814,47,085
+"Jackson County, Tennessee",42357,126100,777,47,087
+"Jefferson County, Tennessee",60393,183800,832,47,089
+"Johnson County, Tennessee",47571,156400,647,47,091
+"Knox County, Tennessee",68580,248200,1097,47,093
+"Lake County, Tennessee",32064,111900,432,47,095
+"Lauderdale County, Tennessee",46702,110800,694,47,097
+"Lawrence County, Tennessee",51038,156500,715,47,099
+"Lewis County, Tennessee",44613,139100,744,47,101
+"Lincoln County, Tennessee",61374,186300,755,47,103
+"Loudon County, Tennessee",75008,263800,960,47,105
+"McMinn County, Tennessee",57982,173300,803,47,107
+"McNairy County, Tennessee",46920,125400,706,47,109
+"Macon County, Tennessee",51215,185100,789,47,111
+"Madison County, Tennessee",55280,170700,994,47,113
+"Marion County, Tennessee",58139,153000,824,47,115
+"Marshall County, Tennessee",65325,218500,887,47,117
+"Maury County, Tennessee",71500,273400,1126,47,119
+"Meigs County, Tennessee",59434,163000,832,47,121
+"Monroe County, Tennessee",52123,174800,668,47,123
+"Montgomery County, Tennessee",67890,226400,1128,47,125
+"Moore County, Tennessee",69250,256700,769,47,127
+"Morgan County, Tennessee",51971,133000,742,47,129
+"Obion County, Tennessee",50638,119500,732,47,131
+"Overton County, Tennessee",46580,156000,777,47,133
+"Perry County, Tennessee",55978,122900,699,47,135
+"Pickett County, Tennessee",44317,149300,720,47,137
+"Polk County, Tennessee",53775,128200,678,47,139
+"Putnam County, Tennessee",54371,221200,842,47,141
+"Rhea County, Tennessee",55568,155800,780,47,143
+"Roane County, Tennessee",66460,193400,753,47,145
+"Robertson County, Tennessee",74440,271300,1065,47,147
+"Rutherford County, Tennessee",78291,305100,1311,47,149
+"Scott County, Tennessee",39744,113900,646,47,151
+"Sequatchie County, Tennessee",53038,184600,786,47,153
+"Sevier County, Tennessee",60103,239800,968,47,155
+"Shelby County, Tennessee",59621,206100,1103,47,157
+"Smith County, Tennessee",57677,200500,809,47,159
+"Stewart County, Tennessee",57257,163700,725,47,161
+"Sullivan County, Tennessee",54357,173000,793,47,163
+"Sumner County, Tennessee",81883,332700,1245,47,165
+"Tipton County, Tennessee",70674,203500,1013,47,167
+"Trousdale County, Tennessee",62018,217400,822,47,169
+"Unicoi County, Tennessee",49855,150600,664,47,171
+"Union County, Tennessee",57094,164400,838,47,173
+"Van Buren County, Tennessee",44730,132700,658,47,175
+"Warren County, Tennessee",52948,149700,734,47,177
+"Washington County, Tennessee",58507,211100,890,47,179
+"Wayne County, Tennessee",49360,129000,606,47,181
+"Weakley County, Tennessee",47769,123100,723,47,183
+"White County, Tennessee",48220,161500,835,47,185
+"Williamson County, Tennessee",125943,611100,1817,47,187
+"Wilson County, Tennessee",89462,358900,1268,47,189
+"Anderson County, Texas",57445,154600,972,48,001
+"Andrews County, Texas",86458,179300,1345,48,003
+"Angelina County, Texas",57055,138600,985,48,005
+"Aransas County, Texas",58168,221500,1076,48,007
+"Archer County, Texas",69954,157500,718,48,009
+"Armstrong County, Texas",70417,167600,942,48,011
+"Atascosa County, Texas",67442,141000,977,48,013
+"Austin County, Texas",73556,240000,1046,48,015
+"Bailey County, Texas",69830,112400,665,48,017
+"Bandera County, Texas",70965,237300,927,48,019
+"Bastrop County, Texas",80151,235900,1195,48,021
+"Baylor County, Texas",52716,92100,568,48,023
+"Bee County, Texas",50283,106700,985,48,025
+"Bell County, Texas",62858,196300,1095,48,027
+"Bexar County, Texas",67275,222300,1212,48,029
+"Blanco County, Texas",79717,309800,863,48,031
+"Borden County, Texas",80625,104200,-666666666,48,033
+"Bosque County, Texas",63868,151400,886,48,035
+"Bowie County, Texas",56628,150300,900,48,037
+"Brazoria County, Texas",91972,256900,1333,48,039
+"Brazos County, Texas",57562,260800,1120,48,041
+"Brewster County, Texas",47747,200500,780,48,043
+"Briscoe County, Texas",35446,77400,850,48,045
+"Brooks County, Texas",30566,80100,391,48,047
+"Brown County, Texas",53792,137900,862,48,049
+"Burleson County, Texas",71745,154700,977,48,051
+"Burnet County, Texas",71482,268300,1232,48,053
+"Caldwell County, Texas",66779,185400,1084,48,055
+"Calhoun County, Texas",62267,128200,968,48,057
+"Callahan County, Texas",63906,129500,888,48,059
+"Cameron County, Texas",47435,109600,855,48,061
+"Camp County, Texas",53968,146600,767,48,063
+"Carson County, Texas",83199,129700,933,48,065
+"Cass County, Texas",54303,115600,834,48,067
+"Castro County, Texas",59886,96400,841,48,069
+"Chambers County, Texas",106103,279200,1339,48,071
+"Cherokee County, Texas",56971,138500,883,48,073
+"Childress County, Texas",56063,111100,858,48,075
+"Clay County, Texas",75227,139700,787,48,077
+"Cochran County, Texas",41597,48000,702,48,079
+"Coke County, Texas",40230,94900,681,48,081
+"Coleman County, Texas",51034,91800,684,48,083
+"Collin County, Texas",113255,411100,1689,48,085
+"Collingsworth County, Texas",52045,89500,651,48,087
+"Colorado County, Texas",63352,172900,892,48,089
+"Comal County, Texas",93744,369400,1390,48,091
+"Comanche County, Texas",57383,131800,795,48,093
+"Concho County, Texas",55750,92900,927,48,095
+"Cooke County, Texas",66374,207100,1064,48,097
+"Coryell County, Texas",63281,153300,1046,48,099
+"Cottle County, Texas",47625,51400,375,48,101
+"Crane County, Texas",71364,117000,913,48,103
+"Crockett County, Texas",64103,181300,583,48,105
+"Crosby County, Texas",50268,69600,649,48,107
+"Culberson County, Texas",35924,83300,918,48,109
+"Dallam County, Texas",71969,113800,1105,48,111
+"Dallas County, Texas",70732,252200,1374,48,113
+"Dawson County, Texas",45268,95100,805,48,115
+"Deaf Smith County, Texas",51942,107500,842,48,117
+"Delta County, Texas",68491,163700,875,48,119
+"Denton County, Texas",104180,377000,1496,48,121
+"DeWitt County, Texas",61100,156700,931,48,123
+"Dickens County, Texas",46638,67000,533,48,125
+"Dimmit County, Texas",27374,75900,664,48,127
+"Donley County, Texas",51711,98900,711,48,129
+"Duval County, Texas",50697,76000,870,48,131
+"Eastland County, Texas",52902,110500,745,48,133
+"Ector County, Texas",70566,175600,1232,48,135
+"Edwards County, Texas",40809,86800,680,48,137
+"Ellis County, Texas",93248,275800,1345,48,139
+"El Paso County, Texas",55417,153600,978,48,141
+"Erath County, Texas",59654,219600,1070,48,143
+"Falls County, Texas",45172,103400,691,48,145
+"Fannin County, Texas",65835,193200,979,48,147
+"Fayette County, Texas",72881,254200,885,48,149
+"Fisher County, Texas",60461,82700,605,48,151
+"Floyd County, Texas",49321,90800,697,48,153
+"Foard County, Texas",41944,65000,537,48,155
+"Fort Bend County, Texas",109987,329600,1669,48,157
+"Franklin County, Texas",67915,194800,951,48,159
+"Freestone County, Texas",55902,154900,785,48,161
+"Frio County, Texas",56042,98000,797,48,163
+"Gaines County, Texas",73299,181100,711,48,165
+"Galveston County, Texas",83913,260600,1301,48,167
+"Garza County, Texas",56215,87500,1048,48,169
+"Gillespie County, Texas",70162,399400,1275,48,171
+"Glasscock County, Texas",112188,258300,-666666666,48,173
+"Goliad County, Texas",58125,172400,788,48,175
+"Gonzales County, Texas",64255,156100,895,48,177
+"Gray County, Texas",54563,93600,846,48,179
+"Grayson County, Texas",66608,206900,1096,48,181
+"Gregg County, Texas",63811,171900,1008,48,183
+"Grimes County, Texas",63484,212500,910,48,185
+"Guadalupe County, Texas",88111,258600,1278,48,187
+"Hale County, Texas",50721,97500,757,48,189
+"Hall County, Texas",43873,68000,554,48,191
+"Hamilton County, Texas",54890,122600,865,48,193
+"Hansford County, Texas",62350,101700,823,48,195
+"Hardeman County, Texas",60455,65800,612,48,197
+"Hardin County, Texas",70164,175800,955,48,199
+"Harris County, Texas",70789,235300,1269,48,201
+"Harrison County, Texas",63427,164400,912,48,203
+"Hartley County, Texas",78065,226500,1102,48,205
+"Haskell County, Texas",52786,69800,862,48,207
+"Hays County, Texas",79990,335700,1355,48,209
+"Hemphill County, Texas",67798,200600,1025,48,211
+"Henderson County, Texas",59778,159600,958,48,213
+"Hidalgo County, Texas",49371,112700,875,48,215
+"Hill County, Texas",60669,142000,893,48,217
+"Hockley County, Texas",53283,110800,765,48,219
+"Hood County, Texas",80013,249400,1255,48,221
+"Hopkins County, Texas",63766,172800,958,48,223
+"Houston County, Texas",51043,128300,819,48,225
+"Howard County, Texas",67243,132900,981,48,227
+"Hudspeth County, Texas",35163,57400,531,48,229
+"Hunt County, Texas",66885,184000,1120,48,231
+"Hutchinson County, Texas",62211,96500,881,48,233
+"Irion County, Texas",54708,149600,1145,48,235
+"Jack County, Texas",58861,135500,889,48,237
+"Jackson County, Texas",67176,140300,896,48,239
+"Jasper County, Texas",48818,117400,777,48,241
+"Jeff Davis County, Texas",38125,167300,1113,48,243
+"Jefferson County, Texas",57294,151500,1004,48,245
+"Jim Hogg County, Texas",42292,115100,754,48,247
+"Jim Wells County, Texas",46626,91600,849,48,249
+"Johnson County, Texas",77058,225000,1271,48,251
+"Jones County, Texas",59361,88400,954,48,253
+"Karnes County, Texas",57798,137800,868,48,255
+"Kaufman County, Texas",84075,256900,1286,48,257
+"Kendall County, Texas",104196,464100,1455,48,259
+"Kenedy County, Texas",45455,-666666666,-666666666,48,261
+"Kent County, Texas",68553,76400,921,48,263
+"Kerr County, Texas",66713,260700,1048,48,265
+"Kimble County, Texas",62386,189600,716,48,267
+"King County, Texas",59375,-666666666,-666666666,48,269
+"Kinney County, Texas",52386,112200,728,48,271
+"Kleberg County, Texas",52487,128300,978,48,273
+"Knox County, Texas",48750,55100,628,48,275
+"Lamar County, Texas",58246,152800,847,48,277
+"Lamb County, Texas",54519,79300,796,48,279
+"Lampasas County, Texas",73269,217100,867,48,281
+"La Salle County, Texas",62798,99400,851,48,283
+"Lavaca County, Texas",58530,205500,871,48,285
+"Lee County, Texas",66448,208100,1037,48,287
+"Leon County, Texas",57363,158700,900,48,289
+"Liberty County, Texas",59605,145400,978,48,291
+"Limestone County, Texas",53102,135400,784,48,293
+"Lipscomb County, Texas",71625,119800,836,48,295
+"Live Oak County, Texas",55949,143000,957,48,297
+"Llano County, Texas",64241,287000,974,48,299
+"Loving County, Texas",-666666666,218800,-666666666,48,301
+"Lubbock County, Texas",61911,183700,1087,48,303
+"Lynn County, Texas",52996,116800,887,48,305
+"McCulloch County, Texas",53214,98700,816,48,307
+"McLennan County, Texas",59781,196400,1048,48,309
+"McMullen County, Texas",60313,105100,732,48,311
+"Madison County, Texas",65768,139100,814,48,313
+"Marion County, Texas",48040,103100,857,48,315
+"Martin County, Texas",70217,143500,1009,48,317
+"Mason County, Texas",77583,254500,818,48,319
+"Matagorda County, Texas",56412,155200,960,48,321
+"Maverick County, Texas",48497,125000,757,48,323
+"Medina County, Texas",73060,186200,1038,48,325
+"Menard County, Texas",40945,86500,720,48,327
+"Midland County, Texas",90123,272900,1375,48,329
+"Milam County, Texas",56985,149600,911,48,331
+"Mills County, Texas",59315,188900,655,48,333
+"Mitchell County, Texas",49869,83900,764,48,335
+"Montague County, Texas",63336,166900,974,48,337
+"Montgomery County, Texas",95946,293500,1416,48,339
+"Moore County, Texas",59041,122700,879,48,341
+"Morris County, Texas",51532,108600,783,48,343
+"Motley County, Texas",66528,72100,732,48,345
+"Nacogdoches County, Texas",51153,150700,863,48,347
+"Navarro County, Texas",56261,142300,978,48,349
+"Newton County, Texas",38871,90100,876,48,351
+"Nolan County, Texas",47437,91300,810,48,353
+"Nueces County, Texas",64027,177700,1175,48,355
+"Ochiltree County, Texas",62240,118400,858,48,357
+"Oldham County, Texas",71103,125000,1120,48,359
+"Orange County, Texas",71910,152800,974,48,361
+"Palo Pinto County, Texas",65242,151500,963,48,363
+"Panola County, Texas",58205,139400,799,48,365
+"Parker County, Texas",95721,311000,1291,48,367
+"Parmer County, Texas",65575,134300,839,48,369
+"Pecos County, Texas",59325,144300,986,48,371
+"Polk County, Texas",57315,151100,920,48,373
+"Potter County, Texas",47974,119900,943,48,375
+"Presidio County, Texas",29012,121000,391,48,377
+"Rains County, Texas",60291,174000,896,48,379
+"Randall County, Texas",78038,209200,1072,48,381
+"Reagan County, Texas",70319,123900,1057,48,383
+"Real County, Texas",46842,258000,836,48,385
+"Red River County, Texas",44583,113600,688,48,387
+"Reeves County, Texas",57487,108800,951,48,389
+"Refugio County, Texas",54304,92900,720,48,391
+"Roberts County, Texas",62667,164200,554,48,393
+"Robertson County, Texas",59410,156800,781,48,395
+"Rockwall County, Texas",121303,363500,1779,48,397
+"Runnels County, Texas",55424,89700,897,48,399
+"Rusk County, Texas",61661,148100,963,48,401
+"Sabine County, Texas",47061,134300,725,48,403
+"San Augustine County, Texas",45888,82400,718,48,405
+"San Jacinto County, Texas",54839,167700,992,48,407
+"San Patricio County, Texas",63842,163900,1265,48,409
+"San Saba County, Texas",54087,134300,918,48,411
+"Schleicher County, Texas",53774,96700,645,48,413
+"Scurry County, Texas",58932,109400,1025,48,415
+"Shackelford County, Texas",60924,178500,486,48,417
+"Shelby County, Texas",49231,107400,833,48,419
+"Sherman County, Texas",66169,108100,969,48,421
+"Smith County, Texas",69053,201400,1129,48,423
+"Somervell County, Texas",87899,246600,853,48,425
+"Starr County, Texas",35979,88300,670,48,427
+"Stephens County, Texas",44712,98000,688,48,429
+"Sterling County, Texas",63558,121000,882,48,431
+"Stonewall County, Texas",66591,54700,757,48,433
+"Sutton County, Texas",56778,132600,701,48,435
+"Swisher County, Texas",40290,85300,763,48,437
+"Tarrant County, Texas",78872,269400,1352,48,439
+"Taylor County, Texas",61806,169800,1063,48,441
+"Terrell County, Texas",52813,119800,-666666666,48,443
+"Terry County, Texas",42694,105500,763,48,445
+"Throckmorton County, Texas",55221,67000,536,48,447
+"Titus County, Texas",57634,138900,808,48,449
+"Tom Green County, Texas",67215,177800,1024,48,451
+"Travis County, Texas",92731,444800,1561,48,453
+"Trinity County, Texas",51165,104300,776,48,455
+"Tyler County, Texas",50898,124900,927,48,457
+"Upshur County, Texas",60456,166600,958,48,459
+"Upton County, Texas",55284,95600,687,48,461
+"Uvalde County, Texas",55000,129900,1014,48,463
+"Val Verde County, Texas",57250,138500,913,48,465
+"Van Zandt County, Texas",62334,181300,981,48,467
+"Victoria County, Texas",66308,181200,1084,48,469
+"Walker County, Texas",47193,187200,976,48,471
+"Waller County, Texas",71643,268200,1109,48,473
+"Ward County, Texas",70771,117700,1061,48,475
+"Washington County, Texas",70043,248300,1025,48,477
+"Webb County, Texas",59984,161000,964,48,479
+"Wharton County, Texas",59712,170100,894,48,481
+"Wheeler County, Texas",58158,105200,896,48,483
+"Wichita County, Texas",58862,129000,937,48,485
+"Wilbarger County, Texas",50769,82300,795,48,487
+"Willacy County, Texas",42839,66900,695,48,489
+"Williamson County, Texas",102851,370100,1597,48,491
+"Wilson County, Texas",89708,266600,1054,48,493
+"Winkler County, Texas",89155,109100,902,48,495
+"Wise County, Texas",85385,248400,1137,48,497
+"Wood County, Texas",61748,170700,882,48,499
+"Yoakum County, Texas",80317,167900,983,48,501
+"Young County, Texas",65565,142100,823,48,503
+"Zapata County, Texas",35061,84800,557,48,505
+"Zavala County, Texas",49243,77300,838,48,507
+"Beaver County, Utah",80268,248200,948,49,001
+"Box Elder County, Utah",72769,308900,927,49,003
+"Cache County, Utah",72719,351700,1025,49,005
+"Carbon County, Utah",53734,176400,786,49,007
+"Daggett County, Utah",61250,252400,-666666666,49,009
+"Davis County, Utah",101285,423200,1407,49,011
+"Duchesne County, Utah",70821,228600,894,49,013
+"Emery County, Utah",67056,168700,662,49,015
+"Garfield County, Utah",56481,237800,779,49,017
+"Grand County, Utah",59171,426800,1020,49,019
+"Iron County, Utah",63005,299400,935,49,021
+"Juab County, Utah",88048,322100,969,49,023
+"Kane County, Utah",70327,297500,1124,49,025
+"Millard County, Utah",69403,227000,801,49,027
+"Morgan County, Utah",120854,556900,1276,49,029
+"Piute County, Utah",33359,218800,594,49,031
+"Rich County, Utah",69250,272900,663,49,033
+"Salt Lake County, Utah",90011,440400,1394,49,035
+"San Juan County, Utah",52108,177900,861,49,037
+"Sanpete County, Utah",64356,268600,910,49,039
+"Sevier County, Utah",66972,239400,791,49,041
+"Summit County, Utah",126392,895100,1822,49,043
+"Tooele County, Utah",95545,343900,1079,49,045
+"Uintah County, Utah",67983,253100,797,49,047
+"Utah County, Utah",91263,443000,1330,49,049
+"Wasatch County, Utah",104855,620800,1586,49,051
+"Washington County, Utah",71976,417400,1321,49,053
+"Wayne County, Utah",64870,316200,926,49,055
+"Weber County, Utah",82291,346800,1188,49,057
+"Addison County, Vermont",85870,311200,1153,50,001
+"Bennington County, Vermont",68558,243000,974,50,003
+"Caledonia County, Vermont",62964,197700,919,50,005
+"Chittenden County, Vermont",89494,378300,1511,50,007
+"Essex County, Vermont",55247,151200,911,50,009
+"Franklin County, Vermont",73633,263200,1125,50,011
+"Grand Isle County, Vermont",86639,339600,1206,50,013
+"Lamoille County, Vermont",69886,270700,1066,50,015
+"Orange County, Vermont",74534,231000,1125,50,017
+"Orleans County, Vermont",63981,196700,898,50,019
+"Rutland County, Vermont",62641,203500,891,50,021
+"Washington County, Vermont",77278,278000,1077,50,023
+"Windham County, Vermont",65473,250000,1031,50,025
+"Windsor County, Vermont",69492,249700,1054,50,027
+"Accomack County, Virginia",52694,184500,974,51,001
+"Albemarle County, Virginia",97708,450200,1570,51,003
+"Alleghany County, Virginia",52546,123600,662,51,005
+"Amelia County, Virginia",63438,233700,1249,51,007
+"Amherst County, Virginia",64454,181600,811,51,009
+"Appomattox County, Virginia",60041,178000,861,51,011
+"Arlington County, Virginia",137387,833300,2227,51,013
+"Augusta County, Virginia",76124,267100,1019,51,015
+"Bath County, Virginia",55699,184900,650,51,017
+"Bedford County, Virginia",74773,263900,939,51,019
+"Bland County, Virginia",59901,132500,705,51,021
+"Botetourt County, Virginia",77680,264200,869,51,023
+"Brunswick County, Virginia",52678,127000,841,51,025
+"Buchanan County, Virginia",39591,84900,728,51,027
+"Buckingham County, Virginia",59894,160800,844,51,029
+"Campbell County, Virginia",59022,183100,792,51,031
+"Caroline County, Virginia",83562,253300,1212,51,033
+"Carroll County, Virginia",49113,139200,643,51,035
+"Charles City County, Virginia",65573,198800,927,51,036
+"Charlotte County, Virginia",51548,137000,732,51,037
+"Chesterfield County, Virginia",95757,306500,1460,51,041
+"Clarke County, Virginia",107475,496600,1260,51,043
+"Craig County, Virginia",66286,184700,687,51,045
+"Culpeper County, Virginia",92359,369600,1383,51,047
+"Cumberland County, Virginia",56497,208600,803,51,049
+"Dickenson County, Virginia",40143,89200,680,51,051
+"Dinwiddie County, Virginia",77225,223800,1154,51,053
+"Essex County, Virginia",52335,217000,942,51,057
+"Fairfax County, Virginia",145165,666900,2159,51,059
+"Fauquier County, Virginia",122785,501200,1468,51,061
+"Floyd County, Virginia",57146,205400,809,51,063
+"Fluvanna County, Virginia",90766,270900,1363,51,065
+"Franklin County, Virginia",66275,207700,809,51,067
+"Frederick County, Virginia",92443,333600,1347,51,069
+"Giles County, Virginia",61987,141900,758,51,071
+"Gloucester County, Virginia",83750,274500,1133,51,073
+"Goochland County, Virginia",105600,433600,1407,51,075
+"Grayson County, Virginia",43348,129100,703,51,077
+"Greene County, Virginia",81338,287800,1277,51,079
+"Greensville County, Virginia",51823,146600,979,51,081
+"Halifax County, Virginia",49145,133200,724,51,083
+"Hanover County, Virginia",104678,347900,1392,51,085
+"Henrico County, Virginia",82424,309700,1380,51,087
+"Henry County, Virginia",43694,111800,686,51,089
+"Highland County, Virginia",57070,182500,800,51,091
+"Isle of Wight County, Virginia",91680,327600,1223,51,093
+"James City County, Virginia",100711,396800,1435,51,095
+"King and Queen County, Virginia",70147,212500,1065,51,097
+"King George County, Virginia",103264,372300,1385,51,099
+"King William County, Virginia",79398,252200,1239,51,101
+"Lancaster County, Virginia",62674,292300,959,51,103
+"Lee County, Virginia",41619,95800,651,51,105
+"Loudoun County, Virginia",170463,657000,2195,51,107
+"Louisa County, Virginia",76594,266700,1137,51,109
+"Lunenburg County, Virginia",54438,139700,802,51,111
+"Madison County, Virginia",74586,311500,955,51,113
+"Mathews County, Virginia",79054,355900,966,51,115
+"Mecklenburg County, Virginia",51265,157800,784,51,117
+"Middlesex County, Virginia",69389,288900,1056,51,119
+"Montgomery County, Virginia",65270,269300,1161,51,121
+"Nelson County, Virginia",64028,275100,921,51,125
+"New Kent County, Virginia",113120,354200,1391,51,127
+"Northampton County, Virginia",54693,246300,763,51,131
+"Northumberland County, Virginia",64655,303700,1026,51,133
+"Nottoway County, Virginia",62366,169500,895,51,135
+"Orange County, Virginia",87309,316000,1085,51,137
+"Page County, Virginia",56760,198000,845,51,139
+"Patrick County, Virginia",49180,137200,668,51,141
+"Pittsylvania County, Virginia",52619,144100,831,51,143
+"Powhatan County, Virginia",108089,356500,1170,51,145
+"Prince Edward County, Virginia",57304,193400,909,51,147
+"Prince George County, Virginia",80318,252300,1519,51,149
+"Prince William County, Virginia",123193,472000,1907,51,153
+"Pulaski County, Virginia",59740,181700,806,51,155
+"Rappahannock County, Virginia",98663,509500,1179,51,157
+"Richmond County, Virginia",62708,218600,915,51,159
+"Roanoke County, Virginia",80872,245800,1116,51,161
+"Rockbridge County, Virginia",61903,232100,925,51,163
+"Rockingham County, Virginia",73232,266900,1078,51,165
+"Russell County, Virginia",44088,112000,668,51,167
+"Scott County, Virginia",44535,122300,621,51,169
+"Shenandoah County, Virginia",62149,247600,950,51,171
+"Smyth County, Virginia",45061,120600,691,51,173
+"Southampton County, Virginia",67813,199700,881,51,175
+"Spotsylvania County, Virginia",105068,349900,1677,51,177
+"Stafford County, Virginia",128036,431900,1828,51,179
+"Surry County, Virginia",68655,231400,888,51,181
+"Sussex County, Virginia",59195,151000,927,51,183
+"Tazewell County, Virginia",46508,112200,733,51,185
+"Warren County, Virginia",79313,293400,1175,51,187
+"Washington County, Virginia",59116,181000,796,51,191
+"Westmoreland County, Virginia",56647,244000,985,51,193
+"Wise County, Virginia",47541,108000,715,51,195
+"Wythe County, Virginia",53921,157100,668,51,197
+"York County, Virginia",105154,387200,1701,51,199
+"Alexandria city, Virginia",113179,655700,1983,51,510
+"Bristol city, Virginia",45250,154900,784,51,520
+"Buena Vista city, Virginia",48783,148800,953,51,530
+"Charlottesville city, Virginia",67177,398400,1357,51,540
+"Chesapeake city, Virginia",92703,339500,1446,51,550
+"Colonial Heights city, Virginia",72216,221400,1123,51,570
+"Covington city, Virginia",45737,80100,718,51,580
+"Danville city, Virginia",41484,102000,770,51,590
+"Emporia city, Virginia",41442,129400,960,51,595
+"Fairfax city, Virginia",128708,649600,1972,51,600
+"Falls Church city, Virginia",164536,938500,2074,51,610
+"Franklin city, Virginia",57537,197900,925,51,620
+"Fredericksburg city, Virginia",83445,438400,1462,51,630
+"Galax city, Virginia",44612,109300,660,51,640
+"Hampton city, Virginia",64430,219800,1255,51,650
+"Harrisonburg city, Virginia",56050,263700,1060,51,660
+"Hopewell city, Virginia",50661,151600,1033,51,670
+"Lexington city, Virginia",93651,224700,1000,51,678
+"Lynchburg city, Virginia",56243,196000,972,51,680
+"Manassas city, Virginia",110559,393900,1784,51,683
+"Manassas Park city, Virginia",91673,370700,2073,51,685
+"Martinsville city, Virginia",39127,82800,736,51,690
+"Newport News city, Virginia",63355,233400,1209,51,700
+"Norfolk city, Virginia",60998,254200,1188,51,710
+"Norton city, Virginia",36974,104200,613,51,720
+"Petersburg city, Virginia",46930,147200,1082,51,730
+"Poquoson city, Virginia",114503,406700,1584,51,735
+"Portsmouth city, Virginia",57154,213300,1225,51,740
+"Radford city, Virginia",51039,204700,967,51,750
+"Richmond city, Virginia",59606,308300,1227,51,760
+"Roanoke city, Virginia",51523,162000,917,51,770
+"Salem city, Virginia",68402,231900,1053,51,775
+"Staunton city, Virginia",59731,219500,984,51,790
+"Suffolk city, Virginia",87758,314400,1376,51,800
+"Virginia Beach city, Virginia",87544,343700,1568,51,810
+"Waynesboro city, Virginia",52519,226700,909,51,820
+"Williamsburg city, Virginia",66815,385600,1274,51,830
+"Winchester city, Virginia",62495,299900,1230,51,840
+"Adams County, Washington",63105,216900,902,53,001
+"Asotin County, Washington",63724,266400,941,53,003
+"Benton County, Washington",83778,338700,1166,53,005
+"Chelan County, Washington",71876,412300,1142,53,007
+"Clallam County, Washington",66108,353600,1093,53,009
+"Clark County, Washington",90115,453200,1572,53,011
+"Columbia County, Washington",68825,229600,847,53,013
+"Cowlitz County, Washington",70912,332200,1090,53,015
+"Douglas County, Washington",79422,366800,1181,53,017
+"Ferry County, Washington",50424,252700,690,53,019
+"Franklin County, Washington",77877,308700,1124,53,021
+"Garfield County, Washington",57958,190000,725,53,023
+"Grant County, Washington",66387,244500,979,53,025
+"Grays Harbor County, Washington",59105,249900,943,53,027
+"Island County, Washington",82850,480800,1517,53,029
+"Jefferson County, Washington",64796,449300,1169,53,031
+"King County, Washington",116340,761500,1950,53,033
+"Kitsap County, Washington",93675,463000,1635,53,035
+"Kittitas County, Washington",66800,417600,1152,53,037
+"Klickitat County, Washington",66581,352500,986,53,039
+"Lewis County, Washington",67247,306600,1016,53,041
+"Lincoln County, Washington",68172,232500,839,53,043
+"Mason County, Washington",74388,340300,1137,53,045
+"Okanogan County, Washington",58218,251100,862,53,047
+"Pacific County, Washington",58889,252100,955,53,049
+"Pend Oreille County, Washington",59353,288200,793,53,051
+"Pierce County, Washington",91486,444600,1604,53,053
+"San Juan County, Washington",76745,673700,1279,53,055
+"Skagit County, Washington",82029,444300,1350,53,057
+"Skamania County, Washington",84500,443000,1019,53,059
+"Snohomish County, Washington",104083,592800,1794,53,061
+"Spokane County, Washington",70394,331600,1123,53,063
+"Stevens County, Washington",62381,277300,827,53,065
+"Thurston County, Washington",88895,411700,1499,53,067
+"Wahkiakum County, Washington",59167,319100,1110,53,069
+"Walla Walla County, Washington",66635,331600,1044,53,071
+"Whatcom County, Washington",77581,475000,1370,53,073
+"Whitman County, Washington",49345,298500,959,53,075
+"Yakima County, Washington",64910,254700,1010,53,077
+"Barbour County, West Virginia",44341,119000,665,54,001
+"Berkeley County, West Virginia",73619,231600,1154,54,003
+"Boone County, West Virginia",56182,87300,735,54,005
+"Braxton County, West Virginia",42245,95100,595,54,007
+"Brooke County, West Virginia",51963,115000,591,54,009
+"Cabell County, West Virginia",48944,144200,857,54,011
+"Calhoun County, West Virginia",39031,111000,494,54,013
+"Clay County, West Virginia",41530,100800,582,54,015
+"Doddridge County, West Virginia",56587,147300,556,54,017
+"Fayette County, West Virginia",50090,103200,734,54,019
+"Gilmer County, West Virginia",51552,89800,670,54,021
+"Grant County, West Virginia",52877,150000,648,54,023
+"Greenbrier County, West Virginia",45519,130400,790,54,025
+"Hampshire County, West Virginia",55222,184800,749,54,027
+"Hancock County, West Virginia",57515,111700,731,54,029
+"Hardy County, West Virginia",49205,153300,832,54,031
+"Harrison County, West Virginia",56184,146900,836,54,033
+"Jackson County, West Virginia",55173,148200,700,54,035
+"Jefferson County, West Virginia",93744,303400,1073,54,037
+"Kanawha County, West Virginia",55226,131200,868,54,039
+"Lewis County, West Virginia",50552,134100,726,54,041
+"Lincoln County, West Virginia",50985,94500,734,54,043
+"Logan County, West Virginia",42194,101200,737,54,045
+"McDowell County, West Virginia",28235,47500,601,54,047
+"Marion County, West Virginia",59974,147600,870,54,049
+"Marshall County, West Virginia",58129,130500,788,54,051
+"Mason County, West Virginia",53058,118100,651,54,053
+"Mercer County, West Virginia",46409,115100,777,54,055
+"Mineral County, West Virginia",64728,162400,713,54,057
+"Mingo County, West Virginia",38305,89700,560,54,059
+"Monongalia County, West Virginia",60893,242100,929,54,061
+"Monroe County, West Virginia",52392,138400,658,54,063
+"Morgan County, West Virginia",61021,212500,742,54,065
+"Nicholas County, West Virginia",48826,110600,664,54,067
+"Ohio County, West Virginia",55521,153000,773,54,069
+"Pendleton County, West Virginia",52458,169200,666,54,071
+"Pleasants County, West Virginia",59666,121100,640,54,073
+"Pocahontas County, West Virginia",41680,129500,678,54,075
+"Preston County, West Virginia",60136,147400,738,54,077
+"Putnam County, West Virginia",75725,202300,1007,54,079
+"Raleigh County, West Virginia",47975,132300,819,54,081
+"Randolph County, West Virginia",51186,128700,766,54,083
+"Ritchie County, West Virginia",48973,105200,657,54,085
+"Roane County, West Virginia",41299,117700,605,54,087
+"Summers County, West Virginia",42991,123400,842,54,089
+"Taylor County, West Virginia",52946,138100,702,54,091
+"Tucker County, West Virginia",54053,141100,783,54,093
+"Tyler County, West Virginia",59167,109800,642,54,095
+"Upshur County, West Virginia",49663,153600,744,54,097
+"Wayne County, West Virginia",52694,114200,865,54,099
+"Webster County, West Virginia",43409,82400,678,54,101
+"Wetzel County, West Virginia",50715,106100,701,54,103
+"Wirt County, West Virginia",52776,109200,490,54,105
+"Wood County, West Virginia",54350,140700,780,54,107
+"Wyoming County, West Virginia",44510,74100,677,54,109
+"Adams County, Wisconsin",55223,168400,719,55,001
+"Ashland County, Wisconsin",57000,143500,658,55,003
+"Barron County, Wisconsin",59379,182600,814,55,005
+"Bayfield County, Wisconsin",67266,214700,828,55,007
+"Brown County, Wisconsin",74066,226500,935,55,009
+"Buffalo County, Wisconsin",64238,182900,808,55,011
+"Burnett County, Wisconsin",60466,200800,767,55,013
+"Calumet County, Wisconsin",84151,234000,948,55,015
+"Chippewa County, Wisconsin",69815,215300,918,55,017
+"Clark County, Wisconsin",63187,153000,756,55,019
+"Columbia County, Wisconsin",79271,243600,911,55,021
+"Crawford County, Wisconsin",60823,160300,781,55,023
+"Dane County, Wisconsin",84297,342900,1268,55,025
+"Dodge County, Wisconsin",71747,201000,929,55,027
+"Door County, Wisconsin",68257,273300,949,55,029
+"Douglas County, Wisconsin",64682,174900,833,55,031
+"Dunn County, Wisconsin",69721,212000,908,55,033
+"Eau Claire County, Wisconsin",70127,226400,929,55,035
+"Florence County, Wisconsin",58049,158400,571,55,037
+"Fond du Lac County, Wisconsin",70368,195800,892,55,039
+"Forest County, Wisconsin",55552,160100,593,55,041
+"Grant County, Wisconsin",63497,173400,795,55,043
+"Green County, Wisconsin",76080,217000,820,55,045
+"Green Lake County, Wisconsin",66395,186100,781,55,047
+"Iowa County, Wisconsin",79226,231300,911,55,049
+"Iron County, Wisconsin",55777,144100,632,55,051
+"Jackson County, Wisconsin",64630,170000,749,55,053
+"Jefferson County, Wisconsin",77018,238300,981,55,055
+"Juneau County, Wisconsin",63455,153700,820,55,057
+"Kenosha County, Wisconsin",76583,234700,1110,55,059
+"Kewaunee County, Wisconsin",77610,191500,831,55,061
+"La Crosse County, Wisconsin",68731,226600,984,55,063
+"Lafayette County, Wisconsin",69293,166700,796,55,065
+"Langlade County, Wisconsin",55091,138000,715,55,067
+"Lincoln County, Wisconsin",64314,163700,706,55,069
+"Manitowoc County, Wisconsin",66412,160400,747,55,071
+"Marathon County, Wisconsin",73248,194500,898,55,073
+"Marinette County, Wisconsin",60347,142300,731,55,075
+"Marquette County, Wisconsin",59748,189500,773,55,077
+"Menominee County, Wisconsin",62194,104300,635,55,078
+"Milwaukee County, Wisconsin",59319,200000,1012,55,079
+"Monroe County, Wisconsin",66451,184000,919,55,081
+"Oconto County, Wisconsin",73611,195200,775,55,083
+"Oneida County, Wisconsin",66111,214700,876,55,085
+"Outagamie County, Wisconsin",78705,224100,941,55,087
+"Ozaukee County, Wisconsin",92258,344900,1103,55,089
+"Pepin County, Wisconsin",70833,178500,778,55,091
+"Pierce County, Wisconsin",82996,278700,999,55,093
+"Polk County, Wisconsin",74142,222800,922,55,095
+"Portage County, Wisconsin",71301,214700,876,55,097
+"Price County, Wisconsin",55822,136400,759,55,099
+"Racine County, Wisconsin",72658,226500,985,55,101
+"Richland County, Wisconsin",61985,161600,755,55,103
+"Rock County, Wisconsin",70630,193000,981,55,105
+"Rusk County, Wisconsin",57473,144800,793,55,107
+"St. Croix County, Wisconsin",97950,323900,1127,55,109
+"Sauk County, Wisconsin",72930,227500,914,55,111
+"Sawyer County, Wisconsin",57519,210700,670,55,113
+"Shawano County, Wisconsin",65493,166900,740,55,115
+"Sheboygan County, Wisconsin",68969,198900,863,55,117
+"Taylor County, Wisconsin",61360,168800,750,55,119
+"Trempealeau County, Wisconsin",68474,193700,864,55,121
+"Vernon County, Wisconsin",65177,192800,785,55,123
+"Vilas County, Wisconsin",63726,255700,766,55,125
+"Walworth County, Wisconsin",75172,254300,1034,55,127
+"Washburn County, Wisconsin",58504,196900,805,55,129
+"Washington County, Wisconsin",91915,293300,1073,55,131
+"Waukesha County, Wisconsin",101639,352600,1235,55,133
+"Waupaca County, Wisconsin",69198,178500,817,55,135
+"Waushara County, Wisconsin",61033,174800,779,55,137
+"Winnebago County, Wisconsin",70041,190600,880,55,139
+"Wood County, Wisconsin",63273,156600,830,55,141
+"Albany County, Wyoming",55887,291500,927,56,001
+"Big Horn County, Wyoming",61262,179800,785,56,003
+"Campbell County, Wyoming",93315,247800,924,56,005
+"Carbon County, Wyoming",65196,212800,825,56,007
+"Converse County, Wyoming",79235,251700,928,56,009
+"Crook County, Wyoming",68876,270600,778,56,011
+"Fremont County, Wyoming",60030,236700,819,56,013
+"Goshen County, Wyoming",62356,217200,736,56,015
+"Hot Springs County, Wyoming",64031,191200,824,56,017
+"Johnson County, Wyoming",60667,296200,932,56,019
+"Laramie County, Wyoming",76282,295800,1043,56,021
+"Lincoln County, Wyoming",83033,325500,818,56,023
+"Natrona County, Wyoming",69104,247600,945,56,025
+"Niobrara County, Wyoming",54375,195600,951,56,027
+"Park County, Wyoming",66754,329500,877,56,029
+"Platte County, Wyoming",64753,237100,788,56,031
+"Sheridan County, Wyoming",68898,342400,919,56,033
+"Sublette County, Wyoming",85960,339400,985,56,035
+"Sweetwater County, Wyoming",79375,240300,899,56,037
+"Teton County, Wyoming",108279,1137500,1511,56,039
+"Uinta County, Wyoming",78164,224800,790,56,041
+"Washakie County, Wyoming",61875,194000,689,56,043
+"Weston County, Wyoming",71800,208900,767,56,045
+"Adjuntas Municipio, Puerto Rico",17659,90100,395,72,001
+"Aguada Municipio, Puerto Rico",20301,98500,460,72,003
+"Aguadilla Municipio, Puerto Rico",18348,130900,460,72,005
+"Aguas Buenas Municipio, Puerto Rico",23160,133300,436,72,007
+"Aibonito Municipio, Puerto Rico",22511,118700,519,72,009
+"Añasco Municipio, Puerto Rico",22673,103000,519,72,011
+"Arecibo Municipio, Puerto Rico",21799,106100,486,72,013
+"Arroyo Municipio, Puerto Rico",18496,95200,498,72,015
+"Barceloneta Municipio, Puerto Rico",20282,119100,575,72,017
+"Barranquitas Municipio, Puerto Rico",21262,118300,469,72,019
+"Bayamón Municipio, Puerto Rico",29403,139800,647,72,021
+"Cabo Rojo Municipio, Puerto Rico",23077,115800,544,72,023
+"Caguas Municipio, Puerto Rico",29279,139000,626,72,025
+"Camuy Municipio, Puerto Rico",23263,103500,578,72,027
+"Canóvanas Municipio, Puerto Rico",26021,114600,552,72,029
+"Carolina Municipio, Puerto Rico",32888,149000,694,72,031
+"Cataño Municipio, Puerto Rico",22407,126700,570,72,033
+"Cayey Municipio, Puerto Rico",26704,133500,570,72,035
+"Ceiba Municipio, Puerto Rico",22945,105000,515,72,037
+"Ciales Municipio, Puerto Rico",19618,93700,375,72,039
+"Cidra Municipio, Puerto Rico",25580,132800,547,72,041
+"Coamo Municipio, Puerto Rico",20569,100000,495,72,043
+"Comerío Municipio, Puerto Rico",16153,107000,485,72,045
+"Corozal Municipio, Puerto Rico",21670,111500,547,72,047
+"Culebra Municipio, Puerto Rico",25483,168500,458,72,049
+"Dorado Municipio, Puerto Rico",31485,150400,664,72,051
+"Fajardo Municipio, Puerto Rico",24309,113500,609,72,053
+"Florida Municipio, Puerto Rico",21560,101900,649,72,054
+"Guánica Municipio, Puerto Rico",14525,83300,330,72,055
+"Guayama Municipio, Puerto Rico",19165,98300,411,72,057
+"Guayanilla Municipio, Puerto Rico",21312,83500,413,72,059
+"Guaynabo Municipio, Puerto Rico",43304,197600,767,72,061
+"Gurabo Municipio, Puerto Rico",39533,160400,630,72,063
+"Hatillo Municipio, Puerto Rico",24407,119500,543,72,065
+"Hormigueros Municipio, Puerto Rico",22542,113200,526,72,067
+"Humacao Municipio, Puerto Rico",25940,113600,509,72,069
+"Isabela Municipio, Puerto Rico",19965,121400,510,72,071
+"Jayuya Municipio, Puerto Rico",18363,102300,439,72,073
+"Juana Díaz Municipio, Puerto Rico",23035,99900,547,72,075
+"Juncos Municipio, Puerto Rico",25931,112100,573,72,077
+"Lajas Municipio, Puerto Rico",17131,98200,524,72,079
+"Lares Municipio, Puerto Rico",18844,97100,479,72,081
+"Las Marías Municipio, Puerto Rico",16506,93600,305,72,083
+"Las Piedras Municipio, Puerto Rico",23193,118900,486,72,085
+"Loíza Municipio, Puerto Rico",21306,108800,459,72,087
+"Luquillo Municipio, Puerto Rico",22585,125300,485,72,089
+"Manatí Municipio, Puerto Rico",20385,117400,534,72,091
+"Maricao Municipio, Puerto Rico",20133,104300,394,72,093
+"Maunabo Municipio, Puerto Rico",21951,100800,500,72,095
+"Mayagüez Municipio, Puerto Rico",16788,105000,449,72,097
+"Moca Municipio, Puerto Rico",20331,101000,476,72,099
+"Morovis Municipio, Puerto Rico",22282,114100,561,72,101
+"Naguabo Municipio, Puerto Rico",20486,97700,505,72,103
+"Naranjito Municipio, Puerto Rico",20616,100300,513,72,105
+"Orocovis Municipio, Puerto Rico",16869,93300,467,72,107
+"Patillas Municipio, Puerto Rico",20778,93800,486,72,109
+"Peñuelas Municipio, Puerto Rico",20072,88200,487,72,111
+"Ponce Municipio, Puerto Rico",18994,107300,486,72,113
+"Quebradillas Municipio, Puerto Rico",20209,104100,483,72,115
+"Rincón Municipio, Puerto Rico",26771,137600,572,72,117
+"Río Grande Municipio, Puerto Rico",25963,130700,589,72,119
+"Sabana Grande Municipio, Puerto Rico",20464,104200,450,72,121
+"Salinas Municipio, Puerto Rico",20123,89400,498,72,123
+"San Germán Municipio, Puerto Rico",17862,96100,457,72,125
+"San Juan Municipio, Puerto Rico",26111,164200,575,72,127
+"San Lorenzo Municipio, Puerto Rico",19629,112100,567,72,129
+"San Sebastián Municipio, Puerto Rico",17557,104100,446,72,131
+"Santa Isabel Municipio, Puerto Rico",22680,104100,502,72,133
+"Toa Alta Municipio, Puerto Rico",32456,143900,723,72,135
+"Toa Baja Municipio, Puerto Rico",28719,133500,683,72,137
+"Trujillo Alto Municipio, Puerto Rico",35821,155000,609,72,139
+"Utuado Municipio, Puerto Rico",17164,101000,452,72,141
+"Vega Alta Municipio, Puerto Rico",24778,126200,624,72,143
+"Vega Baja Municipio, Puerto Rico",23701,115900,576,72,145
+"Vieques Municipio, Puerto Rico",17062,114500,441,72,147
+"Villalba Municipio, Puerto Rico",22461,101900,487,72,149
+"Yabucoa Municipio, Puerto Rico",19972,93900,498,72,151
+"Yauco Municipio, Puerto Rico",19827,98200,495,72,153

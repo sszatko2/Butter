@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 data = root / "data" / "integrated" / "housing_county_2019_2024.csv"
 docs = root / "docs"
 meanings = {
@@ -11,7 +11,7 @@ meanings = {
     "median_household_income": "Median annual household income from ACS, in US dollars",
     "median_home_value": "Median value of owner-occupied homes from ACS, in US dollars",
     "unemployment_rate": "BLS county unemployment rate, percent",
-    "gdp": "County gross domestic product from BEA; verify the unit and whether values are real or current-dollar",
+    "gdp": "BEA county GDP in current U.S. dollars (not inflation-adjusted)",
     "home_value_to_income_ratio": "Median home value divided by median household income"
 }
 

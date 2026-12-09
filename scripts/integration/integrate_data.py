@@ -2,7 +2,7 @@ from pathlib import Path
 import re
 import pandas as pd
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 source_dir = root / "data" / "processed"
 output_dir = root / "data" / "integrated"
 report_dir = root / "reports"
@@ -94,7 +94,7 @@ def to_number(series):
 def load_source(name):
     path = source_dir / files[name]
     if not path.exists():
-        raise FileNotFoundError(f"Missing {path}. Put Samantha's processed CSVs in data/processed/ first.")
+        raise FileNotFoundError(f"Missing {path}. Run the cleaning scripts to create the processed CSVs.")
     df = pd.read_csv(path, dtype=str, low_memory=False)
     df = add_year(add_fips(df, name), name)
     df = df.dropna(subset=["county_fips", "year"]).copy()

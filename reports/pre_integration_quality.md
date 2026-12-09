@@ -45,7 +45,7 @@ County-year duplicates: 0.
 FIPS values that do not look numeric: 0.
 Timeliness: data years range from 2019 to 2024.
 Accuracy checks (GDP): 0 values outside the expected range; 78 missing or non-numeric values.
-Most missing fields: gdp_current_dollars (78), gdp_thousands (78).
+Most missing fields: gdp_thousands (78), gdp_current_dollars (78).
 
 These checks can identify possible errors but cannot prove accuracy. Source comparisons and explanations for changes are still needed.
 

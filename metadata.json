@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Butter: U.S. County Housing Affordability, 2019–2024",
+  "description": "County-year housing and income data joined with unemployment and GDP data for an IS 477 course project.",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Aidan Flaherty"
+    },
+    {
+      "@type": "Person",
+      "name": "Madelyn McNamara"
+    },
+    {
+      "@type": "Person",
+      "name": "Brennan Ryan"
+    },
+    {
+      "@type": "Person",
+      "name": "Samantha Szatko"
+    }
+  ],
+  "url": "https://github.com/sszatko2/Butter",
+  "temporalCoverage": "2019/2024",
+  "spatialCoverage": "United States counties and county equivalents",
+  "keywords": [
+    "housing affordability",
+    "income",
+    "unemployment",
+    "county GDP"
+  ],
+  "encodingFormat": "text/csv",
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "Integrated county-year dataset",
+    "encodingFormat": "text/csv",
+    "contentUrl": "https://raw.githubusercontent.com/sszatko2/Butter/main/data/integrated/housing_county_2019_2024.csv"
+  },
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "American Community Survey 5-Year Estimates",
+      "url": "https://www.census.gov/programs-surveys/acs"
+    },
+    {
+      "@type": "Dataset",
+      "name": "BLS Local Area Unemployment Statistics",
+      "url": "https://www.bls.gov/lau/"
+    },
+    {
+      "@type": "Dataset",
+      "name": "BEA County GDP, CAGDP2",
+      "url": "https://www.bea.gov/data/gdp/gdp-by-county"
+    }
+  ],
+  "license": "https://github.com/sszatko2/Butter/blob/main/docs/data_sources.md"
+}

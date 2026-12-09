@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 input_file = root / "data" / "integrated" / "housing_county_2019_2024.csv"
 result_dir = root / "results"
 

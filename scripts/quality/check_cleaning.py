@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 raw_dir = root / "data" / "raw"
 processed = root / "data" / "processed"
 reports = root / "reports"
@@ -13,15 +13,16 @@ sources = {
 
 
 def find_raw(name):
-    if not raw_dir.exists():
-        return None
-    matches = sorted([p for p in raw_dir.glob("*.csv") if name.lower() in p.name.lower()])
-    return matches[0] if len(matches) == 1 else None
+    if name == "acs":
+        return sorted((raw_dir / "acs").glob("acs5_county_20??.csv"))
+    if name == "bls":
+        return [raw_dir / "bls" / "la.data.64.County_2019_2024.txt"]
+    return [raw_dir / "bea" / "cagdp2_total_counties_2019_2024.csv"]
 
 
 def main():
     reports.mkdir(exist_ok=True)
-    lines = ["# Cleaning Verification", "", "This review checks the processed files and identifies where the original raw files or notebook steps still need to be verified.", ""]
+    lines = ["# Cleaning Verification", "", "This review checks the processed data created by the cleaning scripts and compares them with the acquired source extracts.", ""]
     for name, filename in sources.items():
         lines += [f"## {name.upper()}", ""]
         path = processed / filename
@@ -53,18 +54,25 @@ def main():
             dollars = pd.to_numeric(clean["gdp_current_dollars"], errors="coerce")
             mismatch = (thousands * 1000 - dollars).abs().gt(0.01)
             lines.append(f"GDP conversion mismatches (thousands to dollars): {int(mismatch.sum()):,}.")
-        raw_path = find_raw(name)
-        if raw_path:
-            raw = pd.read_csv(raw_path, dtype=str, low_memory=False)
-            lines += [f"Raw file used for comparison: `{raw_path.relative_to(root)}`", f"Raw rows: {len(raw):,}; columns: {len(raw.columns)}.", f"Difference in row count (processed minus raw): {len(clean) - len(raw):,}."]
-            shared = sorted(set(raw.columns) & set(clean.columns))
-            lines.append(f"Shared column names: {len(shared)}. Changed row counts do not by themselves prove cleaning is correct.")
+        raw_paths = [p for p in find_raw(name) if p.exists()]
+        if raw_paths:
+            total_rows = 0
+            for raw_path in raw_paths:
+                separator = "\t" if raw_path.suffix == ".txt" else ","
+                raw = pd.read_csv(raw_path, sep=separator, dtype=str, low_memory=False)
+                total_rows += len(raw)
+            lines.append(f"Source extract files: {', '.join(f'`{p.relative_to(root)}`' for p in raw_paths)}.")
+            lines.append(f"Source extract rows: {total_rows:,}; processed rows: {len(clean):,}.")
+            if name == "bls":
+                lines.append("The BLS records are pivoted from four measurements per county-year into one row.")
+            if name == "bea":
+                lines.append("Each BEA county row is expanded into six reporting years.")
         else:
-            lines.append("Raw CSV not found automatically in `data/raw/`. Original-to-cleaned changes still need to be checked using the source download and the cleaning notebook.")
-        notebooks = sorted((root / "data_cleaning_files").glob(f"*{name}*.ipynb")) if (root / "data_cleaning_files").exists() else []
+            lines.append("Source extract not found in `data/raw/`.")
+        notebooks = sorted((root / "notebooks").glob(f"*{name}*.ipynb")) if (root / "notebooks").exists() else []
         lines.append("Cleaning notebook: " + ", ".join(f"`{p.relative_to(root)}`" for p in notebooks) if notebooks else "Cleaning notebook not found automatically. Check the repository file names.")
         lines += [""]
-    lines += ["## Follow-up", "", "For each source, document the original download URL, any renamed columns, converted types, dropped records, and missing-value decisions. Verify that running the notebook or an equivalent script reproduces the processed CSV. The current checks do not establish this on their own.", ""]
+    lines += ["## Follow-up", "", "The original source links and extraction steps are in `docs/data_sources.md`. The cleaning scripts under `scripts/cleaning/` regenerate each processed CSV. The checks above verify derived values but do not by themselves prove the agencies’ original estimates are accurate.", ""]
     output = reports / "cleaning_verification.md"
     output.write_text("\n".join(lines), encoding="utf-8")
     print(f"Wrote {output}")

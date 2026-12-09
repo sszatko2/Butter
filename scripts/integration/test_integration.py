@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 processed = root / "data" / "processed"
 merged_file = root / "data" / "integrated" / "housing_county_2019_2024.csv"
 

@@ -192,7 +192,7 @@ Housing and income measurements were initially imported as strings and then conv
 
 The original ACS data was stored in separate CSV files for each reporting year. The reporting year  was extracted from each filename and stored in a year attribute before the files were concatenated into a single dataset to facilitate longitudinal analysis and establish consistent county-year granularity. The resulting records were then sorted by county FIPS code and reporting year to improve data organization. Finally, the home-value-to-income ratio was calculated to establish the project’s primary measure of housing affordability.
 
-The ACS cleaning and transformation operations are documented in the [ACS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/acs_cleaning.ipynb).
+The ACS cleaning and transformation operations are documented in the [ACS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/notebooks/acs_cleaning.ipynb).
 
 ### 5.2 BLS Data Cleaning
 The original BLS dataset contained extraneous whitespace which was stripped from attribute names and string values to prevent inconsistencies during filtering and processing. Observations outside the project’s research period of 2019-2024 were excluded. Since the original dataset contained both monthly and annual labor market observations, records with period code M13 were selected to retain annual averages and establish temporal compatibility with the other datasets.
@@ -201,7 +201,7 @@ The original BLS dataset embedded geographic identifiers and labor market measur
 
 The BLS dataset was transformed from a long-format structure into a wide-format structure to establish consistent county-year granularity. The four labor market measurements that were originally stored within a shared value attribute were reorganized into separate attributes to improve usability and ensure that each record represented a unique county-year observation. Records corresponding to Puerto Rico were excluded by filtering out FIPS codes beginning with 72 to align the dataset with the intended geographic scope of the project. Relevant attributes were then selected and reordered to establish a consistent tabular structure.
 
-The BLS cleaning and transformation operations are documented in the [BLS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/bls_cleaning.ipynb).
+The BLS cleaning and transformation operations are documented in the [BLS Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/notebooks/bls_cleaning.ipynb).
 
 ### 5.3 BEA Data Cleaning 
 The original BEA dataset required geographic identifier standardization and record filtering to establish compatibility with the ACS and BLS datasets. The GeoFIPS attribute was imported as strings to preserve leading zeros, and extraneous whitespace and quotation marks were removed to improve identifier consistency. Records with LineCode == 1 were selected to retain total county GDP across all industries rather than industry-specific measurements. National and state-level aggregate records were excluded by filtering out FIPS codes ending in 000 to maintain county-level granularity. Records corresponding to Puerto Rico were also excluded by filtering out FIPS codes beginning with 72 to align the dataset with the intended geographic scope of the project.
@@ -210,7 +210,7 @@ The original BEA dataset followed a wide-format structure, with GDP measurements
 
 The original GDP measurements were expressed in thousands of current dollars and were converted into individual dollars to standardize the units of measurement, with the resulting values stored in a new gdp_current_dollars attribute. Reporting years were converted from strings into integers to standardize temporal identifiers. Relevant attributes were then selected and reordered to establish a consistent tabular structure. Finally, records were sorted by county FIPS code and reporting year to improve data organization.
 
-The BEA cleaning and transformation operations are documented in the [BEA Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/data_cleaning_files/bea_cleaning.ipynb).
+The BEA cleaning and transformation operations are documented in the [BEA Cleaning Notebook](https://github.com/sszatko2/Butter/blob/main/notebooks/bea_cleaning.ipynb).
 
 ## 6. Findings *500 words*
 ### 6.1 Analysis Results
