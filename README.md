@@ -399,7 +399,7 @@ I focused on combining our three datasets and making the project easier to run f
 
 
 ### Brennan Ryan
-
+I focused on checking the quality of the datasets before and after they were combined. I reviewed the data for missing values, duplicate records, unexpected numbers, and differences in how the sources recorded counties and years. I organized the checks around accuracy, completeness, timeliness, and consistency so we could evaluate more than just missing values. I also looked at whether the information stayed consistent after integration, especially whether joining the datasets created duplicate county-year records or lost records that did not have a match. When the quality reports found missing values, I made sure those issues were documented instead of treating them as if they were not there. I helped explain what the checks could verify and what they could not prove about the original agency data. The [pre-integration](reports/pre_integration_quality.md) and [post-integration](reports/post_integration_quality.md) reports show the work I focused on.
 
 
 ### Samantha Szatko
